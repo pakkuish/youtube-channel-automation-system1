@@ -1,0 +1,4 @@
+pipeline/state.json
+pipeline/audit.log
+.env
+__pycache__/

@@ -1,0 +1,43 @@
+# Production SOP: Approval-Based Workflow
+
+Every video has an ID `V###` and a folder `Drive:/YT-Studio/V###/`. Status lives in `pipeline/state.json` (or the Airtable mirror).
+
+## Stages and gates
+| # | Stage | Owner | Output (into `V###/`) | Auto? |
+|---|---|---|---|---|
+| 1 | Niche research | Research Agent | `00_niche/` (channel-level, done once and refreshed quarterly) | 90% |
+| 2 | Topic selection | Research Agent | `01_topic-report.md` (scores + competitor videos) | 90% |
+| 3 | Idea generation | Research + Script | 5 angles × 3 titles | 95% |
+| — | **GATE 1: Topic approval** | **YOU** | approve, reject or edit the angle | manual |
+| 4 | Script draft | Script Agent | `02_script_v1.md` (2 hook options) | 95% |
+| 5–7 | Review → feedback → revise | **YOU** + Script Agent | `02_script_vN.md` | — |
+| — | **GATE 2: Script approval** | **YOU** | locks `02_script_final.md` | manual |
+| 8 | Voiceover | Editing Agent → ElevenLabs API | `03_vo/` (EN, later HI) | 100% |
+| 9 | Visual assets | Creative Agent → Leonardo/stock | `04_visuals/` + ledger rows | 80% |
+| 10 | Music + SFX | Editing Agent | `05_audio/` + ledger rows | 80% |
+| 11 | Edit | Editing Agent / human editor | `06_edit/` long-form + 2–3 Shorts cut-downs | 60% |
+| 12 | Thumbnails | Creative Agent | `07_thumbs/` 3 variants | 80% |
+| 13 | SEO package | SEO Agent | `08_seo.md` | 100% |
+| 14 | Compliance check | Compliance checklist | `09_compliance-report.md` | 70% |
+| — | **GATE 3: Final approval** | **YOU** | watch the full cut, pick a thumbnail, approve the publish slot | manual |
+| 15 | Upload + schedule | Publisher (n8n) | uploaded as **private → scheduled** | 100% |
+| 16 | Monitor | Analytics Agent | 48 h / 7 d / 28 d snapshots | 100% |
+| 17 | Report | Analytics Agent | weekly report | 100% |
+| 18 | Optimise | All → **YOU** approve changes | title/thumbnail swaps, next topics | 80% |
+
+Publishing is mechanically blocked unless Gate 3 is recorded (`pipeline/studio.py`). The approval record (who, when, note) is kept as the audit trail.
+
+## Required deliverables per video (checklist)
+- [ ] Topic research report  - [ ] Competitor analysis (top 5 ranking videos)
+- [ ] Approved script        - [ ] Voiceover files + generation log
+- [ ] Visual asset package   - [ ] 3 thumbnail variants
+- [ ] Music package          - [ ] Copyright compliance report + ledger rows
+- [ ] Edited video (+Shorts) - [ ] SEO metadata package
+- [ ] Upload schedule        - [ ] Performance dashboard entry + optimisation notes
+
+## Turnaround target (steady state)
+Your time per long-form video is about 25 minutes: Gate 1 (2 min), Gate 2 (10 min), Gate 3 (12 min).
+Pipeline lead time is 3–5 days. Keep a buffer of **at least 3 approved videos**.
+
+## Feedback format (to make revisions fast)
+Comment inline as `[KEEP]`, `[CUT]`, `[REWRITE: …]`, `[FACT?]`, or give a 1–5 score for hook, pacing and tone.
