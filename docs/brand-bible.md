@@ -21,7 +21,7 @@ Before locking any name, check the YouTube/TikTok/Instagram handles, the domain,
 ### Visual design lock
 It must be clearly original and **not resemble existing famous animated pandas** (e.g. the DreamWorks kung-fu panda or the bear-brothers cartoon panda). Distinctive markers:
 - Young adult panda, **compact and round**, about 3.5 heads tall, with a pear-shaped body. Not a big, heavy martial-arts build.
-> **Owner reference adopted 2026-12-08:** `art/references/cast-sheet-v1.webp` (crops: `art/references/ref-*.png`). It replaces the earlier written markers (teardrop patches, ear notch, three-hair tuft).
+> **Owner reference adopted 2026-12-08:** `art/references/cast-sheet-v2.webp` (v2 = Ziggy's sneakers without the logo; v1 kept for history; crops: `art/references/ref-*.png`). It replaces the earlier written markers (teardrop patches, ear notch, three-hair tuft).
 - **A mop of curly dark-brown hair** on top of the head that reacts to emotion: flops when sad, springs straight up when shocked, bounces when in love with food.
 - **A peach sticking plaster on his right ear** (the brand mark, visible in every shot and on merch: "the panda with the plaster").
 - Oval black eye patches, thick expressive black eyebrows, big glossy brown eyes, small black nose, soft cream belly.

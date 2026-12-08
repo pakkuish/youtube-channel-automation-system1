@@ -1,1 +1,3 @@
 asset_id,video_id,type,source,url,licence,attribution_required,attribution_text,commercial_ok,content_id_risk,evidence_path,added_by,date
+REF-CAST-V1,ALL,image,owner-supplied (generated with ChatGPT image generation — owner to confirm),art/references/cast-sheet-v1.webp,OpenAI terms: owner owns outputs,no,,yes,low,art/references/cast-sheet-v1.webp,owner,2026-12-08
+REF-CAST-V2,ALL,image,owner-supplied (generated with ChatGPT image generation — owner to confirm; Ziggy sneaker logo removed),art/references/cast-sheet-v2.webp,OpenAI terms: owner owns outputs,no,,yes,low,art/references/cast-sheet-v2.webp,owner,2026-12-08
