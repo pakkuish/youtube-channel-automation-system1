@@ -11,3 +11,4 @@ art/references/*.png
 art/EP001/draft-panels/
 art/EP001/animatic-tmp/
 art/**/*.mp4
+art/*/scenes/
