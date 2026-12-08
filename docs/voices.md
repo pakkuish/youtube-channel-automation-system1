@@ -4,13 +4,15 @@ All voices are **original synthetic voices** created with ElevenLabs Voice Desig
 
 Status: ⏳ awaiting owner approval to generate previews (this uses ElevenLabs credits).
 
-| Character | Voice-design description | Preview line |
+Round 2 (2026-12-08): **British accents and Gen Z British slang**, per owner. Round 1 (neutral accents) is kept in `voices/previews/round1/` for comparison.
+
+| Character | Accent | Voice-design description (round 2) |
 |---|---|---|
-| **Panko** | Young adult male cartoon character voice, warm and friendly with a slightly nasal, soft tone, medium-fast pace, expressive and playful, deadpan comedic timing, cracks into a high squeak when panicking, clean studio recording, neutral international English accent | "National treasure. (beat) The mission is to eat before anyone asks for a share... Okay. New plan." |
-| **Ziggy** | Small energetic cartoon character, high-pitched, fast-talking, slightly raspy and excitable, conspiratorial whisper-shouts, cheerful, clean studio recording, neutral English accent | "What are you protecting so carefully? Gold? DIAMONDS? Panko. PANKO. Hear me out." |
-| **Mr. Shellby** | Elderly male cartoon character, very deep, very slow, dry and stern, gravelly, long pauses between words, deadpan, clean studio recording, British-leaning English accent | "...Panko. (pause) Are you... on fire?" |
-| **Penny** | Adult female cartoon character, crisp, confident and brisk, articulate, slightly bossy but likeable, fast efficient delivery, clean studio recording, neutral American English accent | "Fire drill! Everyone out! Leave everything! That includes the lasagna, Panko." |
-| **BEEP** | Friendly synthetic smart-speaker assistant voice, bright and cheerful, slightly robotic but warm, evenly paced, clean studio recording | "Playing: Whale Songs for Deep Relaxation!" |
+| **Panko** | Young London | Young adult male cartoon voice, modern London accent, warm, slightly nasal, soft, medium-fast, playful, deadpan timing, cracks into a squeak when panicking |
+| **Ziggy** | Manchester | Small energetic cartoon character, Manchester accent, high-pitched, fast, slightly raspy, excitable whisper-shouts |
+| **Mr. Shellby** | Posh old-school RP | Elderly male, very deep, very slow, dry, stern, gravelly, long pauses |
+| **Penny** | Crisp modern RP | Young adult female, confident, brisk, articulate, slightly bossy but likeable |
+| **BEEP** | Light British synthetic | Bright, cheerful smart-speaker voice, slightly robotic but warm |
 
 ## Process
 1. Generate **3 previews per character** (Voice Design returns several options per request).

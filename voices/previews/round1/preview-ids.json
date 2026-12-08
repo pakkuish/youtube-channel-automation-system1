@@ -1,0 +1,87 @@
+{
+  "panko": [
+    {
+      "option": 1,
+      "generated_voice_id": "uBFwP9R8wfoUtiXYTvC6",
+      "file": "panko-option1.mp3"
+    },
+    {
+      "option": 2,
+      "generated_voice_id": "hMRuxSYA2hlaikMvrD7R",
+      "file": "panko-option2.mp3"
+    },
+    {
+      "option": 3,
+      "generated_voice_id": "SpOUcUDYfmXnVj5iqZQ2",
+      "file": "panko-option3.mp3"
+    }
+  ],
+  "ziggy": [
+    {
+      "option": 1,
+      "generated_voice_id": "hCJT4aaTlko5r0iSg1kd",
+      "file": "ziggy-option1.mp3"
+    },
+    {
+      "option": 2,
+      "generated_voice_id": "L6nzjuY1d1L5Lj1szQAo",
+      "file": "ziggy-option2.mp3"
+    },
+    {
+      "option": 3,
+      "generated_voice_id": "XqWr9vydUEbLgVybcxQf",
+      "file": "ziggy-option3.mp3"
+    }
+  ],
+  "shellby": [
+    {
+      "option": 1,
+      "generated_voice_id": "yYqJREsEhWw7xddmvxzG",
+      "file": "shellby-option1.mp3"
+    },
+    {
+      "option": 2,
+      "generated_voice_id": "5Sg4EoR5h1sEcUpI8tEq",
+      "file": "shellby-option2.mp3"
+    },
+    {
+      "option": 3,
+      "generated_voice_id": "ByZxg2x2Z9PfOyt9XqQF",
+      "file": "shellby-option3.mp3"
+    }
+  ],
+  "penny": [
+    {
+      "option": 1,
+      "generated_voice_id": "AczHoXWix7kjrl21DeNh",
+      "file": "penny-option1.mp3"
+    },
+    {
+      "option": 2,
+      "generated_voice_id": "YsR5ndFzf90iznO5gOXU",
+      "file": "penny-option2.mp3"
+    },
+    {
+      "option": 3,
+      "generated_voice_id": "6OMJgAYujsQ3NIE1nX9e",
+      "file": "penny-option3.mp3"
+    }
+  ],
+  "beep": [
+    {
+      "option": 1,
+      "generated_voice_id": "G4cf3cKZlR5BbDlHlv2u",
+      "file": "beep-option1.mp3"
+    },
+    {
+      "option": 2,
+      "generated_voice_id": "k7EM8dkfeNwbJsGSMrqR",
+      "file": "beep-option2.mp3"
+    },
+    {
+      "option": 3,
+      "generated_voice_id": "pn5bafByAHSVgvluX5Eh",
+      "file": "beep-option3.mp3"
+    }
+  ]
+}

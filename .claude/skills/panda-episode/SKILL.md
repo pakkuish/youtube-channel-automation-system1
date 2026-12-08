@@ -41,6 +41,7 @@ Create `episodes/EP###-<slug>/package.md` with **exactly** these headings, in or
 3. **One fourth-wall slow blink** before the twist. **The Pigeon steals a snack at least once.** Use at most one catchphrase per Short.
 4. Twists must be *fair*: set them up visually earlier (a plant-and-payoff). Rotate twist types: reversal, reveal, the simple solution was there all along, the cast member was right, the Pigeon did it, a callback to an earlier episode.
 5. **Global comedy:** the core gag must work on mute (visual and physical). Dialogue adds a second layer. Avoid idioms and wordplay that don't translate, or give the pun a visual too.
+5b. **Voice & slang:** British cast, Gen Z British slang per brand bible "Voice & slang" (Panko/Ziggy full, Penny corporate, BEEP slightly wrong, Shellby/Nai Nai none and Shellby takes slang literally). 3–4 slang terms per Short at most, each clear from context. No swearing, including mild UK swear words.
 6. Emotional beat: one sincere moment in long-form; in Shorts, a 1-second warm button (a hug, sharing the snack).
 7. Family-friendly rules (brand bible §6) and **general-audience positioning (§6a)** apply: the channel is NOT made for kids. Write for teens and adults; never use "kids" or "for children" wording, toddler formats or kid-directed themes. If an idea is inherently kid-directed, flag it to the owner instead of writing it. Parody brands only.
 8. Vary structure: check `episodes/` for the last 10 packages and don't repeat the same twist type or opening shot back to back.

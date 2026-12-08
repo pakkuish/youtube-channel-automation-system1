@@ -29,6 +29,7 @@ Outside, a bench. Finally. **Slow blink to camera.**
   - The reversal twist (the "share-asker" brought a feast).
   - The warm corner-piece offer, the required Pigeon steal, one "Okay. New plan.", one slow blink, and the loop ending.
 - **Owner change (2026-12-08):** the dish is now lasagna instead of biryani. Chosen over tiramisu because the steam gags ("Are you… on fire?" and the fire drill) need a hot dish. The "leg piece" became the crispy *corner piece*.
+- **Owner change (2026-12-08, #2):** British accents and Gen Z British slang. Light slang was added to your lines ("Bruv", "no cap", "bestie", "mate") without changing their meaning. "For work." became "I'm locked in.", which sets up a new running gag: Mr. Shellby takes the slang literally ("…Locked in? I'll fetch the caretaker.").
 - **Removed:** nothing from the owner's concept.
 
 ## 2. Scene Breakdown
@@ -42,9 +43,9 @@ Outside, a bench. Finally. **Slow blink to camera.**
 | 6 | 17.0–23.0 | Two-shot | Cubicle | "Secret mission" lines | Dead serious | Spy-thriller sting under "It is." | ANIM-COMIC |
 | 7 | 23.0–25.0 | Close-up → wide | Desk | "…Can I have a share?" Panko gasps, stuffs the tray in his hoodie, Ziggy ducks | Horror | Record scratch, "GASP!" | AI-VIDEO |
 | 8 | 25.0–30.0 | Over-the-shoulder | Desk | Mr. Shellby behind him; steam curling from the hoodie collar. "Are you… on fire?" | Frozen, sweat drop | Smash zoom on Shellby, slow "dun" | ANIM-COMIC |
-| 9 | 30.0–33.0 | Medium | Desk | "Only… with passion. For work." Shellby nods slowly and exits slowly | Forced grin, eye twitch | A slow "creak" for each step | ANIM-COMIC |
-| 10 | 33.0–35.0 | ECU | — | "Okay. New plan." | Narrowed, scheming | Brand plan sting, panel wipe | LOOP |
-| 11 | 35.0–38.0 | Top-down montage | Desk | Stapler wall, monitor turned, "DO NOT DISTURB" note, lamp as searchlight; fork rises | Determined → blissful | Quick "thunk-thunk" build SFX | ANIM-COMIC |
+| 9 | 30.0–34.0 | Medium | Desk | "Only with passion, sir. I'm locked in." Shellby, puzzled: "…Locked in? I'll fetch the caretaker." He exits very slowly | Forced grin, eye twitch | A slow "creak" for each step, padlock icon pop on "locked in" | ANIM-COMIC |
+| 10 | 34.0–35.5 | ECU | — | "Okay. New plan." | Narrowed, scheming | Brand plan sting, panel wipe | LOOP |
+| 11 | 35.5–38.0 | Top-down montage | Desk | Stapler wall, monitor turned, "DO NOT DISTURB" note, lamp as searchlight; fork rises | Determined → blissful | Quick "thunk-thunk" build SFX | ANIM-COMIC |
 | 12 | 38.0–41.0 | Tilt up → medium | Ceiling / office | Steam reaches the smoke detector, the alarm blares, Penny: "Fire drill!", Panko: "NEVER." | Panic → heroic | Red flashing light, alarm | AI-VIDEO |
 | 13 | 41.0–44.0 | Slow-mo tracking | Office corridor | Heroic carry of the lasagna; coworkers applaud | Noble, a single tear | Epic choir, slow-mo whoosh | AI-VIDEO |
 | 14 | 44.0–46.0 | Medium | Park bench | Sits; slow blink to camera | Deadpan exhaustion | Bird chirp, silence | LOOP (slow blink) |
@@ -55,7 +56,7 @@ Mode split: 10 ANIM-COMIC / 5 AI-VIDEO / 2 LOOP + the LOOP sting (≈ 59/29/12).
 
 ## 3. Dialogue
 ```
-ZIGGY (popping up, curious): What are you protecting so carefully?
+ZIGGY (popping up, curious): Bruv. What are you protecting so carefully?
 PANKO (low, grave): National treasure.
 ZIGGY (excited): Gold?
 PANKO: More valuable.
@@ -63,18 +64,19 @@ ZIGGY (gasping): Diamonds?
 PANKO (leaning in): Even better.
 ZIGGY (desperate): Then what is it?
 PANKO (opens the tray dramatically, reverent): Triple-cheese lasagna.
-ZIGGY (flat): You're acting like it's a secret mission.
+ZIGGY (flat): You're acting like it's a secret mission, no cap.
 PANKO (dead serious): It is. (beat) The mission is to eat before anyone asks for a share.
-ZIGGY (tiny, hopeful): ...Can I have a share?
+ZIGGY (tiny, hopeful): ...Can I have a share, bestie?
 PANKO (gasp)
 MR. SHELLBY (very slow, very deep): ...Panko.
 MR. SHELLBY (squinting at the steam): Are you... on fire?
-PANKO (sweating, strained smile): Only... with passion. (beat) For work.
+PANKO (sweating, strained smile): Only with passion, sir. (beat) I'm locked in.
+MR. SHELLBY (long pause, puzzled): ...Locked in? (slowly turns to leave) I'll fetch the caretaker.
 PANKO (narrowing eyes): Okay. New plan.
-PENNY (brisk, marching): Fire drill! Everyone out! Leave everything!
+PENNY (brisk, marching): Fire drill! Everyone out! Leave everything. Yes, Panko, that includes the lasagna.
 PANKO (heroic): NEVER.
-ZIGGY (casual): Relax. I brought lasagna for the whole office.
-PANKO (soft, sincere, offering): ...For you. The corner piece.
+ZIGGY (casual): Relax, mate. I brought lasagna for the whole office.
+PANKO (soft, sincere, offering): ...For you, bestie. The corner piece.
 PANKO (whisper, after the steal): ...
 ZIGGY (confused): ...Panko?
 ```
@@ -109,7 +111,7 @@ ZIGGY (confused): ...Panko?
 
 ## 6. Voice-over Script
 ```
-[00:05.0–00:06.8] ZIGGY [curious]: "What are you protecting so carefully?"
+[00:05.0–00:07.0] ZIGGY [curious]: "Bruv. What are you protecting so carefully?"
 [00:07.0–00:07.9] PANKO [low, grave]: "National treasure."
 [00:08.1–00:08.5] ZIGGY [excited]: "Gold?"
 [00:08.7–00:09.5] PANKO: "More valuable."
@@ -117,23 +119,24 @@ ZIGGY (confused): ...Panko?
 [00:10.7–00:11.5] PANKO [leaning in]: "Even better."
 [00:11.8–00:13.0] ZIGGY [desperate]: "Then what is it?"
 [00:14.6–00:16.2] PANKO [reverent, slow]: "Triple-cheese... lasagna."
-[00:17.0–00:18.8] ZIGGY [flat]: "You're acting like it's a secret mission."
-[00:19.0–00:19.6] PANKO [dead serious]: "It is."
+[00:17.0–00:19.0] ZIGGY [flat]: "You're acting like it's a secret mission, no cap."
+[00:19.2–00:19.8] PANKO [dead serious]: "It is."
 [00:20.2–00:22.8] PANKO [serious]: "The mission is to eat before anyone asks for a share."
-[00:23.2–00:24.3] ZIGGY [tiny, hopeful]: "...Can I have a share?"
+[00:23.0–00:24.3] ZIGGY [tiny, hopeful]: "...Can I have a share, bestie?"
 [00:24.4–00:24.9] PANKO [gasps]
 [00:25.6–00:26.6] MR. SHELLBY [very slow, deep]: "...Panko."
 [00:27.6–00:29.4] MR. SHELLBY [squinting, slow]: "Are you... on fire?"
-[00:30.0–00:32.4] PANKO [strained, sweating]: "Only... with passion." [pause 0.4] "For work."
-[00:33.2–00:34.6] PANKO [narrowing]: "Okay. New plan."
-[00:38.8–00:40.2] PENNY [brisk]: "Fire drill! Everyone out! Leave everything!"
-[00:40.3–00:40.9] PANKO [heroic shout]: "NEVER."
-[00:46.6–00:48.8] ZIGGY [casual]: "Relax. I brought lasagna for the whole office."
-[00:50.2–00:51.6] PANKO [soft, sincere]: "...For you. The corner piece."
+[00:30.0–00:31.9] PANKO [strained, sweating]: "Only with passion, sir." [pause 0.3] "I'm locked in."
+[00:32.1–00:33.9] MR. SHELLBY [puzzled, very slow]: "...Locked in?" [pause 0.3] "I'll fetch the caretaker."
+[00:34.1–00:35.4] PANKO [narrowing]: "Okay. New plan."
+[00:38.4–00:40.4] PENNY [brisk]: "Fire drill! Everyone out! Leave everything." [quick] "Yes, Panko, that includes the lasagna."
+[00:40.5–00:41.0] PANKO [heroic shout]: "NEVER."
+[00:46.6–00:49.0] ZIGGY [casual]: "Relax, mate. I brought lasagna for the whole office."
+[00:50.2–00:51.9] PANKO [soft, sincere]: "...For you, bestie. The corner piece."
 [00:55.0–00:55.8] ZIGGY [confused]: "...Panko?"
 ```
-Voices: PANKO_V1, ZIGGY_V1 (fast, high, raspy), SHELLBY_V1 (very slow, deep), PENNY_V1 (crisp, confident). All original ElevenLabs Voice Design voices.
-**Caption track (works on mute):** "1:00 PM · LUNCH BREAK" · "🤫" · "NATIONAL TREASURE" · "GOLD?" "MORE VALUABLE" · "DIAMONDS?" "EVEN BETTER" · "🧀 TRIPLE-CHEESE LASAGNA 🧀" · "SECRET MISSION" · "…can I have a share?" · "😱" · "…Panko." · "Are you… on fire?" · "OKAY. NEW PLAN." · "DO NOT DISTURB" · "🚨 FIRE DRILL 🚨" · "NEVER." · "Lasagna for the whole office" · "The corner piece… for you 🥹" · "🐦" · "…Panko?"
+Voices (all British, original ElevenLabs Voice Design): PANKO_V1 (young London), ZIGGY_V1 (fast, high, Mancunian), SHELLBY_V1 (very slow, deep, posh old-school RP), PENNY_V1 (crisp, confident, modern RP). Slang per brand bible §Voice & slang.
+**Caption track (works on mute):** "1:00 PM · LUNCH BREAK" · "🤫" · "NATIONAL TREASURE" · "GOLD?" "MORE VALUABLE" · "DIAMONDS?" "EVEN BETTER" · "🧀 TRIPLE-CHEESE LASAGNA 🧀" · "SECRET MISSION (no cap)" · "…can I have a share, bestie?" · "😱" · "…Panko." · "Are you… on fire?" · "I'm locked in 🔒" · "…Locked in?" · "OKAY. NEW PLAN." · "DO NOT DISTURB" · "🚨 FIRE DRILL 🚨" · "NEVER." · "Lasagna for the whole office" · "The corner piece… for you 🥹" · "🐦" · "…Panko?"
 
 ## 7. Sound & Transitions
 | Time | Music (approved source → search) | SFX (Mixkit / Pixabay / Ghost kit → search) | Transition |
@@ -208,7 +211,7 @@ Music: [titles] — [source/licence attributions from ledger]
 
 ## 12. Approval Checklist (Gate 2)
 - [x] Story, three interruptions and the reversal twist approved (owner, 2026-12-08)
-- [x] Your dialogue: kept word for word (no trim chosen)
+- [ ] **RE-APPROVE:** dialogue updated with British Gen Z slang (owner request #2), including the new Shellby "locked in" line
 - [x] Office lunch setting OK
 - [x] Title: #1 "Don't Touch My Lasagna 🧀" (default; owner can change before Gate 3)
 - [ ] Voice IDs approved (PANKO_V1, ZIGGY_V1, SHELLBY_V1, PENNY_V1)

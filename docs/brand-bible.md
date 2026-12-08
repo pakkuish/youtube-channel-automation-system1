@@ -35,9 +35,18 @@ Never put studio or artist names in prompts. Describe the look instead (licensin
 **Comic language:** speech bubbles in rounded white with a black 4 px stroke. Onomatopoeia ("BONK!", "ZZZ", "*sip*") drawn as bold orange lettering with a black outline. Panel borders appear only on the "comic freeze" beats.
 
 ### Voice
-- A **warm, slightly nasal young-adult voice** that cracks up into a squeak when panicking. Medium-fast pace with comedic pauses.
+- A **warm, slightly nasal young-adult voice with a modern London accent** that cracks up into a squeak when panicking. Medium-fast pace with comedic pauses.
 - Built in **ElevenLabs Voice Design** as an original synthetic voice (no cloning of a real person) and saved as one voice ID, `PANKO_V1`, used forever.
 - Speaks in short lines. Most humour comes from **reaction sounds** ("hm.", "nope.", a tiny "...ow"), so they work for a global audience even without understanding English.
+
+### Voice & slang (owner decision 2026-12-08): British cast, Gen Z slang
+- **All characters are British**, each with a different regional accent so they're easy to tell apart: Panko = young London, Ziggy = Mancunian, Mr. Shellby = posh old-school RP, Penny = crisp modern RP, BEEP = British synthetic, Nai Nai = warm Yorkshire.
+- **Slang levels:**
+  - **Panko and Ziggy:** full Gen Z British. Bruv, mate, no cap, bestie, lowkey, it's giving, ate, peak, locked in, innit, bare (= a lot), the ick, main character, rent free, say less, dead (= hilarious).
+  - **Penny:** "corporate Gen Z" ("let's circle back, bestie").
+  - **BEEP:** uses slang slightly *wrong* ("That lasagna is giving… 450 calories").
+  - **Mr. Shellby and Nai Nai:** never use slang. Shellby **takes slang literally**, a running gag ("Locked in? I'll fetch the caretaker." / "No cap? Then where *is* your cap?").
+- **Global rules:** at most 3–4 slang terms per Short, and each must be clear from context or the visual. The core gag still works on mute. Nothing crude, no swearing (even "mild" UK words like bloody/bollocks/sod), and no slang that's offensive in other countries. Review the slang list every quarter, because Gen Z slang dates fast and dated slang reads as "trying too hard".
 
 ## 2. Supporting cast (every episode uses one or two, never all)
 | Character | Species / look | Role | Running gag |
