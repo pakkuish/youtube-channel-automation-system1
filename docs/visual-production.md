@@ -13,7 +13,7 @@ This keeps the comic identity (panels, bubbles, lettering), which suits the bran
 
 ## Character consistency method
 1. **Model sheet (one-time, owner approves):** front / ¾ / side / back turnaround plus 12 expressions (happy, deadpan, shocked, panic-squeak, guilty side-eye, food-in-love, sleepy, determined, crying-laughing, smug, sad, slow-blink). Generate many, then curate and touch up so all the design-lock markers match.
-2. **Reference-driven generation:** every scene uses the model sheet as the **character reference** (Midjourney omni-reference, Leonardo Character Reference, or a multi-image reference in GPT image / Flux Kontext). Fix the seed per episode where the tool supports it.
+2. **Reference-driven generation:** every scene uses the model sheet as the **character reference** using the **OpenAI image API's multi-reference editing** (chosen tool): every scene request sends the approved model-sheet images (turnaround + the relevant expression) plus the CHARACTER LOCK text. Keep 2–4 reference images per call; more costs more input tokens.
 3. **Prompt structure (always in this order):** `[CHARACTER LOCK] + [action & expression] + [setting] + [camera] + [STYLE STRING] + [negative list]`
 4. **Character lock text:** see `.claude/skills/panda-episode/SKILL.md`. It's the same text every time.
 5. **QC before animating:** ear notch present, teardrop patches, three-hair tuft, green hoodie, pear body. Reject and regenerate if any is missing.
