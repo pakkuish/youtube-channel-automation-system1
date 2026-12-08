@@ -30,8 +30,8 @@ hosts = []
 hosts.append(scene("s1", 0, 2.0,
  """    <div id="s1-cam" class="cam"><img id="s1-img" class="bg" src="assets/img/scene-01.jpg" alt=""></div>
     <div id="s1-title" class="clip" data-start="0.12" data-duration="1.88"><div id="s1-title-in" class="sfx title">DON'T TOUCH<br>MY LASAGNA</div></div>""",
- """.cam{position:absolute;inset:0;} #s1-title{position:absolute;left:0;width:100%;top:340px;text-align:center;}
-    .title{position:relative;font-size:82px;line-height:1.0;}""",
+ """.cam{position:absolute;inset:0;} #s1-title{position:absolute;left:0;width:100%;top:880px;text-align:center;}
+    .title{position:relative;font-size:74px;line-height:1.0;}""",
  """    tl.fromTo("#s1-cam",{scale:1.16,transformOrigin:"55% 38%"},{scale:1.06,duration:2.0,ease:"power2.out"},0);
     tl.fromTo("#s1-title-in",{scale:2.2,opacity:0,rotation:-6},{scale:1,opacity:1,rotation:-3,duration:0.22,ease:"back.out(2.2)"},0.12);
     tl.fromTo("#s1-cam",{x:0},{x:0,keyframes:[{x:-10,duration:0.04},{x:9,duration:0.04},{x:-5,duration:0.04},{x:0,duration:0.04}]},0.33);"""))
@@ -58,15 +58,18 @@ hosts.append(scene("s3", 4.6, 2.9,
     tl.to("#s3-slam-in",{opacity:0,y:-20,duration:0.2,ease:"power2.in"},1.08);"""))
 # s4 7.5-14.9 the four-panel exchange: one framed panel at a time over the blurred page
 panels = [(1,0.0,2.15,439),(2,2.15,5.1,429),(3,5.1,5.9,443),(4,5.9,7.4,443)]
-body = ['    <img id="s4-bg" class="bg" src="assets/img/scene-04-bg.jpg" alt="">']
-js = ['    tl.fromTo("#s4-bg",{scale:1.0},{scale:1.08,duration:7.4,ease:"none"},0);']
+body = ['    <div id="s4-bg" class="dots"></div>']
+js = ['    tl.fromTo("#s4-bg",{scale:1.0},{scale:1.05,duration:7.4,ease:"none"},0);']
 for k,a,b,h in panels:
     body.append(f'    <div id="s4-p{k}" class="clip panel" data-start="{a}" data-duration="{round(b-a,3)}"><div id="s4-p{k}-in" class="card" style="height:{h+24}px;top:{915-(h+24)//2}px"><img src="assets/img/s04-p{k}.jpg" alt=""></div></div>')
     dx = 1100 if k%2 else -1100
     js.append(f'    tl.fromTo("#s4-p{k}-in",{{x:{dx if k>1 else 0},scale:{1 if k>1 else 0.9},opacity:{1 if k>1 else 0}}},{{x:0,scale:1,opacity:1,duration:0.22,ease:"power3.out"}},{a});')
     js.append(f'    tl.fromTo("#s4-p{k}-in img",{{scale:1.0}},{{scale:1.06,duration:{round(b-a,3)},ease:"sine.inOut"}},{a});')
 hosts.append(scene("s4", 7.5, 7.4, "\n".join(body),
- """.panel{position:absolute;inset:0;} .card{position:absolute;left:28px;width:1024px;background:#F7F7F2;border:6px solid #1B1B1E;padding:6px;box-shadow:0 18px 0 rgba(0,0,0,0.35);overflow:hidden;}
+ """.dots{position:absolute;left:-60px;top:-60px;width:1200px;height:2040px;background-color:#1B1B1E;
+      background-image:radial-gradient(circle at 50% 45%, rgba(255,159,28,0.22), rgba(255,159,28,0) 60%), radial-gradient(rgba(247,247,242,0.13) 3.5px, transparent 4px);
+      background-size:100% 100%, 26px 26px;}
+    .panel{position:absolute;inset:0;} .card{position:absolute;left:28px;width:1024px;background:#F7F7F2;border:6px solid #1B1B1E;padding:6px;box-shadow:0 18px 0 rgba(0,0,0,0.35);overflow:hidden;}
     .card img{display:block;width:1000px;height:auto;}""", "\n".join(js)))
 # s5 14.9-17.7 the reveal
 hosts.append(scene("s5", 14.9, 2.8,
@@ -109,6 +112,7 @@ for n,(lx,bw,by,bx,tx,ty,fs) in B.items():
     if n in (2,4,6,8,10): pass
     nxt = {1:7.5, 3:9.65, 5:12.6, 6:13.4, 7:14.9, 8:17.7, 9:21.6, 10:22.33}.get(n)  # never cross a cut / next bubble
     if nxt: b = min(b, nxt)
+    if n+1 in T and n<11: b = min(b, round(T[n+1]['placed']-0.1,2))
     if n==11: b = DUR
     d = round(b-a,2); text = re.sub(r"\s*\[[^\]]*\]\s*"," ",L[n]["text"]).strip().strip('"').replace('" "',' ').replace('"','')
     g = f"b{n}"
@@ -145,11 +149,21 @@ hosts.append(f'      <div id="bubbles" data-composition-id="bubbles" data-compos
 sfx = [("whoosh-cine",0.12,0.55),("cc0-paper-riffle",2.08,0.7),("pixabay-sparkle",2.2,0.45),("cc0-metal-clang",4.72,0.8),
        ("whoosh-1",7.5,0.35),("whoosh-2",9.65,0.35),("whoosh-3",12.6,0.3),("send-swoosh",13.4,0.4),
        ("cc0-swell-short",13.3,0.45),("pixabay-sparkle",14.93,0.6),("wood-hit",20.12,0.9),("whoosh-cine",21.58,0.4)]
+win=[]
+for n in range(1,12):
+    a=T[n]["placed"]-0.12; b=T[n]["placed"]+T[n]["dur"]+0.1
+    if win and a-win[-1][1]<0.6: win[-1][1]=b
+    else: win.append([a,b])
+pts=[{"t":0,"v":1}]
+for a,b in win:
+    pts+= [{"t":round(a-0.15,2),"v":1},{"t":round(a,2),"v":0.4},{"t":round(b,2),"v":0.4},{"t":round(b+0.3,2),"v":1}]
+auto=json.dumps({"version":1,"lanes":[{"target":"volume","points":pts}]}).replace('"','&quot;')
 aud = [f'      <audio id="vo" class="clip" src="assets/audio/vo.wav" data-start="0" data-duration="{DUR}" data-track-index="10" data-volume="1"></audio>',
-       f'      <audio id="music" class="clip" src="assets/audio/music-comical.mp3" data-start="0" data-duration="{DUR}" data-track-index="11" data-volume="0.13" data-fade-out="1.2"></audio>']
+       f'      <audio id="music" class="clip" src="assets/audio/music-comical.mp3" data-start="0" data-duration="{DUR}" data-track-index="11" data-volume="0.3" data-fade-out="1.2" data-automation="{auto}"></audio>']
 for i,(f,t,v) in enumerate(sfx):
     ext = "mp3" if f.startswith("pixabay") else "wav"
     lane = 13 if (f,t) in (("pixabay-sparkle",2.2),("cc0-swell-short",13.3),("send-swoosh",13.4)) else 12
+    if f=="send-swoosh": lane=14
     fd = float(subprocess.run(["ffprobe","-v","error","-show_entries","format=duration","-of","csv=p=0",str(R/f"assets/audio/{f}.{ext}")],capture_output=True,text=True).stdout)
     aud.append(f'      <audio id="fx{i:02d}" class="clip" src="assets/audio/{f}.{ext}" data-start="{t}" data-duration="{round(min(fd,DUR-t),3)}" data-track-index="{lane}" data-volume="{v}"></audio>')
 
