@@ -2,3 +2,4 @@ pipeline/state.json
 pipeline/audit.log
 .env
 __pycache__/
+voices/previews/*.mp3
