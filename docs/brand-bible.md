@@ -1,6 +1,6 @@
 # Brand Bible: the Panda Series
 
-> **Status: DRAFT, awaiting owner approval.** Names, look and voice are proposals. Nothing gets locked until you approve it, because changing a character after launch costs recognition.
+> **Status (2026-12-08):** ✅ Name **Panko**, visual design lock and supporting cast **APPROVED by owner**. ⏳ Voice still to be approved (ElevenLabs samples pending). ⏳ Handle/domain/trademark check pending.
 
 ## 1. The hero
 
