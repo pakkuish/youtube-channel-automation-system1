@@ -8,3 +8,6 @@ voices/EP001/**/*.mp3
 voices/EP001/*.wav
 voices/EP001/*.mp3
 art/references/*.png
+art/EP001/draft-panels/
+art/EP001/animatic-tmp/
+art/**/*.mp4
