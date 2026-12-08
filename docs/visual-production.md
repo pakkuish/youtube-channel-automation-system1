@@ -16,7 +16,7 @@ This keeps the comic identity (panels, bubbles, lettering), which suits the bran
 2. **Reference-driven generation:** every scene uses the model sheet as the **character reference** using the **OpenAI image API's multi-reference editing** (chosen tool): every scene request sends the approved model-sheet images (turnaround + the relevant expression) plus the CHARACTER LOCK text. Keep 2–4 reference images per call; more costs more input tokens.
 3. **Prompt structure (always in this order):** `[CHARACTER LOCK] + [action & expression] + [setting] + [camera] + [STYLE STRING] + [negative list]`
 4. **Character lock text:** see `.claude/skills/panda-episode/SKILL.md`. It's the same text every time.
-5. **QC before animating:** ear notch present, teardrop patches, three-hair tuft, green hoodie, pear body. Reject and regenerate if any is missing.
+5. **QC before animating:** curly brown hair, plaster on the right ear, oval eye patches, bamboo-green zip hoodie, round pear body; for Ziggy, sneakers with no logos. Reject and regenerate if any is missing.
 6. Build a **library** (`Drive:/YT-Studio/_library/`) of approved poses and backgrounds (office, apartment, airport, Nai Nai's house) and reuse them. This is faster and more consistent.
 
 ## Video-generation tool test (week 1)

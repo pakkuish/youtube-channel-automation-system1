@@ -58,14 +58,14 @@ Create `episodes/EP###-<slug>/package.md` with **exactly** these headings, in or
 Cut every 1.5–3 s. Never hold a static frame longer than 3 s without motion, a bubble pop or a camera move.
 
 ## CHARACTER LOCK (paste verbatim at the start of every image prompt with Panko)
-`Panko, an original young adult cartoon panda character: compact round pear-shaped body about 3.5 heads tall, teardrop-shaped black eye patches that tilt down at the outer corners, big glossy dark eyes with a single white highlight, a small notch in the left ear, a tuft of three hairs on top of the head, pink-grey nose, wearing an oversized bamboo-green hoodie with one front kangaroo pocket`
+`Panko, an original young adult cartoon panda character: round pear-shaped body about 3.5 heads tall with a soft cream belly, a mop of curly dark-brown hair on top of his head, a small peach-coloured sticking plaster on his right ear, thick black eyebrows, oval black eye patches, big glossy brown eyes, small black nose, wearing an oversized bamboo-green zip-up hoodie with white drawstrings and a front pocket, and plain green-and-white high-top sneakers`
 
 Cast locks (use when present):
-- Ziggy: `Ziggy, a tiny hyperactive red panda with round brass goggles pushed up on his head, fluffy striped tail`
-- Mr. Shellby: `Mr. Shellby, an elderly tortoise wearing a brown tweed vest and small round spectacles, slow stern expression`
-- Penny: `Penny, a sleek penguin in a fitted navy blazer holding a clipboard, confident posture`
+- Ziggy: `Ziggy, a small hyperactive orange squirrel with a huge fluffy tail and spiky tufted hair, wearing a purple zip-up hoodie over a white T-shirt, black headphones around his neck, olive cargo shorts and plain purple-and-white high-top sneakers with no logos`
+- Mr. Shellby: `Mr. Shellby, an elderly tortoise standing upright with round wire spectacles, a brown tweed jacket over a brown waistcoat, white shirt and dark-red tie, leaning on a wooden walking cane, slow stern expression`
+- Penny: `Penny, a confident red panda office worker with a long ringed tail, wearing a mustard-yellow blazer over a white top, a navy skirt and a blue lanyard with an ID badge`
 - BEEP: `BEEP, a cylindrical white smart speaker with a simple glowing cyan LED face`
-- The Pigeon: `an ordinary grey city pigeon with a smug expression`
+- The Pigeon: `a plump grey city pigeon with an iridescent purple-and-green neck, big round eyes and an orange beak, smug expression`
 - Nai Nai: `Nai Nai, a grandmother panda with small reading glasses on a chain, lavender cardigan, knitting`
 
 STYLE STRING (always at the end): `stylized 3D animated feature-film look, soft rounded shapes, subsurface-scattered fur, warm cinematic lighting, shallow depth of field, vibrant saturated palette, expressive cartoon proportions, clean comic-book framing`

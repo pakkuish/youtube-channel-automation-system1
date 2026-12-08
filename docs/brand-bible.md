@@ -21,11 +21,12 @@ Before locking any name, check the YouTube/TikTok/Instagram handles, the domain,
 ### Visual design lock
 It must be clearly original and **not resemble existing famous animated pandas** (e.g. the DreamWorks kung-fu panda or the bear-brothers cartoon panda). Distinctive markers:
 - Young adult panda, **compact and round**, about 3.5 heads tall, with a pear-shaped body. Not a big, heavy martial-arts build.
-- **Teardrop-shaped eye patches that tilt down at the outer corners**, which gives a permanently "concerned" look that sells deadpan humour.
-- **A small notch in the left ear** (the brand mark, visible in every shot and on merch).
-- **A tuft of three hairs** on top of the head that reacts to emotion: limp when sad, straight up when shocked, curled when in love with food.
-- **Bamboo-green oversized hoodie** with a single kangaroo pocket that always holds a snack. Wardrobe changes go *over* the hoodie (a tie for office episodes, a scarf for travel).
-- Big glossy dark eyes with a single white highlight, and a pink-grey nose.
+> **Owner reference adopted 2026-12-08:** `art/references/cast-sheet-v1.webp` (crops: `art/references/ref-*.png`). It replaces the earlier written markers (teardrop patches, ear notch, three-hair tuft).
+- **A mop of curly dark-brown hair** on top of the head that reacts to emotion: flops when sad, springs straight up when shocked, bounces when in love with food.
+- **A peach sticking plaster on his right ear** (the brand mark, visible in every shot and on merch: "the panda with the plaster").
+- Oval black eye patches, thick expressive black eyebrows, big glossy brown eyes, small black nose, soft cream belly.
+- **Bamboo-green oversized zip-up hoodie** with white drawstrings and a front pocket that always holds a snack. Wardrobe changes go *over* the hoodie (a tie for office episodes, a scarf for travel).
+- Plain green-and-white high-top sneakers (never with logos).
 
 **Style string (paste into every image prompt):**
 `stylized 3D animated feature-film look, soft rounded shapes, subsurface-scattered fur, warm cinematic lighting, shallow depth of field, vibrant saturated palette, expressive cartoon proportions, clean comic-book framing`
@@ -51,9 +52,9 @@ Never put studio or artist names in prompts. Describe the look instead (licensin
 ## 2. Supporting cast (every episode uses one or two, never all)
 | Character | Species / look | Role | Running gag |
 |---|---|---|---|
-| **Ziggy** | Red panda, tiny, hyper, round goggles on head | Best friend, chaos amplifier, conspiracy theorist | "Panko. PANKO. Hear me out." (it's always a terrible idea that turns out to be right once a season) |
-| **Mr. Shellby** | Old tortoise in a tweed vest | Boss / landlord / authority figure | Takes forever to arrive, yet **always appears silently behind Panko at the worst moment**. A slow, deep "...Panko." |
-| **Penny** | Penguin, sleek blazer, clipboard | Over-achieving coworker / rival | Everything she does is perfect. One episode per arc, she fails and Panko secretly helps her |
+| **Ziggy** | Orange squirrel, huge fluffy tail, purple hoodie, headphones round his neck, cargo shorts, purple high-tops (no logos) | Best friend, chaos amplifier, conspiracy theorist | "Panko. PANKO. Hear me out." (it's always a terrible idea that turns out to be right once a season) |
+| **Mr. Shellby** | Old tortoise: round wire specs, tweed jacket and waistcoat, red tie, walking cane | Boss / landlord / authority figure | Takes forever to arrive, yet **always appears silently behind Panko at the worst moment**. A slow, deep "...Panko." |
+| **Penny** | Red panda, mustard-yellow blazer, navy skirt, lanyard with ID badge | Over-achieving coworker / rival | Everything she does is perfect. One episode per arc, she fails and Panko secretly helps her |
 | **BEEP** | Smart speaker with an LED face | Home AI assistant | Mishears every command literally ("Play something relaxing" → plays whale sounds at max volume) |
 | **The Pigeon** | One nameless pigeon | Silent agent of chaos | **Steals Panko's snack in every episode**, the series' signature Easter egg. Viewers hunt for it ("Where's the pigeon?" drives comments) |
 | **Nai Nai** | Grandmother panda, knitting, wise | Life-lesson episodes | Gives a deep piece of advice, then ruins it with a joke |
@@ -94,4 +95,4 @@ Write for **teens and adults who enjoy a family-safe cartoon**: the comedy of ad
 No insults that target appearance, culture or identity. No dangerous stunts kids could copy (add a "Don't try this, Panko is a professional cartoon" card when needed). No romance beyond a sweet crush. No scary content beyond mild suspense. No brand names on screen (parody brands only: "Pear phone", "Bamboogle").
 
 ## 7. Merch and sponsorship readiness
-Assets to own from day one: the logo (Panko face with the ear notch), sticker set (8 expressions), catchphrase typography, the Pigeon. Plush and apparel come later. Sponsorship fit: snacks, family tech, travel, stationery and learning apps. Sponsored episodes must be story-integrated and disclosed (Paid Promotion box).
+Assets to own from day one: the logo (Panko face with the curly hair and ear plaster), sticker set (8 expressions), catchphrase typography, the Pigeon. Plush and apparel come later. Sponsorship fit: snacks, family tech, travel, stationery and learning apps. Sponsored episodes must be story-integrated and disclosed (Paid Promotion box).
