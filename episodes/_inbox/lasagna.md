@@ -1,3 +1,4 @@
+dish: lasagna (owner changed from biryani on 2026-12-08)
 format: short (+ long-form expansion outline)
 pillar: daily-life
 must-keep: food obsession with biryani; repeated interruptions just before the first bite; misunderstandings; possessive suspicious looks, shock, disappointment; physical comedy hiding the food; the "National treasure" dialogue exchange.
