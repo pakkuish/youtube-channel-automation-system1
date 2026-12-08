@@ -12,3 +12,7 @@ art/EP001/draft-panels/
 art/EP001/animatic-tmp/
 art/**/*.mp4
 art/*/scenes/
+edit/*/assets/
+edit/*/renders/
+edit/*/.hyperframes/
+edit/*/node_modules/
