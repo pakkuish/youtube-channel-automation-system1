@@ -18,7 +18,7 @@ Round 2 (2026-12-08): **British accents and Gen Z British slang**, per owner. Ro
 1. Generate **3 previews per character** (Voice Design returns several options per request).
 2. The owner listens and picks one per character (or asks for a re-roll with an adjusted description).
 3. Save the pick as a voice: name `PANKO_V1`, etc. Then record the voice ID below.
-4. Generate the EP001 voice-over from `episodes/EP001-lasagna/package.md` §6. This is only done after the EP001 script is re-approved (the dialogue changed with the slang update).
+4. Generate the EP001 voice-over from `episodes/EP001-lasagna/package.md` §6. The EP001 script (slang version) was re-approved on 2026-12-08.
 
 ## Voice IDs (filled in after approval)
 | Character | Voice ID | Approved |
