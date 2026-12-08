@@ -1,0 +1,200 @@
+[
+  {
+    "n": 1,
+    "start": 5.0,
+    "end": 7.0,
+    "speaker": "ZIGGY",
+    "text": "[curious] Bruv. What are you protecting so carefully?",
+    "file": "/home/user/yt-studio/voices/EP001/lines/01-ziggy.mp3",
+    "dur": 2.925714
+  },
+  {
+    "n": 2,
+    "start": 7.0,
+    "end": 7.9,
+    "speaker": "PANKO",
+    "text": "[low, grave] National treasure.",
+    "file": "/home/user/yt-studio/voices/EP001/lines/02-panko.mp3",
+    "dur": 1.227755
+  },
+  {
+    "n": 3,
+    "start": 8.1,
+    "end": 8.5,
+    "speaker": "ZIGGY",
+    "text": "[excited] Gold?",
+    "file": "/home/user/yt-studio/voices/EP001/lines/03-ziggy.mp3",
+    "dur": 1.306122
+  },
+  {
+    "n": 4,
+    "start": 8.7,
+    "end": 9.5,
+    "speaker": "PANKO",
+    "text": "More valuable.",
+    "file": "/home/user/yt-studio/voices/EP001/lines/04-panko.mp3",
+    "dur": 0.914286
+  },
+  {
+    "n": 5,
+    "start": 9.8,
+    "end": 10.5,
+    "speaker": "ZIGGY",
+    "text": "[gasps] Diamonds?",
+    "file": "/home/user/yt-studio/voices/EP001/lines/05-ziggy.mp3",
+    "dur": 2.037551
+  },
+  {
+    "n": 6,
+    "start": 10.7,
+    "end": 11.5,
+    "speaker": "PANKO",
+    "text": "[leaning in] Even better.",
+    "file": "/home/user/yt-studio/voices/EP001/lines/06-panko.mp3",
+    "dur": 1.306122
+  },
+  {
+    "n": 7,
+    "start": 11.8,
+    "end": 13.0,
+    "speaker": "ZIGGY",
+    "text": "[desperate] Then what is it?",
+    "file": "/home/user/yt-studio/voices/EP001/lines/07-ziggy.mp3",
+    "dur": 2.507755
+  },
+  {
+    "n": 8,
+    "start": 14.6,
+    "end": 16.2,
+    "speaker": "PANKO",
+    "text": "[reverent, slow] Triple-cheese... lasagna.",
+    "file": "/home/user/yt-studio/voices/EP001/lines/08-panko.mp3",
+    "dur": 2.76898
+  },
+  {
+    "n": 9,
+    "start": 17.0,
+    "end": 19.0,
+    "speaker": "ZIGGY",
+    "text": "[flat] You're acting like it's a secret mission, no cap.",
+    "file": "/home/user/yt-studio/voices/EP001/lines/09-ziggy.mp3",
+    "dur": 3.970612
+  },
+  {
+    "n": 10,
+    "start": 19.2,
+    "end": 19.8,
+    "speaker": "PANKO",
+    "text": "[dead serious] It is.",
+    "file": "/home/user/yt-studio/voices/EP001/lines/10-panko.mp3",
+    "dur": 0.679184
+  },
+  {
+    "n": 11,
+    "start": 20.2,
+    "end": 22.8,
+    "speaker": "PANKO",
+    "text": "[serious] The mission is to eat before anyone asks for a share.",
+    "file": "/home/user/yt-studio/voices/EP001/lines/11-panko.mp3",
+    "dur": 3.552653
+  },
+  {
+    "n": 12,
+    "start": 23.0,
+    "end": 24.3,
+    "speaker": "ZIGGY",
+    "text": "[tiny, hopeful] ...Can I have a share, bestie?",
+    "file": "/home/user/yt-studio/voices/EP001/lines/12-ziggy.mp3",
+    "dur": 1.724082
+  },
+  {
+    "n": 13,
+    "start": 25.6,
+    "end": 26.6,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slow, deep] ...Panko.",
+    "file": "/home/user/yt-studio/voices/EP001/lines/13-shellby.mp3",
+    "dur": 0.600816
+  },
+  {
+    "n": 14,
+    "start": 27.6,
+    "end": 29.4,
+    "speaker": "MR. SHELLBY",
+    "text": "[squinting, slow] Are you... on fire?",
+    "file": "/home/user/yt-studio/voices/EP001/lines/14-shellby.mp3",
+    "dur": 2.847347
+  },
+  {
+    "n": 15,
+    "start": 30.0,
+    "end": 31.9,
+    "speaker": "PANKO",
+    "text": "[strained, sweating] Only with passion, sir. I'm locked in.",
+    "file": "/home/user/yt-studio/voices/EP001/lines/15-panko.mp3",
+    "dur": 3.63102
+  },
+  {
+    "n": 16,
+    "start": 32.1,
+    "end": 33.9,
+    "speaker": "MR. SHELLBY",
+    "text": "[puzzled, very slow] ...Locked in? I'll fetch the caretaker.",
+    "file": "/home/user/yt-studio/voices/EP001/lines/16-shellby.mp3",
+    "dur": 2.429388
+  },
+  {
+    "n": 17,
+    "start": 34.1,
+    "end": 35.4,
+    "speaker": "PANKO",
+    "text": "[narrowing] Okay. New plan.",
+    "file": "/home/user/yt-studio/voices/EP001/lines/17-panko.mp3",
+    "dur": 2.194286
+  },
+  {
+    "n": 18,
+    "start": 38.4,
+    "end": 40.4,
+    "speaker": "PENNY",
+    "text": "[brisk] Fire drill! Everyone out! Leave everything. Yes, Panko, that includes the lasagna.",
+    "file": "/home/user/yt-studio/voices/EP001/lines/18-penny.mp3",
+    "dur": 4.91102
+  },
+  {
+    "n": 19,
+    "start": 40.5,
+    "end": 41.0,
+    "speaker": "PANKO",
+    "text": "[heroic shout] NEVER.",
+    "file": "/home/user/yt-studio/voices/EP001/lines/19-panko.mp3",
+    "dur": 0.914286
+  },
+  {
+    "n": 20,
+    "start": 46.6,
+    "end": 49.0,
+    "speaker": "ZIGGY",
+    "text": "[casual] Relax, mate. I brought lasagna for the whole office.",
+    "file": "/home/user/yt-studio/voices/EP001/lines/20-ziggy.mp3",
+    "dur": 3.552653
+  },
+  {
+    "n": 21,
+    "start": 50.2,
+    "end": 51.9,
+    "speaker": "PANKO",
+    "text": "[soft, sincere] ...For you, bestie. The corner piece.",
+    "file": "/home/user/yt-studio/voices/EP001/lines/21-panko.mp3",
+    "dur": 2.690612
+  },
+  {
+    "n": 22,
+    "start": 55.0,
+    "end": 55.8,
+    "speaker": "ZIGGY",
+    "text": "[confused] ...Panko?",
+    "file": "/home/user/yt-studio/voices/EP001/lines/22-ziggy.mp3",
+    "dur": 1.645714
+  }
+]

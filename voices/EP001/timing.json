@@ -1,0 +1,156 @@
+[
+  {
+    "n": 1,
+    "speaker": "ZIGGY",
+    "planned": 5.0,
+    "placed": 5.0,
+    "dur": 2.59
+  },
+  {
+    "n": 2,
+    "speaker": "PANKO",
+    "planned": 7.0,
+    "placed": 7.74,
+    "dur": 1.11
+  },
+  {
+    "n": 3,
+    "speaker": "ZIGGY",
+    "planned": 8.1,
+    "placed": 9.0,
+    "dur": 0.57
+  },
+  {
+    "n": 4,
+    "speaker": "PANKO",
+    "planned": 8.7,
+    "placed": 9.72,
+    "dur": 0.82
+  },
+  {
+    "n": 5,
+    "speaker": "ZIGGY",
+    "planned": 9.8,
+    "placed": 10.69,
+    "dur": 1.83
+  },
+  {
+    "n": 6,
+    "speaker": "PANKO",
+    "planned": 10.7,
+    "placed": 12.67,
+    "dur": 0.64
+  },
+  {
+    "n": 7,
+    "speaker": "ZIGGY",
+    "planned": 11.8,
+    "placed": 13.46,
+    "dur": 1.4
+  },
+  {
+    "n": 8,
+    "speaker": "PANKO",
+    "planned": 14.6,
+    "placed": 15.0,
+    "dur": 2.65
+  },
+  {
+    "n": 9,
+    "speaker": "ZIGGY",
+    "planned": 17.0,
+    "placed": 17.8,
+    "dur": 3.75
+  },
+  {
+    "n": 10,
+    "speaker": "PANKO",
+    "planned": 19.2,
+    "placed": 21.71,
+    "dur": 0.54
+  },
+  {
+    "n": 11,
+    "speaker": "PANKO",
+    "planned": 20.2,
+    "placed": 22.4,
+    "dur": 3.38
+  },
+  {
+    "n": 12,
+    "speaker": "ZIGGY",
+    "planned": 23.0,
+    "placed": 25.93,
+    "dur": 1.52
+  },
+  {
+    "n": 13,
+    "speaker": "MR. SHELLBY",
+    "planned": 25.6,
+    "placed": 27.6,
+    "dur": 0.42
+  },
+  {
+    "n": 14,
+    "speaker": "MR. SHELLBY",
+    "planned": 27.6,
+    "placed": 28.17,
+    "dur": 2.46
+  },
+  {
+    "n": 15,
+    "speaker": "PANKO",
+    "planned": 30.0,
+    "placed": 30.78,
+    "dur": 3.46
+  },
+  {
+    "n": 16,
+    "speaker": "MR. SHELLBY",
+    "planned": 32.1,
+    "placed": 34.39,
+    "dur": 2.26
+  },
+  {
+    "n": 17,
+    "speaker": "PANKO",
+    "planned": 34.1,
+    "placed": 36.8,
+    "dur": 1.11
+  },
+  {
+    "n": 18,
+    "speaker": "PENNY",
+    "planned": 38.4,
+    "placed": 38.4,
+    "dur": 4.81
+  },
+  {
+    "n": 19,
+    "speaker": "PANKO",
+    "planned": 40.5,
+    "placed": 43.36,
+    "dur": 0.7
+  },
+  {
+    "n": 20,
+    "speaker": "ZIGGY",
+    "planned": 46.6,
+    "placed": 46.6,
+    "dur": 3.36
+  },
+  {
+    "n": 21,
+    "speaker": "PANKO",
+    "planned": 50.2,
+    "placed": 50.2,
+    "dur": 2.49
+  },
+  {
+    "n": 22,
+    "speaker": "ZIGGY",
+    "planned": 55.0,
+    "placed": 55.0,
+    "dur": 1.48
+  }
+]

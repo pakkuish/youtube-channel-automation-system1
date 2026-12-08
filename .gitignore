@@ -3,3 +3,7 @@ pipeline/audit.log
 .env
 __pycache__/
 voices/previews/*.mp3
+voices/EP001/**/*.wav
+voices/EP001/**/*.mp3
+voices/EP001/*.wav
+voices/EP001/*.mp3

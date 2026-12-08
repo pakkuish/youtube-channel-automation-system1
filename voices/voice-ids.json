@@ -1,0 +1,22 @@
+{
+  "panko": {
+    "voice_id": "8xtpBcjedGTQBsOwayvY",
+    "option": 2
+  },
+  "ziggy": {
+    "voice_id": "7dQKdpFXPM8yiJ4nqlW6",
+    "option": 1
+  },
+  "shellby": {
+    "voice_id": "Wqd9yCDrBXqHKFgFs3Al",
+    "option": 3
+  },
+  "penny": {
+    "voice_id": "CJYWRjBLozf7nmFFZXKX",
+    "option": 1
+  },
+  "beep": {
+    "voice_id": "EoyofNAgaqOi0EJ2E9hX",
+    "option": 2
+  }
+}

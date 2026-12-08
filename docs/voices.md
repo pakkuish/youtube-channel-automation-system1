@@ -2,7 +2,7 @@
 
 All voices are **original synthetic voices** created with ElevenLabs Voice Design (text-to-voice) from a written description. There is no cloning and no imitation of any real actor or person. Each character gets one saved voice ID, used forever (`PANKO_V1` …). Changing a voice after launch costs recognition.
 
-Status: ⏳ round 2 previews generated; awaiting owner picks.
+Status: ✅ voices chosen and saved to the ElevenLabs library (2026-12-08).
 
 Round 2 (2026-12-08): **British accents and Gen Z British slang**, per owner. Round 1 (neutral accents) is kept in `voices/previews/round1/` for comparison.
 
@@ -23,8 +23,8 @@ Round 2 (2026-12-08): **British accents and Gen Z British slang**, per owner. Ro
 ## Voice IDs (filled in after approval)
 | Character | Voice ID | Approved |
 |---|---|---|
-| Panko | — | — |
-| Ziggy | — | — |
-| Mr. Shellby | — | — |
-| Penny | — | — |
-| BEEP | — | — |
+| Panko | `8xtpBcjedGTQBsOwayvY` (PANKO_V1, round 2 option 2) | ✅ owner, 2026-12-08 |
+| Ziggy | `7dQKdpFXPM8yiJ4nqlW6` (ZIGGY_V1, round 2 option 1) | ✅ owner, 2026-12-08 |
+| Mr. Shellby | `Wqd9yCDrBXqHKFgFs3Al` (SHELLBY_V1, round 2 option 3) | ✅ owner, 2026-12-08 |
+| Penny | `CJYWRjBLozf7nmFFZXKX` (PENNY_V1, round 2 option 1) | ✅ owner, 2026-12-08 |
+| BEEP | `EoyofNAgaqOi0EJ2E9hX` (BEEP_V1, round 2 option 2) | ✅ owner, 2026-12-08 |
