@@ -92,9 +92,12 @@ def cmd_advance(a, s):
 
 def cmd_approve(a, s):
     v = get(s, a.id)
-    if v["stage"] != GATE_AT[a.gate]:
+    names = [n for n, _ in STAGES]
+    # A gate can be approved once the video has reached its review stage; this also
+    # covers re-approval after a rejection (e.g. the script changed after approval).
+    if names.index(v["stage"]) < names.index(GATE_AT[a.gate]):
         sys.exit(f"Gate '{a.gate}' is reviewed at stage '{GATE_AT[a.gate]}'; "
-                 f"{a.id} is at '{v['stage']}'.")
+                 f"{a.id} is only at '{v['stage']}'.")
     v["approvals"][a.gate] = {"by": a.by, "at": now(), "note": a.note}
     audit(f"{a.id} APPROVED gate={a.gate} by={a.by} note={a.note!r}")
     print(f"{a.id}: gate '{a.gate}' approved")
