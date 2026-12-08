@@ -11,6 +11,6 @@ Hook choice: A / B      Decision: APPROVE / REVISE → tagged comments in doc
 ## Gate 3: Final  (12 min)
 - [ ] Watched full cut   - [ ] Audio levels OK   - [ ] Captions correct
 - [ ] Compliance report clean (ledger complete, no unclear licences)   - [ ] AI disclosure set correctly
-- [ ] Advertiser-friendly checklist passed   - [ ] Thumbnail chosen: A / B / C   - [ ] Title chosen: #__
+- [ ] Advertiser-friendly checklist passed   - [ ] Audience: not made for kids, content is general-audience (brand bible §6a)   - [ ] Thumbnail chosen: A / B / C   - [ ] Title chosen: #__
 - [ ] Publish slot: ____________ (timezone ___)
 Decision: APPROVE TO PUBLISH / CHANGES → note:

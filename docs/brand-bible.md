@@ -74,6 +74,13 @@ Never put studio or artist names in prompts. Describe the look instead (licensin
 - **Seasonal:** holiday episodes (global holidays, rotated), back-to-school, summer travel.
 - **Running continuity:** BEEP gets one "software update" per season that changes its personality.
 
+## 6a. Audience positioning (owner decision: general audience, not made for kids)
+Write for **teens and adults who enjoy a family-safe cartoon**: the comedy of adulting (jobs, bosses, bills, Mondays, tech, travel, friendship). Kids may enjoy it too, but they are not the target.
+- **Do:** workplace, tech, travel and adult everyday-life situations; dry and deadpan humour; references to grown-up routines (commutes, meetings, rent, gym, coffee).
+- **Avoid (signals of kid-directed content):** "for kids / kids cartoon / children" in titles, tags or descriptions; nursery rhymes, ABC/counting or educational-for-toddlers formats; toy unboxing or play-pretend; baby-talk voices; storylines centred on young children as the audience. Nai Nai's life lessons are written for grown-ups (her grandchild is an adult Panko).
+- **Metadata:** target keywords like "funny animation", "relatable comedy", "office humor" and "animated short". Never "kids".
+- Every video: Audience = **"No, it's not made for kids"**, re-confirmed at Gate 3.
+
 ## 6. Family-friendly rules (every script)
 No insults that target appearance, culture or identity. No dangerous stunts kids could copy (add a "Don't try this, Panko is a professional cartoon" card when needed). No romance beyond a sweet crush. No scary content beyond mild suspense. No brand names on screen (parody brands only: "Pear phone", "Bamboogle").
 

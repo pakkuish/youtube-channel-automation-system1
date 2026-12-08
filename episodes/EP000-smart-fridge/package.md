@@ -164,4 +164,4 @@ Music: [title] — [source/licence attribution from ledger]
 - [ ] Title choice: #__
 - [ ] Voice IDs exist (PANKO_V1, BEEP_V1, SHELLBY_V1, FRIDGE_V1)
 - [ ] Family-friendly check passed
-- [ ] Audience: not made for kids / made for kids
+- [ ] Audience: **not made for kids** (general audience, channel decision). Content checked against brand bible §6a

@@ -28,7 +28,7 @@ If a claim lands on a properly licensed track: dispute with the ledger evidence.
 - [ ] Claims sourced (sources listed in the description for factual niches)
 - [ ] Finance/health topics: "educational, not advice" disclaimer, no guarantees
 - [ ] Title/thumbnail match the content (no bait-and-switch)
-- [ ] Made-for-kids setting correct
+- [ ] Audience set to **"No, it's not made for kids"** (channel decision) AND the content really is general-audience (brand bible §6a). If not, rework it or set it to MFK
 - [ ] Paid promotion box ticked if sponsored
 
 ## 6. Platform policies

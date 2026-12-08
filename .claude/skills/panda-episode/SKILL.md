@@ -32,7 +32,7 @@ Create `episodes/EP###-<slug>/package.md` with **exactly** these headings, in or
 ## 9. Hashtags & Keywords
 ## 10. Retention Risk Review (per-second risk map + fixes applied / suggested)
 ## 11. Platform Variants (YT Shorts / TikTok / Reels / long-form differences)
-## 12. Approval Checklist (Gate 2 items for the owner)
+## 12. Approval Checklist (Gate 2 items for the owner; always includes "Audience: not made for kids, content written for general audience per brand bible §6a")
 ```
 
 ## Story rules
@@ -42,7 +42,7 @@ Create `episodes/EP###-<slug>/package.md` with **exactly** these headings, in or
 4. Twists must be *fair*: set them up visually earlier (a plant-and-payoff). Rotate twist types: reversal, reveal, the simple solution was there all along, the cast member was right, the Pigeon did it, a callback to an earlier episode.
 5. **Global comedy:** the core gag must work on mute (visual and physical). Dialogue adds a second layer. Avoid idioms and wordplay that don't translate, or give the pun a visual too.
 6. Emotional beat: one sincere moment in long-form; in Shorts, a 1-second warm button (a hug, sharing the snack).
-7. Family-friendly rules from the brand bible apply. Parody brands only.
+7. Family-friendly rules (brand bible §6) and **general-audience positioning (§6a)** apply: the channel is NOT made for kids. Write for teens and adults; never use "kids" or "for children" wording, toddler formats or kid-directed themes. If an idea is inherently kid-directed, flag it to the owner instead of writing it. Parody brands only.
 8. Vary structure: check `episodes/` for the last 10 packages and don't repeat the same twist type or opening shot back to back.
 
 ## Shorts timing grid (45 s example; scale proportionally)

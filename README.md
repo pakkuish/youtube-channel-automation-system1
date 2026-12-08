@@ -48,7 +48,8 @@ python3 pipeline/studio.py approve <id> --gate script --note "ok"
 ## Status
 - [x] Operating system, SOPs, compliance and agent prompts
 - [x] Niche: original panda character comedy (Panko)
-- [ ] **Owner approvals:** name, design lock, voice, audience setting (see brand-bible.md, publishing-schedule.md)
+- [x] Audience: general audience, not made for kids (2026-12-08)
+- [ ] **Owner approvals:** name, design lock, voice (see brand-bible.md, publishing-schedule.md)
 - [ ] Owner scripts → `episodes/_inbox/`
 - [ ] Brand kit (name, logo, colours, voice)
 - [ ] Tool accounts and API keys (owner creates them; keys are never stored in the repo)

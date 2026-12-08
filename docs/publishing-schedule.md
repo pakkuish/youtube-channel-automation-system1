@@ -1,11 +1,12 @@
 # Publishing Schedule
 
-## Audience setting: decide before the first upload ⚠️
-YouTube requires every video to be marked **"made for kids" (MFK)** or not. Animated cartoon characters are one of the factors YouTube and regulators (COPPA/FTC) look at.
-- **MFK videos:** no comments, no notification bell, no personalised ads (much lower RPM), no end screens or cards, and Shorts reach is limited. A huge problem for a brand that lives on comments ("Where's the Pigeon?").
-- **Recommended positioning: a general audience (teens and adults) that is family-safe.** Office, tech, travel and adulting humour, written for 13+ sensibilities, with no kid-targeted themes (toys, nursery rhymes, "for kids" in titles). Then videos can honestly be set to "No, not made for kids".
-- If an episode *is* aimed at young children, it **must** be set to MFK. Never mislabel, because the penalties are legal, not just reach.
-**This is your decision.** I'll write to whichever positioning you choose.
+## Audience setting: DECIDED, general audience, **not made for kids** ✅
+Owner decision (2026-12-08): the channel is a **family-safe comedy for a general audience (teens and adults)**. Every upload is set to **"No, it's not made for kids"**. This keeps comments, notifications, personalised ads, end screens and full Shorts reach.
+
+The label has to stay *true*, so every script is written for a general audience (rules in brand-bible.md §6a), and every video is re-checked at Gate 3:
+- If an episode turns out to be primarily aimed at young children, it gets set to "made for kids" (or reworked). Never mislabel: the penalties are legal (COPPA/FTC), not just reach.
+- YouTube can override the setting. If it does, review the flagged video against §6a instead of fighting it blindly.
+- TikTok and Instagram: post from standard (non-kids) accounts with normal age settings.
 
 ## Cadence
 | Phase | Shorts (YT + TikTok + Reels) | Long-form | Notes |
