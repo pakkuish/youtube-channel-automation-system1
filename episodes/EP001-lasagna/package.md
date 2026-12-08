@@ -3,38 +3,39 @@
 > **Originality note:** the owner's script borrows the comedic *flavour* of a well-known Telugu film scene (food possessiveness, repeated interruptions, reaction comedy). This package recreates the flavour only. Panko's expressions are his own design, and there is no real actor's likeness, name, impression or film reference in the visuals, voice, title, tags or description.
 
 ## 0. Summary
-- **Logline:** On his lunch break, Panko guards a tray of triple-cheese lasagna like a national treasure, but every time the spoon gets close, someone else crashes in.
+- **Logline:** On his lunch break, Panko guards a tray of triple-cheese lasagna like a national treasure, but every time the fork gets close, someone else crashes in.
 - **Pillar:** office (owner tagged daily-life; moved to an office lunch break so the interruptions arrive naturally) | **Format:** Short 9:16, 57 s, plus a long-form outline in §11
 - **Cast:** Panko, Ziggy, Mr. Shellby, Penny, the Pigeon
 - **Twist type:** reversal (EP000 used simple-solution, so this varies it) | **Hook type:** mystery-object
 - **Arc:** standalone. Plants "lasagna" as a running obsession. Food comedy travels globally, so it's a good first episode for multi-language audio tracks.
 
 ## 1. Enhanced Story
-1:00 PM, the office. Extreme close-up: two suspicious eyes darting left… right… Pull back: Panko is hunched over his desk, hugging a foil tray like a vault. He peels one corner: golden light, rising steam, a heavenly choir. Triple-cheese lasagna. The spoon rises…
+1:00 PM, the office. Extreme close-up: two suspicious eyes darting left… right… Pull back: Panko is hunched over his desk, hugging a foil tray like a vault. He peels one corner: golden light, rising steam, a heavenly choir. Triple-cheese lasagna. The fork rises…
 **Interruption 1, Ziggy.** Ziggy pops up over the cubicle wall: *"What are you protecting so carefully?"* What follows is the owner's "National treasure" exchange, kept word for word as a fast back-and-forth ending in the dramatic reveal *"Triple-cheese lasagna."* and *"The mission is to eat before anyone asks for a share."* A beat. Ziggy, tiny voice: *"…Can I have a share?"* Panko gasps and stuffs the whole tray inside his hoodie.
 **Interruption 2, Mr. Shellby.** *"…Panko."* The boss is right behind him (of course). Steam curls out of Panko's hoodie collar. Shellby squints: *"Are you… on fire?"* Panko, sweating: *"Only… with passion. For work."* Shellby nods very slowly and leaves very slowly. (Misunderstanding plus overreaction.)
-**"Okay. New plan."** Panko builds a desk fortress: a stapler wall, a turned monitor, a "DO NOT DISTURB" sticky note, the lamp aimed outward like a searchlight. The tray opens. The spoon rises…
+**"Okay. New plan."** Panko builds a desk fortress: a stapler wall, a turned monitor, a "DO NOT DISTURB" sticky note, the lamp aimed outward like a searchlight. The tray opens. The fork rises…
 **Interruption 3, the steam.** The lasagna steam drifts up to the smoke detector (plant: the steam escaping his hoodie earlier). BEEEEP. Penny marches through: *"Fire drill! Everyone out! Leave everything!"* Panko: *"NEVER."* Slow-motion heroic exit, cradling the lasagna like a rescued treasure. Coworkers applaud, believing he saved something important (misunderstanding).
 Outside, a bench. Finally. **Slow blink to camera.**
 **Twist (reversal):** THUNK. Ziggy drops a giant lasagna tray beside him: *"Relax. I brought lasagna for the whole office."* Panko's jaw falls and his tuft curls into a heart.
-**Warm button:** Moved, Panko offers Ziggy his chicken corner piece, his most precious bite… and the Pigeon snatches it mid-handover. Both stare.
+**Warm button:** Moved, Panko offers Ziggy the crispy corner piece, his most precious bite… and the Pigeon snatches it mid-handover. Both stare.
 **Loop:** Panko silently wraps both arms around Ziggy's giant lasagna tray, eyes darting left… right… (matching frame 1). Ziggy: *"…Panko?"*
 
 **Changelog**
-- **Kept:** the lasagna obsession, possessive and suspicious looks, shock and disappointment, repeated interruptions just before the first bite, misunderstandings, overreactions, hiding the food, frantic physical comedy, and the full owner-written "National treasure" dialogue (one word trimmed for timing: "Then what is it?" stays; nothing else changed).
+- **Kept:** the lasagna obsession, possessive and suspicious looks, shock and disappointment, repeated interruptions just before the first bite, misunderstandings, overreactions, hiding the food, frantic physical comedy, and the full owner-written "National treasure" dialogue, word for word (owner chose no trim). The only change is the dish: "Chicken biryani." became "Triple-cheese lasagna.", per the owner on 2026-12-08.
 - **Added:**
   - The office lunch-break setting, a natural source of interruptions that fits the general-audience positioning.
   - The three-interruption escalation: friend, then boss, then fire drill.
   - Steam as a plant that pays off in the fire drill.
   - The reversal twist (the "share-asker" brought a feast).
   - The warm corner-piece offer, the required Pigeon steal, one "Okay. New plan.", one slow blink, and the loop ending.
+- **Owner change (2026-12-08):** the dish is now lasagna instead of biryani. Chosen over tiramisu because the steam gags ("Are you… on fire?" and the fire drill) need a hot dish. The "leg piece" became the crispy *corner piece*.
 - **Removed:** nothing from the owner's concept.
 
 ## 2. Scene Breakdown
 | # | Time | Shot | Location | Action | Panko expression | Comic reaction / effect | Mode |
 |---|---|---|---|---|---|---|---|
 | 1 | 0.0–2.0 | ECU → pull back | Office desk | Eyes dart L/R, then reveal: Panko hugging a foil tray like a vault | Suspicious, narrowed | "shifty eyes" SFX, caption "1:00 PM LUNCH BREAK" | AI-VIDEO |
-| 2 | 2.0–5.0 | Close-up | Desk | Peels one corner: golden light, steam, spoon rises | Awe → hungry, tuft curls | Choir "aaah", sparkle | AI-VIDEO |
+| 2 | 2.0–5.0 | Close-up | Desk | Peels one corner: golden light, steam, fork rises | Awe → hungry, tuft curls | Choir "aaah", sparkle | AI-VIDEO |
 | 3 | 5.0–7.0 | Medium | Cubicle wall | Ziggy pops up; Panko slams the tray shut | Startled, then guarded | "POP!" lettering | ANIM-COMIC |
 | 4 | 7.0–14.0 | Fast shot/reverse | Cubicle | The "National treasure" exchange, a cut on every line, each a punch-in closer | Smug secrecy, building | Sparkle on "gold" / "diamonds" | ANIM-COMIC |
 | 5 | 14.0–17.0 | Low angle, dramatic | Desk | Opens the tray like a treasure chest: "Triple-cheese lasagna." | Proud, reverent | Spotlight beam, choir hit | ANIM-COMIC |
@@ -43,7 +44,7 @@ Outside, a bench. Finally. **Slow blink to camera.**
 | 8 | 25.0–30.0 | Over-the-shoulder | Desk | Mr. Shellby behind him; steam curling from the hoodie collar. "Are you… on fire?" | Frozen, sweat drop | Smash zoom on Shellby, slow "dun" | ANIM-COMIC |
 | 9 | 30.0–33.0 | Medium | Desk | "Only… with passion. For work." Shellby nods slowly and exits slowly | Forced grin, eye twitch | A slow "creak" for each step | ANIM-COMIC |
 | 10 | 33.0–35.0 | ECU | — | "Okay. New plan." | Narrowed, scheming | Brand plan sting, panel wipe | LOOP |
-| 11 | 35.0–38.0 | Top-down montage | Desk | Stapler wall, monitor turned, "DO NOT DISTURB" note, lamp as searchlight; spoon rises | Determined → blissful | Quick "thunk-thunk" build SFX | ANIM-COMIC |
+| 11 | 35.0–38.0 | Top-down montage | Desk | Stapler wall, monitor turned, "DO NOT DISTURB" note, lamp as searchlight; fork rises | Determined → blissful | Quick "thunk-thunk" build SFX | ANIM-COMIC |
 | 12 | 38.0–41.0 | Tilt up → medium | Ceiling / office | Steam reaches the smoke detector, the alarm blares, Penny: "Fire drill!", Panko: "NEVER." | Panic → heroic | Red flashing light, alarm | AI-VIDEO |
 | 13 | 41.0–44.0 | Slow-mo tracking | Office corridor | Heroic carry of the lasagna; coworkers applaud | Noble, a single tear | Epic choir, slow-mo whoosh | AI-VIDEO |
 | 14 | 44.0–46.0 | Medium | Park bench | Sits; slow blink to camera | Deadpan exhaustion | Bird chirp, silence | LOOP (slow blink) |
@@ -81,7 +82,7 @@ ZIGGY (confused): ...Panko?
 ## 4. Image Prompts
 `[LOCK]` = the CHARACTER LOCK from the skill. `[STYLE]` = the style string. Negative on all: `no text, no logos, no watermark, no extra limbs, no realistic animal, no human characters, no brand names`. Aspect ratio 9:16. The lasagna is always rendered the same way: `a foil-lidded tray of triple-cheese lasagna with thick layered pasta sheets, rich tomato sauce, bubbling golden melted mozzarella with crispy browned corners and a basil leaf on top, gently steaming`.
 1. `[LOCK], extremely suspicious narrowed eyes glancing sideways, hunched over an office desk hugging a closed foil tray protectively with both arms, cosy open-plan office with cubicle walls, desk plant and coffee mug, extreme close-up on the eyes pulling back to medium, warm midday light, [STYLE]`
-2. `[LOCK], awestruck face lit by golden light, three-hair tuft curled, peeling back the corner of a foil-lidded tray of triple-cheese lasagna with thick layered pasta sheets, rich tomato sauce, bubbling golden melted mozzarella with crispy browned corners and a basil leaf on top, gently steaming, spoon raised, close-up 50mm, glowing warm rim light, [STYLE]`
+2. `[LOCK], awestruck face lit by golden light, three-hair tuft curled, peeling back the corner of a foil-lidded tray of triple-cheese lasagna with thick layered pasta sheets, rich tomato sauce, bubbling golden melted mozzarella with crispy browned corners and a basil leaf on top, gently steaming, fork raised, close-up 50mm, glowing warm rim light, [STYLE]`
 3. `[LOCK], startled and guarded, slamming a foil tray shut, Ziggy, a tiny hyperactive red panda with round brass goggles pushed up on his head, fluffy striped tail, popping up over the cubicle wall with a curious grin, medium shot, bright office light, [STYLE]`
 4. `[LOCK], smug secretive expression leaning toward camera, Ziggy, a tiny hyperactive red panda with round brass goggles pushed up on his head, fluffy striped tail, leaning over the cubicle wall wide-eyed, alternating close-ups, shallow depth of field, [STYLE]`
 5. `[LOCK], proud reverent expression, opening the lasagna tray like a treasure chest, beam of golden light shooting up from it, a foil-lidded tray of triple-cheese lasagna with thick layered pasta sheets, rich tomato sauce, bubbling golden melted mozzarella with crispy browned corners and a basil leaf on top, gently steaming, low-angle dramatic shot 24mm, dark vignette with a spotlight, [STYLE]`
@@ -90,17 +91,17 @@ ZIGGY (confused): ...Panko?
 8. `[LOCK] in the foreground frozen with a cartoon sweat drop, wisps of steam curling out of his hoodie collar, his hoodie bulging, Mr. Shellby, an elderly tortoise wearing a brown tweed vest and small round spectacles, slow stern expression, standing right behind him squinting, over-the-shoulder shot, office background, [STYLE]`
 9. `[LOCK], forced wide grin with one eye twitching, sweat drops, steam from the hoodie collar, Mr. Shellby, an elderly tortoise wearing a brown tweed vest and small round spectacles, slow stern expression, walking away very slowly in the background, medium shot, [STYLE]`
 10. `[LOCK], narrowed scheming eyes, paw on chin, dramatic rim lighting, extreme close-up, [STYLE]`
-11. `top-down view of an office desk turned into a fortress: a wall of staplers and books, a monitor turned sideways as a shield, a desk lamp pointing outward like a searchlight, a yellow sticky note, [LOCK] sitting blissfully in the middle with the open lasagna tray and a raised spoon, [STYLE]`
+11. `top-down view of an office desk turned into a fortress: a wall of staplers and books, a monitor turned sideways as a shield, a desk lamp pointing outward like a searchlight, a yellow sticky note, [LOCK] sitting blissfully in the middle with the open lasagna tray and a raised fork, [STYLE]`
 12. `ceiling smoke detector with a red flashing light as a wisp of lasagna steam reaches it, below: [LOCK] panicking with the lasagna clutched to his chest, Penny, a sleek penguin in a fitted navy blazer holding a clipboard, confident posture, marching and pointing to the exit, red emergency light wash, medium shot, [STYLE]`
 13. `[LOCK], noble heroic expression with a single tear, carrying the lasagna tray cradled in both arms in slow motion down an office corridor, blurred office coworkers (cartoon animals only) applauding on both sides, hair and hoodie flowing, tracking shot, epic golden backlight, [STYLE]`
 14. `[LOCK], deadpan exhausted half-closed eyes looking straight into camera, sitting on a park bench outside an office building holding the lasagna tray, medium shot, soft daylight, [STYLE]`
 15. `[LOCK], jaw dropped, three-hair tuft curled into a heart shape, Ziggy, a tiny hyperactive red panda with round brass goggles pushed up on his head, fluffy striped tail, casually setting down a giant family-size baking tray of steaming bubbling lasagna next to him on the bench, wide shot, [STYLE]`
-16. `[LOCK], warm sincere smile, offering a golden fried chicken corner piece to Ziggy, a tiny hyperactive red panda with round brass goggles pushed up on his head, fluffy striped tail, an ordinary grey city pigeon with a smug expression swooping between them snatching the corner piece mid-air, feathers floating, medium shot, [STYLE]`
+16. `[LOCK], warm sincere smile, offering a crispy golden corner square of lasagna to Ziggy, a tiny hyperactive red panda with round brass goggles pushed up on his head, fluffy striped tail, an ordinary grey city pigeon with a smug expression swooping between them snatching the corner piece mid-air, feathers floating, medium shot, [STYLE]`
 17. `[LOCK], extremely suspicious narrowed eyes glancing sideways, hugging a giant family-size baking tray of steaming lasagna protectively with both arms, Ziggy beside him looking confused, extreme close-up matching the opening composition, [STYLE]`
 
 ## 5. Video Prompts
 - **S1:** `Start frame: scene 1 keyframe. Motion: 0–1.2s eyes dart left then right in two snappy moves; 1.2–2s camera pulls back to reveal Panko hugging the tray tighter. Camera: fast pull-back. Expression: suspicious throughout. Physics: snappy cartoon timing. Keep character design exactly as the start frame. Duration: 5s (use 2s). No text, no new characters.`
-- **S2:** `Start frame: scene 2 keyframe. Motion: 0–1.5s the paw peels back the foil corner; 1.5–2.5s golden light and steam rise; 2.5–3s the spoon lifts toward the mouth. Camera: slow push-in. Expression: awe → hungry. Keep design. Duration: 5s (use 3s). No text.`
+- **S2:** `Start frame: scene 2 keyframe. Motion: 0–1.5s the paw peels back the foil corner; 1.5–2.5s golden light and steam rise; 2.5–3s the fork lifts toward the mouth. Camera: slow push-in. Expression: awe → hungry. Keep design. Duration: 5s (use 3s). No text.`
 - **S7:** `Start frame: scene 7 keyframe. Motion: 0–0.5s gasp with a body recoil; 0.5–1.5s frantically stuffs the tray into the hoodie, the hoodie inflating; 1.5–2s the red panda ducks out of frame. Camera: static with a small shake. Squash-and-stretch. Keep design. Duration: 5s (use 2s). No text.`
 - **S12:** `Start frame: scene 12 keyframe. Motion: 0–1s a steam wisp rises into the smoke detector; 1–2s the red light flashes and the room turns red; 2–3s the penguin marches through pointing, Panko clutches the tray tighter. Camera: tilt down from the ceiling to Panko. Keep design. Duration: 5s (use 3s). No text.`
 - **S13:** `Start frame: scene 13 keyframe. Motion: slow-motion walk toward camera cradling the tray, hoodie flowing, background characters clapping. Camera: slow backward tracking. Expression: noble, one tear rolls. Keep design. Duration: 5s (use 3s, ramped to slow-mo). No text.`
@@ -206,10 +207,10 @@ Music: [titles] — [source/licence attributions from ledger]
   6. *Button (7:15–7:45):* the Pigeon finally wins, then the end screen "Stay snacky!" with the next episode.
 
 ## 12. Approval Checklist (Gate 2)
-- [ ] Story, three interruptions and the reversal twist approved
-- [ ] Your dialogue: keep word for word / allow the "Secret mission?" trim
-- [ ] Office lunch setting OK (instead of a home setting)
-- [ ] Title choice: #__
+- [x] Story, three interruptions and the reversal twist approved (owner, 2026-12-08)
+- [x] Your dialogue: kept word for word (no trim chosen)
+- [x] Office lunch setting OK
+- [x] Title: #1 "Don't Touch My Lasagna 🧀" (default; owner can change before Gate 3)
 - [ ] Voice IDs approved (PANKO_V1, ZIGGY_V1, SHELLBY_V1, PENNY_V1)
 - [ ] Originality: no real actor likeness, name or film reference anywhere ✔
 - [ ] Family-friendly check passed (the fire-drill gag is a drill, not a real fire)
