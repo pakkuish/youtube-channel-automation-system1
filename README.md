@@ -1,4 +1,4 @@
-# YT Studio — AI-Assisted YouTube Channel Operating System
+# YT Studio — Panko the Panda: AI-Assisted Animated Comedy Channel
 
 Faceless channel: long-form plus Shorts. English (US/UK/CA/AU) first, with a Hindi version later. Tool budget: $50–150/month.
 **Rule zero: nothing is published without the owner's explicit approval.** The pipeline enforces this (see `pipeline/`).
@@ -22,6 +22,12 @@ Faceless channel: long-form plus Shorts. English (US/UK/CA/AU) first, with a Hin
 ## Layout
 | Path | Purpose |
 |---|---|
+| `docs/brand-bible.md` | Panko's character, cast, catchphrases, running gags, arcs, family-friendly rules |
+| `docs/visual-production.md` | Comic + animation production model, character consistency, formats, sound |
+| `docs/publishing-schedule.md` | Audience (made-for-kids) decision, cadence, posting times, weekly grid |
+| `.claude/skills/panda-episode/` | Idea/script → full 12-part production package |
+| `episodes/` | `_inbox/` for your ideas; one folder per episode (EP000 = sample) |
+| `pipeline/analytics.py` | Ranks pillars, cast, twists and hooks; recommends the next content mix |
 | `docs/stack.md` | Tool stack and monthly costs within budget |
 | `docs/workflow-sop.md` | The 18-step production SOP, approval gates, deliverables per video |
 | `docs/compliance.md` | Copyright, reused/inauthentic-content, AI disclosure and advertiser-friendly rules |
@@ -41,7 +47,9 @@ python3 pipeline/studio.py approve <id> --gate script --note "ok"
 
 ## Status
 - [x] Operating system, SOPs, compliance and agent prompts
-- [ ] **Niche confirmation** (owner) → Niche Opportunity Report, competitor analysis, revenue model
+- [x] Niche: original panda character comedy (Panko)
+- [ ] **Owner approvals:** name, design lock, voice, audience setting (see brand-bible.md, publishing-schedule.md)
+- [ ] Owner scripts → `episodes/_inbox/`
 - [ ] Brand kit (name, logo, colours, voice)
 - [ ] Tool accounts and API keys (owner creates them; keys are never stored in the repo)
 - [ ] First 4 scripts → pilot video

@@ -32,3 +32,24 @@ Gates are implemented as n8n **Wait → Resume via webhook** nodes. The approval
 | Channel strike/claim | Ledger evidence per asset | Appeal with the evidence. Pause publishing pending review |
 | Account compromise | 2FA, brand account with owner as primary owner | Google account recovery. Revoke OAuth tokens |
 | Tool outage (ElevenLabs etc.) | Azure TTS fallback voice pre-configured | Switch the provider node |
+
+## Panda series: end-to-end flow
+```
+ Idea/script ──▶ [Intake]  episodes/_inbox/*.md  or  n8n Form / Telegram message
+                    │
+                    ▼
+ [Enhance]  panda-episode skill (Claude) ──▶ episodes/EP###/package.md (12 sections)
+                    │
+                    ▼  GATE 2 (owner approves story + title)
+ [Keyframes] image prompts ──▶ image API with model-sheet reference ──▶ QC checklist ──▶ 04_visuals/
+ [Voice]     VO script ──▶ ElevenLabs (fixed voice IDs) ──▶ 03_vo/*.mp3 + SRT
+ [Motion]    AI-VIDEO scenes ──▶ video API ;  ANIM-COMIC scenes ──▶ HyperFrames ;  LOOPs ──▶ library
+ [Sound]     cue sheet ──▶ library search ──▶ asset-ledger.csv rows (blocked if licence unclear)
+ [Assemble]  HyperFrames / CapCut ──▶ 9:16 master + platform variants ──▶ thumbnails (Canva)
+                    │
+                    ▼  GATE 3 (owner watches the cut, picks the thumbnail and slot)
+ [Publish]   YouTube API (private + publishAt) ; TikTok / IG via scheduler, per publishing-schedule.md
+ [Learn]     WF7 exports stats ──▶ templates/performance-log.csv ──▶ pipeline/analytics.py
+             ──▶ weekly report + recommended pillar mix ──▶ Research Agent picks next ideas ──▶ owner
+```
+Tag every video in the performance log with `pillar`, `cast`, `twist_type` and `hook_type` (they're in each package's Summary). That's what lets the analytics learn *which kinds of stories* win, not just which videos.

@@ -1,0 +1,81 @@
+# Brand Bible: the Panda Series
+
+> **Status: DRAFT, awaiting owner approval.** Names, look and voice are proposals. Nothing gets locked until you approve it, because changing a character after launch costs recognition.
+
+## 1. The hero
+
+**Working name: PANKO** (alternatives: *Dumpling*, *Bambu*). It's short, easy to say in any language, and a little funny (panko = breadcrumbs). It also makes a good handle: @PankoThePanda.
+Before locking any name, check the YouTube/TikTok/Instagram handles, the domain, and a trademark search (USPTO/WIPO, classes 25 apparel, 28 toys, 41 entertainment).
+
+| Trait | Definition | How it shows on screen |
+|---|---|---|
+| Funny | Physical comedy plus deadpan reactions | Freezes mid-action, slow blink to camera |
+| Clever | Solves problems with absurd but *working* plans | "Okay. New plan." followed by a ridiculous contraption that technically works |
+| Curious | Must press every button and open every box | Leans into frame, eyes go huge, a tiny "ooh" |
+| Relatable | Wants simple things: snacks, sleep, Wi-Fi, being liked | Every story starts from an everyday want |
+| Slightly mischievous | Bends rules, never mean, always owns up | A guilty side-eye, then makes it right by the end |
+
+**Core flaw (engine of every story):** Panko overcomplicates simple things. The twist usually reveals the simple answer was there all along, or that the overcomplication accidentally worked.
+**Heart:** Panko is loyal. Whenever a choice has to be made, Panko picks the friend over the snack, and that's the emotional beat.
+
+### Visual design lock
+It must be clearly original and **not resemble existing famous animated pandas** (e.g. the DreamWorks kung-fu panda or the bear-brothers cartoon panda). Distinctive markers:
+- Young adult panda, **compact and round**, about 3.5 heads tall, with a pear-shaped body. Not a big, heavy martial-arts build.
+- **Teardrop-shaped eye patches that tilt down at the outer corners**, which gives a permanently "concerned" look that sells deadpan humour.
+- **A small notch in the left ear** (the brand mark, visible in every shot and on merch).
+- **A tuft of three hairs** on top of the head that reacts to emotion: limp when sad, straight up when shocked, curled when in love with food.
+- **Bamboo-green oversized hoodie** with a single kangaroo pocket that always holds a snack. Wardrobe changes go *over* the hoodie (a tie for office episodes, a scarf for travel).
+- Big glossy dark eyes with a single white highlight, and a pink-grey nose.
+
+**Style string (paste into every image prompt):**
+`stylized 3D animated feature-film look, soft rounded shapes, subsurface-scattered fur, warm cinematic lighting, shallow depth of field, vibrant saturated palette, expressive cartoon proportions, clean comic-book framing`
+Never put studio or artist names in prompts. Describe the look instead (licensing and originality rule, see compliance.md).
+
+**Palette:** Bamboo Green `#6BBF59`, Snack Orange `#FF9F1C`, Ink Black `#1B1B1E`, Cloud White `#F7F7F2`, Blush Pink `#F4A6B5`.
+**Comic language:** speech bubbles in rounded white with a black 4 px stroke. Onomatopoeia ("BONK!", "ZZZ", "*sip*") drawn as bold orange lettering with a black outline. Panel borders appear only on the "comic freeze" beats.
+
+### Voice
+- A **warm, slightly nasal young-adult voice** that cracks up into a squeak when panicking. Medium-fast pace with comedic pauses.
+- Built in **ElevenLabs Voice Design** as an original synthetic voice (no cloning of a real person) and saved as one voice ID, `PANKO_V1`, used forever.
+- Speaks in short lines. Most humour comes from **reaction sounds** ("hm.", "nope.", a tiny "...ow"), so they work for a global audience even without understanding English.
+
+## 2. Supporting cast (every episode uses one or two, never all)
+| Character | Species / look | Role | Running gag |
+|---|---|---|---|
+| **Ziggy** | Red panda, tiny, hyper, round goggles on head | Best friend, chaos amplifier, conspiracy theorist | "Panko. PANKO. Hear me out." (it's always a terrible idea that turns out to be right once a season) |
+| **Mr. Shellby** | Old tortoise in a tweed vest | Boss / landlord / authority figure | Takes forever to arrive, yet **always appears silently behind Panko at the worst moment**. A slow, deep "...Panko." |
+| **Penny** | Penguin, sleek blazer, clipboard | Over-achieving coworker / rival | Everything she does is perfect. One episode per arc, she fails and Panko secretly helps her |
+| **BEEP** | Smart speaker with an LED face | Home AI assistant | Mishears every command literally ("Play something relaxing" → plays whale sounds at max volume) |
+| **The Pigeon** | One nameless pigeon | Silent agent of chaos | **Steals Panko's snack in every episode**, the series' signature Easter egg. Viewers hunt for it ("Where's the pigeon?" drives comments) |
+| **Nai Nai** | Grandmother panda, knitting, wise | Life-lesson episodes | Gives a deep piece of advice, then ruins it with a joke |
+
+## 3. Catchphrases and recurring beats
+- Problem moment: **"Okay. New plan."**
+- Plan accidentally works: **"Technically… I'm a genius."**
+- Sign-off (end card, long-form outros, merch): **"Stay snacky!"**
+- **Hoodie pocket reveal:** the solution always comes out of the pocket, and it's always food.
+- **Fourth-wall slow blink** to camera right before the twist: the series' signature reaction shot, used once per episode.
+- **The Pigeon** appears at least once per video, as the comment bait.
+
+## 4. Content pillars → story formula
+| Pillar | Share | Formula (Want → Obstacle → Overcomplicated plan → Twist → Heart/joke button) |
+|---|---|---|
+| Daily-life fails | 25% | Wants a nap or snack → tiny obstacle → absurd engineering → twist |
+| Office humour | 20% | Mr. Shellby, Penny, meetings, Mondays, printers |
+| Tech humour | 20% | BEEP, phone at 1%, Wi-Fi, AI apps, updates at the worst time |
+| Travel adventures | 10% | Mini-arcs (3–5 Shorts plus 1 long-form): airport, luggage, local food |
+| Friendship / life lessons | 10% | Ziggy or Nai Nai, emotional beat, joke button |
+| Motivation with comedy | 5% | "Monday motivation" parody, gym, New Year's goals |
+| Trend parodies | 10% | Trend *formats* only (never other creators' audio, footage or characters) |
+
+## 5. Story arcs (bring viewers back)
+- **Season 1, "New Job Panko" (12 episodes):** Panko's first office job, ending with a big presentation. The finale is long-form.
+- **Mini-arc, "Ziggy's Big Theory":** across 5 Shorts, Ziggy believes the Pigeon is a spy… and the finale suggests he's right.
+- **Seasonal:** holiday episodes (global holidays, rotated), back-to-school, summer travel.
+- **Running continuity:** BEEP gets one "software update" per season that changes its personality.
+
+## 6. Family-friendly rules (every script)
+No insults that target appearance, culture or identity. No dangerous stunts kids could copy (add a "Don't try this, Panko is a professional cartoon" card when needed). No romance beyond a sweet crush. No scary content beyond mild suspense. No brand names on screen (parody brands only: "Pear phone", "Bamboogle").
+
+## 7. Merch and sponsorship readiness
+Assets to own from day one: the logo (Panko face with the ear notch), sticker set (8 expressions), catchphrase typography, the Pigeon. Plush and apparel come later. Sponsorship fit: snacks, family tech, travel, stationery and learning apps. Sponsored episodes must be story-integrated and disclosed (Paid Promotion box).
