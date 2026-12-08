@@ -121,36 +121,36 @@
   {
     "n": 18,
     "speaker": "PENNY",
-    "planned": 38.4,
-    "placed": 38.4,
+    "planned": 40.3,
+    "placed": 40.3,
     "dur": 4.81
   },
   {
     "n": 19,
     "speaker": "PANKO",
     "planned": 40.5,
-    "placed": 43.36,
+    "placed": 45.26,
     "dur": 0.7
   },
   {
     "n": 20,
     "speaker": "ZIGGY",
-    "planned": 46.6,
-    "placed": 46.6,
+    "planned": 49.6,
+    "placed": 49.6,
     "dur": 3.36
   },
   {
     "n": 21,
     "speaker": "PANKO",
-    "planned": 50.2,
-    "placed": 50.2,
+    "planned": 53.2,
+    "placed": 53.2,
     "dur": 2.49
   },
   {
     "n": 22,
     "speaker": "ZIGGY",
-    "planned": 55.0,
-    "placed": 55.0,
+    "planned": 57.8,
+    "placed": 57.8,
     "dur": 1.48
   }
 ]
