@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 1.0,
+    "speaker": "PANKO",
+    "text": "[gasp, reverent whisper] ...Mine.",
+    "file": "/home/user/yt-studio/voices/EP004/lines/01-panko.mp3",
+    "placed": 1.0,
+    "dur": 0.94
+  },
+  {
+    "n": 2,
+    "start": 4.6,
+    "speaker": "PANKO",
+    "text": "[fierce] Absolutely not.",
+    "file": "/home/user/yt-studio/voices/EP004/lines/02-panko.mp3",
+    "placed": 4.6,
+    "dur": 2.35
+  },
+  {
+    "n": 3,
+    "start": 7.6,
+    "speaker": "PANKO",
+    "text": "[deadpan] Okay. New plan.",
+    "file": "/home/user/yt-studio/voices/EP004/lines/03-panko.mp3",
+    "placed": 7.6,
+    "dur": 1.92
+  },
+  {
+    "n": 4,
+    "start": 19.0,
+    "speaker": "ZIGGY",
+    "text": "[tangled, cheerful] I'm fine! This is fine!",
+    "file": "/home/user/yt-studio/voices/EP004/lines/04-ziggy.mp3",
+    "placed": 19.0,
+    "dur": 1.92
+  },
+  {
+    "n": 5,
+    "start": 24.5,
+    "speaker": "PENNY",
+    "text": "[professional smile, through gritted teeth] Panko. This is a fire hazard.",
+    "file": "/home/user/yt-studio/voices/EP004/lines/05-penny.mp3",
+    "placed": 24.5,
+    "dur": 2.12
+  },
+  {
+    "n": 6,
+    "start": 32.0,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, deep, drawn out] ...Just tea.",
+    "file": "/home/user/yt-studio/voices/EP004/lines/06-shellby.mp3",
+    "placed": 32.0,
+    "dur": 1.77
+  },
+  {
+    "n": 7,
+    "start": 48.0,
+    "speaker": "ZIGGY",
+    "text": "[upside down, amused] Mate... it's giving inside job.",
+    "file": "/home/user/yt-studio/voices/EP004/lines/07-ziggy.mp3",
+    "placed": 48.0,
+    "dur": 2.41
+  },
+  {
+    "n": 8,
+    "start": 52.0,
+    "speaker": "PANKO",
+    "text": "[small, lost] ...Mine?",
+    "file": "/home/user/yt-studio/voices/EP004/lines/08-panko.mp3",
+    "placed": 52.0,
+    "dur": 0.69
+  }
+]
