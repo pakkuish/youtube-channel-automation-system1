@@ -1,0 +1,110 @@
+[
+  {
+    "n": 1,
+    "start": 4.2,
+    "speaker": "FRIDGE",
+    "text": "[cheerful, robotic] Access denied. Diet Mode is active.",
+    "file": "/home/user/yt-studio/voices/EP002/lines/01-beep.mp3",
+    "placed": 4.2,
+    "dur": 2.78
+  },
+  {
+    "n": 2,
+    "start": 7.6,
+    "speaker": "PAST PANKO",
+    "text": "[overconfident, party background] Don't let me eat after midnight, no cap. No matter what I say!",
+    "file": "/home/user/yt-studio/voices/EP002/lines/02-panko.mp3",
+    "placed": 7.6,
+    "dur": 4.16
+  },
+  {
+    "n": 3,
+    "start": 10.6,
+    "speaker": "PANKO",
+    "text": "[whispers, betrayed] ...Snake behaviour.",
+    "file": "/home/user/yt-studio/voices/EP002/lines/03-panko.mp3",
+    "placed": 11.91,
+    "dur": 1.43
+  },
+  {
+    "n": 4,
+    "start": 11.4,
+    "speaker": "PANKO",
+    "text": "[narrowing, deadpan] Okay. New plan.",
+    "file": "/home/user/yt-studio/voices/EP002/lines/04-panko.mp3",
+    "placed": 13.49,
+    "dur": 1.28
+  },
+  {
+    "n": 5,
+    "start": 17.0,
+    "speaker": "FRIDGE",
+    "text": "[cheerful] Hello, Ziggy. Ziggy is also banned. Ziggy ate the last three.",
+    "file": "/home/user/yt-studio/voices/EP002/lines/05-beep.mp3",
+    "placed": 17.0,
+    "dur": 4.37
+  },
+  {
+    "n": 6,
+    "start": 20.2,
+    "speaker": "PANKO",
+    "text": "[whispers] BEEP... override.",
+    "file": "/home/user/yt-studio/voices/EP002/lines/06-panko.mp3",
+    "placed": 21.52,
+    "dur": 1.33
+  },
+  {
+    "n": 7,
+    "start": 21.4,
+    "speaker": "BEEP",
+    "text": "[delighted, loud] Playing: Whale Songs for Deep Relaxation! It's giving... ocean.",
+    "file": "/home/user/yt-studio/voices/EP002/lines/07-beep.mp3",
+    "placed": 23.0,
+    "dur": 3.76
+  },
+  {
+    "n": 8,
+    "start": 23.0,
+    "speaker": "PANKO",
+    "text": "[panicked squeak] Nonono\u2014",
+    "file": "/home/user/yt-studio/voices/EP002/lines/08-panko.mp3",
+    "placed": 26.91,
+    "dur": 0.84
+  },
+  {
+    "n": 9,
+    "start": 28.4,
+    "speaker": "PANKO",
+    "text": "[tiny, defeated] ...hm.",
+    "file": "/home/user/yt-studio/voices/EP002/lines/09-panko.mp3",
+    "placed": 28.4,
+    "dur": 0.21
+  },
+  {
+    "n": 10,
+    "start": 32.0,
+    "speaker": "PANKO",
+    "text": "[gasp, reverent whisper] ...Hello, beautiful.",
+    "file": "/home/user/yt-studio/voices/EP002/lines/10-panko.mp3",
+    "placed": 32.0,
+    "dur": 1.27
+  },
+  {
+    "n": 11,
+    "start": 37.8,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slow, very deep] ...Panko.",
+    "file": "/home/user/yt-studio/voices/EP002/lines/11-shellby.mp3",
+    "placed": 37.8,
+    "dur": 2.26
+  },
+  {
+    "n": 12,
+    "start": 41.5,
+    "speaker": "PANKO",
+    "text": "[eye twitching, strained calm] Okay... new plan.",
+    "file": "/home/user/yt-studio/voices/EP002/lines/12-panko.mp3",
+    "placed": 41.5,
+    "dur": 1.93
+  }
+]

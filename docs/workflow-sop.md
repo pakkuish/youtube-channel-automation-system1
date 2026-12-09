@@ -2,7 +2,14 @@
 
 Every video has an ID `V###` and a folder `Drive:/YT-Studio/V###/`. Status lives in `pipeline/state.json` (or the Airtable mirror).
 
-## Owner policy (updated 2026-12-09)
+## Owner policy: FULL AUTOMATION (owner instruction 2026-12-09, latest)
+Owner, verbatim: *"do it all the work which is needed dont ask me anything do the end to end once the videos is publsihed on the youtube let me know"*.
+- Claude runs every stage, including **Gate 3 (final)** and **publishing**, without asking. Each final approval is recorded in `pipeline/studio.py` as `by=claude (owner delegation 2026-12-09)`, with Claude's QC notes, so the audit trail shows who decided.
+- Claude still enforces every rule in `compliance.md` and the brand bible before publishing: original content only, licences logged, family-friendly, **not made for kids**, no real brands or people, and AI disclosure where YouTube requires it. Anything that fails QC is fixed or held, never published.
+- The owner is told after each video goes live (title + link).
+- The only owner actions left: connecting the YouTube account once (OAuth link) and anything that needs a password or payment.
+
+## Owner policy (updated 2026-12-09, earlier the same day)
 - **Claude picks the topics and writes the scripts** for Panko and channel 2 (see `docs/channel-2.md`). The owner no longer supplies scripts, but owner ideas are always welcome and go to the top of the list.
 - **Gates 1 and 2 are approved in bulk** through a **weekly plan** (`docs/weekly-plans/<year>-W<nn>.md`). The owner replies "approve" or "approve except V00X", and Claude records it with `pipeline/studio.py approve-plan <file> [--exclude V00X]`. Claude never runs this without the owner's reply.
 - **Gate 3 is unchanged:** the owner watches and approves every finished video. Nothing is published or scheduled without it.
