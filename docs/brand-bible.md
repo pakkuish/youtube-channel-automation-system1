@@ -96,3 +96,26 @@ No insults that target appearance, culture or identity. No dangerous stunts kids
 
 ## 7. Merch and sponsorship readiness
 Assets to own from day one: the logo (Panko face with the curly hair and ear plaster), sticker set (8 expressions), catchphrase typography, the Pigeon. Plush and apparel come later. Sponsorship fit: snacks, family tech, travel, stationery and learning apps. Sponsored episodes must be story-integrated and disclosed (Paid Promotion box).
+
+
+## Thumbnails (owner instruction 2026-12-09: unique, high-CTR, brand-consistent)
+Made by `pipeline/thumbnail.py`; one per upload, 1280×720 for long-form and 1080×1920 cover for Shorts, under 2 MB.
+
+**Always the same (brand consistency)**
+- A real character, cut out with a thick white sticker outline and shadow, face large and readable at phone size (check the 160-px preview).
+- Luckiest Guy lettering, white with a thick ink-black outline; one "hot" word in the accent colour; slight tilt.
+- 2–5 words max, never the video title repeated word-for-word; it adds the *question* or the *stakes* ("DON'T TOUCH IT", "GOLD?!").
+- Ink-black 10 px frame. Colours saturated (+12%).
+- Faces show one strong emotion (glare, shock, smug). Never a neutral face.
+
+**Always different (no repetition)**
+- Rotates 4 layouts × 4 backgrounds × 7 accent colours × 3 extras. No field repeats the previous upload; no full combination repeats within 6 uploads.
+- A perceptual-hash check rejects any design too similar to an earlier one (distance < 40) and redesigns it (up to 30 tries).
+- Source image differs from the last upload's where possible: pick the episode's most expressive frame, not always scene 1.
+
+**Never**
+- Multi-panel/grid images as the source (cut-outs break).
+- Misleading content that is not in the video (clickbait that hurts retention and breaks YouTube's thumbnail policy), other brands' logos, real people, or text inside YouTube's timestamp corner (bottom-right of long-form).
+- Small text, more than 2 lines on long-form, or low-contrast colour pairs.
+
+After 30 days, YouTube Studio's thumbnail CTR and "Test & Compare" results decide which layouts and accents get used more.

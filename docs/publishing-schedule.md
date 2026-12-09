@@ -8,10 +8,19 @@ The label has to stay *true*, so every script is written for a general audience 
 - YouTube can override the setting. If it does, review the flagged video against §6a instead of fighting it blindly.
 - TikTok and Instagram: post from standard (non-kids) accounts with normal age settings.
 
+## DAILY UPLOAD RULE (owner instruction 2026-12-09) ✅
+"Upload content consistently on a daily basis." Every day, at least **one** video goes live on the primary channel.
+- **Fixed slot:** 19:00 ET (00:00 UTC) daily, so viewers learn when to expect Panko. A second Short at 12:00 ET is added once the buffer is 5+ videos.
+- **Buffer:** keep at least 3 finished, approved videos uploaded as *private + scheduled* (`publishAt`). A finished video is never published early just to fill the queue; it takes the next free daily slot.
+- **Order:** never two "Panko Asks: What If…?" videos back to back; alternate with story episodes.
+- **If the buffer runs dry** (image generation is slow: ~15 min/image on CPU), the fallback is a re-cut from existing approved assets (e.g. a 15-25 s "best moment" Short with a new hook and thumbnail), never a re-upload of the same file.
+- **Thumbnail:** every upload gets a unique thumbnail from `pipeline/thumbnail.py` (rules in brand-bible.md, "Thumbnails"). No upload goes out without one.
+- Each publish is logged in the tracker with time, video id, link and thumbnail used, and the owner is told the title and link.
+
 ## Cadence
 | Phase | Shorts (YT + TikTok + Reels) | Long-form | Notes |
 |---|---|---|---|
-| Launch, wk 1–4 | 1/day | 1 every 2 weeks | Test pillars; build the library of poses and loops |
+| Launch, wk 1–4 | **1/day minimum (owner rule)** | 1 every 2 weeks | Test pillars; build the library of poses and loops |
 | Growth, mo 2–6 | 1–2/day | 1/week | Season 1 arc; the Pigeon mini-arc |
 | Scale, mo 6+ | 2/day | 1–2/week | Localised audio tracks (Hindi, Spanish, Portuguese) via YouTube multi-language audio |
 
