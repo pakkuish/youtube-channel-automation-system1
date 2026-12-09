@@ -8,3 +8,4 @@
 {"date":"2026-12-09T21:28Z","scene":"EP001-14","qc":"pass: deadpan at desk, tray present"}
 {"date":"2026-12-09T22:16Z","scene":"EP001-15","qc":"pass: corner-piece reveal, desk setting"}
 {"date":"2026-12-09T22:16Z","scene":"EP001-16","qc":"on-model incl. Pigeon, but outdoor background; FIX: cut-out on blurred office backdrop -> scene-16-office.png"}
+{"date":"2026-12-09T22:40Z","scene":"EP001-13","qc":"pass (seed 2013): animal coworkers only, tear, heroic carry; tray drawn as a round dish (minor)"}
