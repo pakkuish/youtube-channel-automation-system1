@@ -106,5 +106,5 @@ For every 3–5 s window, rate risk LOW/MED/HIGH with the reason (slow setup, di
 
 ## After writing the package
 1. Register the episode: `python3 pipeline/studio.py new "EP### <title>"`, then advance it to the script stage.
-2. Tell the owner it is ready for **Gate 2** with a 5-line summary: logline, the twist, what you changed from their original, the top retention risk, and the recommended title.
+2. Owner policy (2026-12-09): Claude chooses the ideas. Add the episode to the next **weekly plan** (`docs/weekly-plans/`) with its logline, twist and image count. The owner's approval of the plan covers Gates 1 and 2 (`studio.py approve-plan`). If the owner sends their own script, it skips the queue: package it and flag it in the plan.
 3. **Never** mark approvals yourself and never publish.

@@ -2,6 +2,11 @@
 
 Every video has an ID `V###` and a folder `Drive:/YT-Studio/V###/`. Status lives in `pipeline/state.json` (or the Airtable mirror).
 
+## Owner policy (updated 2026-12-09)
+- **Claude picks the topics and writes the scripts** for Panko and channel 2 (see `docs/channel-2.md`). The owner no longer supplies scripts, but owner ideas are always welcome and go to the top of the list.
+- **Gates 1 and 2 are approved in bulk** through a **weekly plan** (`docs/weekly-plans/<year>-W<nn>.md`). The owner replies "approve" or "approve except V00X", and Claude records it with `pipeline/studio.py approve-plan <file> [--exclude V00X]`. Claude never runs this without the owner's reply.
+- **Gate 3 is unchanged:** the owner watches and approves every finished video. Nothing is published or scheduled without it.
+
 ## Stages and gates
 | # | Stage | Owner | Output (into `V###/`) | Auto? |
 |---|---|---|---|---|
