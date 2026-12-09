@@ -8,7 +8,7 @@ Prices are approximate as of late 2026. Check them before you subscribe. Start w
 | Scripts / research / SEO | Claude (already have) | — | $0 extra | Agents in `agents/` |
 | Voiceover (EN + HI) | **ElevenLabs** | Creator | $22 | Best realism. Commercial licence on paid plans. Multilingual v2 voices cover Hindi |
 | Voice fallback | Azure Speech (Neural) | Free 0.5M chars/mo | $0 | Backup, and for bulk Shorts |
-| Images | **OpenAI image API (GPT Image)** ✅ chosen 2026-12-08 | Pay-as-you-go API (+ optional ChatGPT Plus for manual tweaks) | ~$5–20 | Official API, so it can be automated; several reference images per call give character consistency. Midjourney was rejected: no official API, and automated access is against its terms |
+| Images | **FLUX.2 [klein] 4B, open source (Apache 2.0), run free on the session's CPU via stable-diffusion.cpp** ✅ owner 2026-12-09: free, no paid API. Uses the cast-sheet references for consistency. Previous choice (kept as a fallback): OpenAI image API (GPT Image), chosen 2026-12-08 | Pay-as-you-go API (+ optional ChatGPT Plus for manual tweaks) | ~$5–20 | Official API, so it can be automated; several reference images per call give character consistency. Midjourney was rejected: no official API, and automated access is against its terms |
 | Images (alt) | Adobe Firefly (via Express/CC) | — | $0–10 | Trained on licensed data, so the safest commercially |
 | Stock B-roll | Pexels / Pixabay / Mixkit | Free | $0 | Commercial-use licences. Log every clip |
 | Editing | **CapCut Pro** *or* DaVinci Resolve (free) | — | $0–10 | Resolve for long-form, CapCut for Shorts and auto-captions |

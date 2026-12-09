@@ -1,4 +1,6 @@
-# Channel 2: niche choice (picked by Claude, 2026-12-09)
+# "What if?" series (picked by Claude, 2026-12-09)
+
+> **UPDATE 2026-12-09 (owner): no second channel.** Everything is published on the **primary channel** (Panko the Panda). To keep one channel coherent for viewers and the algorithm, the "What if?" videos become a **Panko-branded series: "Panko Asks: What If…?"** Panko narrates in his own voice (with Ziggy for the occasional interruption), over code-drawn diagrams and maps, with Panko reaction poses dropped in. It's the same comedy-hypotheticals format, and the same audience as the Panko Shorts. The tracker label `ch2` now just means "What-if series".
 
 > **REVISED 2026-12-09 (owner):** the owner wants channel 2 to be **entertainment**. New niche: **comedy "What if?" hypotheticals**, below. The map-explainer plan further down is kept for reference only (superseded).
 

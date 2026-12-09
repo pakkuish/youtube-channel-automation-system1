@@ -1,5 +1,11 @@
 # Open-Source Options for Images and Video (checked 2026-12-08)
 
+> **IN USE since 2026-12-09 (owner: "find the open source which generates images for free"):** **FLUX.2 [klein] 4B** (Apache 2.0, Black Forest Labs), quantised Q8_0 GGUF, with Qwen3-4B as text encoder (Apache 2.0) and the FLUX.2 VAE (Apache 2.0), run with **stable-diffusion.cpp** on the session's CPU. Cost: **$0**. It takes reference images (the cast-sheet crops) for character consistency.
+> - Setup: `/home/user/tools/imggen` (venv + models, ~9 GB; re-downloadable from Hugging Face: `leejet/FLUX.2-klein-4B-GGUF`, `unsloth/Qwen3-4B-GGUF`, `Comfy-Org/flux2-klein-4B` vae).
+> - Run a whole episode: `pipeline/gen_episode.py <episode dir> <output dir>` (log of prompt, seed, model and licence per image → ledger).
+> - **Speed:** ~15 min per 576×1024 image on 4 CPU cores (a 14-scene Short ≈ 3.5 h, unattended). With any NVIDIA GPU, the same model runs in seconds per image.
+> - Test result (EP002 scene 10): on-model (curly hair, ear plaster, hoodie, deadpan); minor fake lettering on props, which is removed or covered in the edit.
+
 Sources were mostly third-party roundups, so **verify each licence on the official model card before commercial use**. Only permissive licences (Apache 2.0 / MIT) are on the shortlist, because the channel is monetised.
 
 ## Shortlist
