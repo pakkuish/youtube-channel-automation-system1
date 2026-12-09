@@ -177,11 +177,11 @@ Panko is guarding his lasagna like a national treasure… but his friend, his bo
 
 Panko the Panda is an original animated comedy series made with AI-assisted tools.
 Music: [titles] — [source/licence attributions from ledger]
-#PankoThePanda #shorts #lasagna
+#PankoToons #shorts #lasagna
 ```
 
 ## 9. Hashtags & Keywords
-**Hashtags:** #PankoThePanda #shorts #lasagna #officehumor #funnyanimation
+**Hashtags:** #PankoToons #shorts #lasagna #officehumor #funnyanimation
 **Keywords:** lasagna funny, lasagna lover, cheesy lasagna, funny panda, office lunch funny, food lover comedy, animated comedy short, relatable office humor, lunch break fail, food obsession funny, 3D animation short, comic animation, corner piece lasagna, sharing food funny, panda cartoon comedy
 (Never: the real actor's name, the film's name, or "kids" terms.)
 

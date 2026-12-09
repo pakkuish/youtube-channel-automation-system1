@@ -98,7 +98,7 @@ Mark each scene as **ANIM-COMIC** (HyperFrames panel motion, no video model), **
 ## Packaging rules
 - Titles ≤ 50 characters for Shorts and ≤ 60 for long-form. Curiosity plus a clear situation ("Panko vs. the Smart Fridge 🥶"). Rank 5 options.
 - Thumbnails (long-form; Shorts get a frame-select note): Panko's face at ≥ 30% of the frame with an extreme expression, one prop, ≤ 4 words in brand lettering, high contrast, readable at 160 px.
-- Description: line 1 = hook plus keyword; a 2–3 line story teaser; the "Where's the Pigeon? 🐦 Comment the timestamp!" call; the series playlist; music attributions; `#PankoThePanda`.
+- Description: line 1 = hook plus keyword; a 2–3 line story teaser; the "Where's the Pigeon? 🐦 Comment the timestamp!" call; the series playlist; music attributions; `#PankoToons`.
 - Hashtags: 3–5 (Shorts include #shorts). Keywords: 10–15 mixing broad ("funny panda", "animated comedy") with situational long-tail.
 
 ## Retention risk review
@@ -108,3 +108,7 @@ For every 3–5 s window, rate risk LOW/MED/HIGH with the reason (slow setup, di
 1. Register the episode: `python3 pipeline/studio.py new "EP### <title>"`, then advance it to the script stage.
 2. Owner policy (2026-12-09): Claude chooses the ideas. Add the episode to the next **weekly plan** (`docs/weekly-plans/`) with its logline, twist and image count. The owner's approval of the plan covers Gates 1 and 2 (`studio.py approve-plan`). If the owner sends their own script, it skips the queue: package it and flag it in the plan.
 3. **Never** mark approvals yourself and never publish.
+
+
+## Growth checklist (owner mandate 2026-12-09)
+Before writing: run a trend + competitor check and note the gap the episode fills. Every package must pass docs/growth-strategy.md §4 (hook in frame 1, loop ending, title ≤ 50 chars with 'Panko' + conflict + curiosity, 8–15 tags, 3–5 hashtags incl. #PankoToons #shorts, unique thumbnail via pipeline/thumbnail.py). Channel brand is PankoToons; the character is Panko.

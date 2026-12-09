@@ -133,11 +133,11 @@ My smart fridge put me on a diet… and it was MY idea. 🥟🐼
 
 Panko the Panda is an original animated comedy series made with AI-assisted tools.
 Music: [title] — [source/licence attribution from ledger]
-#PankoThePanda #shorts #funnyanimation
+#PankoToons #shorts #funnyanimation
 ```
 
 ## 9. Hashtags & Keywords
-**Hashtags:** #PankoThePanda #shorts #funnyanimation #smartfridge #panda
+**Hashtags:** #PankoToons #shorts #funnyanimation #smartfridge #panda
 **Keywords:** funny panda, panda cartoon, animated comedy short, smart fridge fail, midnight snack, diet fail funny, tech humor animation, relatable comedy, cute panda funny, 3D animation short, comic animation, smart home fail, dumpling, late night snack, cartoon short
 
 ## 10. Retention Risk Review
