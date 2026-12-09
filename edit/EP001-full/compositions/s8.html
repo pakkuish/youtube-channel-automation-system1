@@ -1,0 +1,25 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} 
+  </style>
+  <div id="root" data-composition-id="s8" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s8-cam" class="cam"><img id="s8-img" class="bg" src="assets/img/scene-08.jpg" alt=""></div>
+    <div id="s8-gasp" class="clip" data-start="0.0" data-duration="0.8" style="position:absolute;left:560px;top:1300px"><div id="s8-gasp-in" class="sfx" style="font-size:110px;">*GASP*</div></div>
+    <div id="s8-hiss" class="clip" data-start="1.1" data-duration="1.4" style="position:absolute;left:120px;top:1250px"><div id="s8-hiss-in" class="sfx" style="font-size:70px;">*hiss*</div></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s8-cam",{scale:1.12,transformOrigin:"60% 35%"},{scale:1.02,duration:3.3,ease:"power2.out"},0);
+    tl.fromTo("#s8-gasp-in",{scale:2.2,opacity:0,rotation:-12},{scale:1,opacity:1,rotation:-6,duration:0.16,ease:"back.out(2.4)"},0.0);
+    tl.to("#s8-gasp-in",{opacity:0,duration:0.12},0.68);
+    tl.fromTo("#s8-hiss-in",{scale:2.2,opacity:0,rotation:-14},{scale:1,opacity:1,rotation:-8,duration:0.16,ease:"back.out(2.4)"},1.1);
+    tl.to("#s8-hiss-in",{opacity:0,duration:0.12},2.38);
+    window.__timelines["s8"] = tl;
+  </script>
+</template>

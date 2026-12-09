@@ -10,6 +10,9 @@ EP, OUT = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2]); OUT.mkdir(parent
 M = "/home/user/tools/imggen/models"; REF = pathlib.Path(__file__).resolve().parent.parent/"art/references"
 LOCK = ("Panko, an original young adult cartoon panda character: round pear-shaped body about 3.5 heads tall with a soft cream belly, a mop of curly dark-brown hair on top of his head, a small peach-coloured sticking plaster on his right ear, thick black eyebrows, oval black eye patches, big glossy brown eyes, small black nose, wearing an oversized bamboo-green zip-up hoodie with white drawstrings and a front pocket, and plain green-and-white high-top sneakers")
 STYLE = "stylized 3D animated feature-film look, soft rounded shapes, subsurface-scattered fur, warm cinematic lighting, shallow depth of field, vibrant saturated palette, expressive cartoon proportions, clean comic-book framing"
+import json as _j, sys as _s, pathlib as _p
+_sf = _p.Path(_s.argv[2]) / "seeds.json"
+SEEDS = _j.loads(_sf.read_text()) if _sf.exists() else {}
 NEG = "No text, no letters, no speech bubbles, no logos, no watermark, no extra limbs, no realistic animals, no human characters."
 pkg = (EP/"package.md").read_text()
 sec = pkg.split("## 4. Image Prompts",1)[1].split("## 5.",1)[0]
@@ -28,10 +31,10 @@ for n, p in prompts:
     full = f"{lead}{p.replace('[LOCK]', LOCK).replace('[STYLE]', STYLE)}. Vertical 9:16 composition. {NEG}"
     t = time.time()
     img = sd.generate_image(prompt=full, ref_images=imgs or None, width=576, height=1024, cfg_scale=1.0,
-                            sample_method="euler", sample_steps=4, seed=1000+n)[0]
+                            sample_method="euler", sample_steps=4, seed=SEEDS.get(str(n), 1000+n))[0]
     img.save(out)
     with log.open("a") as f:
-        f.write(json.dumps({"scene": n, "file": out.name, "seconds": round(time.time()-t), "seed": 1000+n, "refs": names,
+        f.write(json.dumps({"scene": n, "file": out.name, "seconds": round(time.time()-t), "seed": SEEDS.get(str(n), 1000+n), "refs": names,
                             "model": "FLUX.2-klein-4B Q8_0 GGUF (Apache-2.0)", "text_encoder": "Qwen3-4B Q8_0 (Apache-2.0)",
                             "prompt": full, "at": time.strftime("%Y-%m-%dT%H:%M:%S")})+"\n")
     print(f"scene {n:02d} done in {time.time()-t:.0f}s", flush=True)

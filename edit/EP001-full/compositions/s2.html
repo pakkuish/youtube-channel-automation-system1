@@ -1,0 +1,25 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} .glow{position:absolute;inset:0;background:radial-gradient(circle at 42% 60%, rgba(255,200,80,0.55), rgba(255,170,40,0) 45%);mix-blend-mode:screen;opacity:0;}
+    #s2-crk{position:absolute;left:560px;top:880px;}
+  </style>
+  <div id="root" data-composition-id="s2" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s2-cam" class="cam"><img id="s2-img" class="bg" src="assets/img/scene-02.jpg" alt=""></div>
+    <div id="s2-glow" class="glow"></div>
+    <div id="s2-crk" class="clip" data-start="0.1" data-duration="1.6"><div id="s2-crk-in" class="sfx" style="font-size:78px">*crinkle*</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s2-cam",{scale:1.0,transformOrigin:"45% 62%"},{scale:1.12,duration:2.6,ease:"sine.inOut"},0);
+    tl.fromTo("#s2-glow",{opacity:0},{opacity:1,duration:0.6,ease:"power2.out"},0.15);
+    tl.to("#s2-glow",{opacity:0.6,duration:1.2,ease:"sine.inOut"},0.8);
+    tl.fromTo("#s2-crk-in",{scale:0.3,opacity:0,rotation:8},{scale:1,opacity:1,rotation:6,duration:0.18,ease:"back.out(2.5)"},0.1);
+    tl.to("#s2-crk-in",{opacity:0,duration:0.15},1.5);
+    window.__timelines["s2"] = tl;
+  </script>
+</template>

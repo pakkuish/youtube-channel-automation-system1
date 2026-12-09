@@ -1,0 +1,10 @@
+{"date":"2026-12-09T19:25Z","scene":"EP001-07","qc":"pass: on-model; tray held not stuffed (minor), steam present"}
+{"date":"2026-12-09T19:25Z","scene":"EP001-08","qc":"pass: on-model incl. Shellby; no visible hoodie bulge (minor), steam present"}
+{"date":"2026-12-09T20:26Z","scene":"EP001-09","qc":"on-model (Panko + Shellby) but outdoor park background; FIX IN EDIT: cut out characters, composite on scene-08 office background"}
+{"date":"2026-12-09T20:26Z","scene":"EP001-10","qc":"pass"}
+{"date":"2026-12-09T20:26Z","scene":"EP001-11","qc":"pass: desk fortress, top-down; tray present"}
+{"date":"2026-12-09T20:50Z","scene":"EP001-12","qc":"pass: smoke alarm, steam, Panko + Penny on-model; exit sign has no readable text"}
+{"date":"2026-12-09T21:28Z","scene":"EP001-13","qc":"REJECT: human coworkers in background (brand rule: animals only). Prompt reworded, seed override 2013, regenerate"}
+{"date":"2026-12-09T21:28Z","scene":"EP001-14","qc":"pass: deadpan at desk, tray present"}
+{"date":"2026-12-09T22:16Z","scene":"EP001-15","qc":"pass: corner-piece reveal, desk setting"}
+{"date":"2026-12-09T22:16Z","scene":"EP001-16","qc":"on-model incl. Pigeon, but outdoor background; FIX: cut-out on blurred office backdrop -> scene-16-office.png"}

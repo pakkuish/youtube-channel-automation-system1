@@ -1,0 +1,25 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} .glow{position:absolute;inset:0;background:radial-gradient(circle at 55% 68%, rgba(255,214,90,0.75), rgba(255,170,40,0) 50%);mix-blend-mode:screen;opacity:0;}
+    .rays{position:absolute;left:-460px;top:-310px;width:2000px;height:2000px;background:repeating-conic-gradient(from 0deg at 50% 50%, rgba(255,230,150,0.22) 0deg 7deg, rgba(255,230,150,0) 7deg 22deg);mix-blend-mode:screen;opacity:0;
+      -webkit-mask-image:radial-gradient(circle at 50% 50%, #000 8%, transparent 48%);mask-image:radial-gradient(circle at 50% 50%, #000 8%, transparent 48%);}
+  </style>
+  <div id="root" data-composition-id="s5" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s5-cam" class="cam"><img id="s5-img" class="bg" src="assets/img/scene-05.jpg" alt=""></div>
+    <div id="s5-glow" class="glow"></div>
+    <div id="s5-rays" class="rays"></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s5-cam",{scale:1.14,transformOrigin:"50% 70%"},{scale:1.0,duration:0.5,ease:"power3.out"},0);
+    tl.to("#s5-cam",{scale:1.05,duration:2.3,ease:"sine.inOut"},0.5);
+    tl.fromTo("#s5-glow",{opacity:0},{opacity:1,duration:0.35,ease:"power2.out"},0.05);
+    tl.fromTo("#s5-rays",{opacity:0,rotation:0},{opacity:1,rotation:24,duration:2.8,ease:"none"},0.05);
+    window.__timelines["s5"] = tl;
+  </script>
+</template>

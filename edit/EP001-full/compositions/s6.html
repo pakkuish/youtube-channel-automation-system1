@@ -1,0 +1,24 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} #s6-stamp{position:absolute;left:0;width:100%;top:1080px;text-align:center;}
+    .stamp{display:inline-block;font-family:'Archivo Black';font-size:92px;color:#D7263D;border:10px solid #D7263D;border-radius:18px;padding:4px 30px;background:rgba(247,247,242,0.82);}
+  </style>
+  <div id="root" data-composition-id="s6" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s6-cam" class="cam"><img id="s6-img" class="bg" src="assets/img/scene-06.jpg" alt=""></div>
+    <div id="s6-stamp" class="clip" data-start="2.4" data-duration="1.5"><div id="s6-stamp-in" class="stamp">TOP SECRET</div></div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s6-cam",{scale:1.0,transformOrigin:"35% 45%"},{scale:1.07,duration:3.9,ease:"sine.inOut"},0);
+    tl.fromTo("#s6-stamp-in",{scale:2.4,opacity:0,rotation:-4},{scale:1,opacity:1,rotation:-12,duration:0.12,ease:"power4.in"},2.4);
+    tl.to("#s6-stamp-in",{opacity:0,duration:0.15},1.35+2.4-0.2);
+    tl.set("#s6-cam",{scale:1.2,transformOrigin:"760px 700px"},3.9);
+    tl.to("#s6-cam",{scale:1.26,duration:4.2,ease:"sine.inOut"},3.9);
+    window.__timelines["s6"] = tl;
+  </script>
+</template>
