@@ -1,5 +1,23 @@
 # Channel 2: niche choice (picked by Claude, 2026-12-09)
 
+> **REVISED 2026-12-09 (owner):** the owner wants channel 2 to be **entertainment**. New niche: **comedy "What if?" hypotheticals**, below. The map-explainer plan further down is kept for reference only (superseded).
+
+## Current pick: comedy "What if?" hypotheticals (working name *Totally Hypothetical*)
+Absurd questions played for laughs, such as "What if the Moon was replaced by a giant pizza?" and "What if the UK switched to driving on the right overnight?" A deadpan British narrator walks through the chaos step by step, with real-world logic, cartoon diagrams, maps and kinetic-type gags. It's comedy first, with light facts as the setup.
+
+| Factor | How it scores |
+|---|---|
+| Category | **Entertainment** (owner's requirement). Comedy, not advice: none of the sensitive topics (health, law, finance, politics) the July 2026 rule singles out |
+| Monetization safety | Each episode is a new, original written comedy script, not a fill-in-the-blanks template. Running bits and a recurring narrator personality make it identifiable. Never reupload or compile other people's content |
+| Automation | ~95%. Diagrams, maps, labels and simple shape characters are drawn in code (HyperFrames); ElevenLabs narrator; no hand-made images |
+| Ad value | Entertainment pays less per view than education, so long-form (6–9 min) carries revenue and Shorts bring discovery |
+| Copyright | Original writing and code-drawn visuals; Natural Earth maps (public domain); Mixkit/Pixabay music and sound effects logged in the ledger |
+
+**Note on "Entertainment":** the category you pick in YouTube Studio doesn't protect monetization by itself. YouTube judges the **channel's content**. Original scripts, varied episodes and no reused material are what keep monetization safe, and this plan is built around those.
+
+---
+## Superseded: map and data explainers
+
 > The owner delegated the niche choice to Claude on 2026-12-09. Policy: the owner approves a **weekly plan** of topics, and then approves **every finished video** before it is published.
 
 ## The pick: animated map and data explainers ("Why is the world like this?")

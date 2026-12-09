@@ -116,6 +116,14 @@ def cmd_reject(a, s):
     print(f"{a.id}: gate '{a.gate}' rejected - revise and resubmit")
 
 
+def cmd_rename(a, s):
+    v = get(s, a.id)
+    old = v["title"]; v["title"] = a.title
+    v["approvals"].pop("topic", None); v["approvals"].pop("script", None)
+    audit(f"{a.id} RENAMED {old!r} -> {a.title!r} (topic/script approvals cleared)")
+    print(f"{a.id} renamed")
+
+
 def cmd_approve_plan(a, s):
     """Owner approved a weekly plan: record topic + script gates for its videos."""
     import hashlib, re
@@ -143,6 +151,7 @@ def main():
     sub = p.add_subparsers(dest="cmd", required=True)
     n = sub.add_parser("new"); n.add_argument("title")
     n.add_argument("--channel", default="panko", choices=["panko", "ch2"])
+    rn = sub.add_parser("rename"); rn.add_argument("id"); rn.add_argument("title")
     ap = sub.add_parser("approve-plan"); ap.add_argument("plan")
     ap.add_argument("--by", default="owner"); ap.add_argument("--note", default="")
     ap.add_argument("--exclude", nargs="*", help="video ids the owner said no to")
@@ -159,7 +168,7 @@ def main():
     s = load()
     {"new": cmd_new, "status": cmd_status, "advance": cmd_advance,
      "approve": cmd_approve, "reject": cmd_reject,
-     "approve-plan": cmd_approve_plan}[a.cmd](a, s)
+     "approve-plan": cmd_approve_plan, "rename": cmd_rename}[a.cmd](a, s)
     save(s)
 
 
