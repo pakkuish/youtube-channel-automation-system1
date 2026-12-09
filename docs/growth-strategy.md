@@ -1,0 +1,70 @@
+# Growth Strategy (Growth Manager mandate, owner instruction 2026-12-09)
+
+Owner brief: run the channel as a full-scale growth strategist; schedule every upload at peak audience time; review the name/branding; unique high-CTR thumbnails with constant testing; SEO on every upload; trend + competitor research before each script; data-driven, sustainable growth.
+
+Review cycle: **every Monday** (weekly plan) + **day 28** (first real Analytics read) + **every 28 days** after.
+
+---
+
+## 1. Channel name: CHANGE "Prakash S" → **PankoToons** (handle @PankoToons)
+The connected channel (created 2014, 0 videos) is still named after the owner, so viewers can't tell what it is.
+
+| Candidate | Verdict | Evidence (web search 2026-12-09) |
+|---|---|---|
+| Panko the Panda | ✗ | Another channel already uses it (youtube.com/channel/UCgXArVNXoIGmjKCjyYk_4zg). |
+| Panko / Panko Panda | ✗ | "Panko Ch." VTuber (a red panda, **109K subs**, @komachipanko) dominates "Panko" search; @pankopanda1 runs an AI kids series on TikTok. |
+| Snack Panda | ✗ | A mobile game and kids' songs. |
+| Panko HQ | ✗ | Used by a pet influencer ("Panko A. Cat"). |
+| **PankoToons** | ✓ | **No results anywhere.** 10 characters, one word, says *who* (Panko) and *what* (cartoons), easy to say and spell, works as a handle on YouTube/TikTok/Instagram. |
+
+The character keeps the name **Panko**. The channel brand is **PankoToons**. Video titles still use "Panko" so the character itself becomes searchable.
+Implementation: the title goes through the API (brandingSettings.channel.title); if YouTube ignores it, the owner changes it in Studio → Customization → Basic info (name + handle, under 1 min). YouTube allows 2 name changes per 14 days, so the name is reviewed no more than every 90 days, only when data show a reason.
+
+## 2. Posting schedule: one daily slot at **14:30 UTC**
+Who we're for: English-speaking general audience, with a British voice cast. The biggest YouTube audiences: India (573M ad reach, Statista Oct 2026), then the US, then the UK.
+
+| Source (2026) | Finding |
+|---|---|
+| Virlo, 10,827 Shorts (Oct 2026) | Best window **8–11 am ET (12:00–15:00 UTC)**; but the spread between windows is only ~7%. Time of day is a tie-breaker, not a strategy. |
+| FeedHive, 8,000 Shorts (Nov 2026) | **8 am–noon local** wins (+18% views at day 7); 2–4 pm second. Evenings only average. |
+| Buffer, 1.8M videos | Friday 4–7 pm local strongest; Thursday/Saturday next. |
+| Bytecap (Oct 2026) | Use Studio "When your viewers are on YouTube" once there are 28 days of data. |
+
+**14:30 UTC hits all three markets at a good hour at once:** 9:30 am New York (inside the best ET window), 2:30 pm London, 8:00 pm India (evening phone peak). The previous slot (00:00 UTC) was 5:30 am in India and midnight in the UK, so it is dropped.
+- Long-form: Saturday 14:30 UTC (weekend + Buffer's late-week strength).
+- **Test plan:** from upload 11, alternate 14:30 vs 23:00 UTC (6 pm ET, Buffer's evening peak) on matched days; compare views at 48 h and 7 days. After day 28, YouTube Studio's own audience-activity report replaces all averages.
+- Uploads go in as private + scheduled (`publishAt`) so the slot is hit exactly, even when the workspace is offline.
+
+## 3. Competitors and content gaps
+| Channel | What works for them | Gap we take |
+|---|---|---|
+| Under Studio (FB/TikTok office-comedy animation) | "Finding a job: 1976 vs 2026", "Job market 2006 vs 2026": then-vs-now framing gets huge shares | They run human characters with no recurring cast. **A Panko "then vs now" series** with recurring characters builds subscriptions, not just one-off views. |
+| TheOdd1sOut, GoonCartoons, FASH | Relatable school/work stories, strong recurring characters | They post long, infrequent, hand-animated videos. We post **daily** 30–60 s episodes with the same characters. |
+| AI kids series (@pankopanda1, "panda chef") | Volume | Kid-targeted, same-y, templated. We stay general audience, scripted jokes, original scripts each time (also protects monetization under the July 2026 inauthentic-content policy). |
+| Meme animatics (anijam, Dec 2026: fastest-moving Shorts category) | Reusable audio + motion template spreads fast | Panko reacts to an original sound we make, never a copyrighted song. |
+
+New backlog topics from this research (added to the weekly plan pool):
+1. **"Office lunch: 2006 vs 2026"** (Panko then-vs-now).
+2. **"Secret Santa at work, as told by Panko"** (seasonal, Dec 14–24 search peak).
+3. **"New Year's resolution: day 1 vs day 3"** (seasonal, late Dec / early Jan).
+4. **"Where's the pigeon?"** compilation Short every 10 episodes (comment driver).
+
+## 4. Every video: the growth checklist (enforced before upload)
+- **Research first:** trend + competitor check before writing the script (≤ $0.01 per search batch).
+- **Hook:** the payoff or the conflict is in frame 1; title card ≤ 1.5 s; first spoken line under 2 s.
+- **Length test:** Shorts at 30–45 s vs 55–60 s; keep whichever wins on "viewed vs swiped" and average % viewed.
+- **Loop:** the last line sets up a rewatch (ends near where it started).
+- **Retention review:** in every package's retention-risk table; cut any beat longer than 3 s without new information or a joke.
+- **Thumbnail:** `pipeline/thumbnail.py`; unique (hash check); face + one emotion + ≤ 5 words. Long-form uses YouTube Studio "Test & Compare" with 3 variants.
+- **Title:** ≤ 50 characters, character name + conflict + curiosity ("Panko Guards His Lasagna Like Treasure"). No clickbait that the video doesn't deliver.
+- **Description:** first 2 lines restate the hook with the main keyword; then a 1-line series blurb, the playlist link, 3–5 hashtags (#shorts, #animation, #comedy + 1–2 topic tags).
+- **Tags:** 8–15, mixing character (panko, pankotoons), format (animated short, cartoon comedy), topic (lasagna, office lunch) and long tail.
+- **Copyright:** music, SFX, fonts and images logged in templates/asset-ledger.csv with licence evidence.
+- **Brand:** brand-bible locks (character design, colours, type); each upload differs in topic, layout and thumbnail.
+
+## 5. KPI loop (data, not guesses)
+At 48 h, 7 days and 28 days, per video: impressions, CTR, viewed vs swiped (Shorts), average % viewed, subs gained, likes/comments per 1,000 views. Pulled with the YouTube Analytics API. Triggers and actions are in growth-playbook.md (e.g. CTR < 5% at 48 h → new thumbnail; viewed < 70% → rewrite the hook formula).
+Every Monday the weekly plan says what changed and why.
+
+## 6. Known constraint
+The YouTube API connection runs on a shared daily quota (it was exhausted on 2026-12-09, resets 08:00 UTC). Uploads cost far more quota than reads, so reads are kept to a minimum. If quota keeps blocking uploads, the fix is the owner's own Google Cloud project for the YouTube connection (one-time setup).
