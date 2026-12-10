@@ -20,6 +20,8 @@ The connected channel (created 2014, 0 videos) is still named after the owner, s
 The character keeps the name **Panko**. The channel brand is **PankoToons**. Video titles still use "Panko" so the character itself becomes searchable.
 Implementation: the title goes through the API (brandingSettings.channel.title); if YouTube ignores it, the owner changes it in Studio → Customization → Basic info (name + handle, under 1 min). YouTube allows 2 name changes per 14 days, so the name is reviewed no more than every 90 days, only when data show a reason.
 
+**Branding log 2026-12-10 08:12 UTC:** description, keywords, country GB and language en applied via the YouTube API and verified. The API did not change the channel name (still "Prakash S"; YouTube only allows name and handle changes in Studio/app for this channel). Owner action: YouTube Studio → Customisation → Basic info → Name "PankoToons", Handle "@PankoToons".
+
 ## 2. Posting schedule: one daily slot at **14:30 UTC**
 Who we're for: English-speaking general audience, with a British voice cast. The biggest YouTube audiences: India (573M ad reach, Statista Oct 2026), then the US, then the UK.
 
