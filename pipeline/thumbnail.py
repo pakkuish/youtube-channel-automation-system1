@@ -214,7 +214,7 @@ def build(a):
         extra(canvas, ex, accent, near, rnd)
         canvas.alpha_composite(st, (int(pos[0]), int(pos[1])))
         # on accent-filled backgrounds the hot word needs a contrasting colour, or it vanishes
-        hot_col = list(ACCENTS.values())[(list(ACCENTS.values()).index(accent) + 3) % len(ACCENTS)] if bgs in ("halftone", "split") else accent
+        hot_col = list(ACCENTS.values())[(list(ACCENTS.values()).index(accent) + (3 if bgs == "halftone" else 5)) % len(ACCENTS)] if bgs in ("halftone", "split") else accent  # split: avoid both halves (accent, accent+3)
         draw_text(canvas, a.text, a.hot, tbox, hot_col, rnd.choice([-4, -3, 3, 4]))
         frame = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(frame).rectangle((0, 0, W - 1, H - 1), outline=INK, width=10)
         canvas.alpha_composite(frame)
