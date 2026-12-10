@@ -27,5 +27,14 @@
   "selfDeclaredMadeForKids": false,
   "containsSyntheticMedia": false,
   "defaultLanguage": "en-GB",
-  "defaultAudioLanguage": "en-GB"
+  "defaultAudioLanguage": "en-GB",
+  "youtube_video_id": "xT4dzSRR4gI",
+  "url": "https://youtube.com/shorts/xT4dzSRR4gI",
+  "uploaded_at": "2026-12-10",
+  "verified": {
+    "privacyStatus": "private",
+    "publishAt": "2026-12-12T14:30:00Z",
+    "madeForKids": false
+  },
+  "custom_thumbnail": "blocked: channel not phone-verified (youtube.com/verify); file ready at thumbnails/V003-short.jpg"
 }
