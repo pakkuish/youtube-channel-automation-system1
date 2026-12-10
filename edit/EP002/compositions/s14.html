@@ -1,0 +1,20 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} 
+  </style>
+  <div id="root" data-composition-id="s14" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s14-cam" class="cam"><img id="s14-img" class="bg" src="assets/img/scene-14.jpg" alt=""></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s14-cam",{scale:1.2,transformOrigin:"45% 32%"},{scale:1.28,duration:2.9,ease:"sine.inOut"},0);
+    tl.fromTo("#s14-img",{x:0},{x:0,keyframes:[{x:0,duration:0.6},{x:-6,duration:0.05},{x:6,duration:0.05},{x:0,duration:0.05},{x:0,duration:0.85},{x:-6,duration:0.05},{x:6,duration:0.05},{x:0,duration:0.05}]},0);
+    window.__timelines["s14"] = tl;
+  </script>
+</template>

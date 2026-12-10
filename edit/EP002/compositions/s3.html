@@ -1,0 +1,27 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} .flash{position:absolute;inset:0;background:#D7263D;mix-blend-mode:multiply;opacity:0;} .denied{display:inline-block;font-family:'Archivo Black';font-size:96px;line-height:1;color:#fff;background:#D7263D;border:8px solid #1B1B1E;border-radius:20px;padding:14px 34px;}
+  </style>
+  <div id="root" data-composition-id="s3" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s3-cam" class="cam"><img id="s3-img" class="bg" src="assets/img/scene-03.jpg" alt=""></div>
+    <div id="s3-fl" class="flash"></div>
+    <div id="s3-dn" class="clip" data-start="0.1" data-duration="3.4" style="position:absolute;left:0;width:100%;top:300px;text-align:center"><div id="s3-dn-in" class="denied">ACCESS<br>DENIED</div></div>
+    <div id="s3-bz" class="clip" data-start="0.1" data-duration="1.0" style="position:absolute;left:600px;top:860px"><div id="s3-bz-in" class="sfx" style="font-size:110px;color:#D7263D;">BZZT!</div></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s3-cam",{scale:1.0,transformOrigin:"50% 40%"},{scale:1.08,duration:3.5,ease:"sine.inOut"},0);
+    tl.fromTo("#s3-cam",{x:0,y:0},{x:0,y:0,keyframes:[{x:-14,y:7,duration:0.035},{x:12,y:-5,duration:0.035},{x:-7,y:3,duration:0.035},{x:0,y:0,duration:0.035}]},0.1);
+    tl.fromTo("#s3-fl",{opacity:0},{opacity:0,keyframes:[{opacity:0.45,duration:0.12},{opacity:0,duration:0.25},{opacity:0.3,duration:0.12},{opacity:0,duration:0.25}]},0.1);
+    tl.fromTo("#s3-dn-in",{scale:0.4,opacity:0},{scale:1,opacity:1,duration:0.15,ease:"back.out(2.6)"},0.1);
+    tl.fromTo("#s3-bz-in",{scale:2.2,opacity:0,rotation:2},{scale:1,opacity:1,rotation:8,duration:0.16,ease:"back.out(2.4)"},0.1);
+    tl.to("#s3-bz-in",{opacity:0,duration:0.12},0.98);
+    window.__timelines["s3"] = tl;
+  </script>
+</template>

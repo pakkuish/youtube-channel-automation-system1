@@ -1,0 +1,30 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} 
+  </style>
+  <div id="root" data-composition-id="s1" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s1-cam" class="cam"><img id="s1-img" class="bg" src="assets/img/scene-01.jpg" alt=""></div>
+    <div id="s1-ttl" class="clip" data-start="0.05" data-duration="1.95" style="position:absolute;left:0;width:100%;top:820px;display:flex;justify-content:center"><div id="s1-ttl-in" class="sfx" style="font-size:84px;line-height:1">MIDNIGHT<br>SNACK RAID</div></div>
+    <div id="s1-t1" class="clip" data-start="0.15" data-duration="0.6" style="position:absolute;left:120px;top:1130px"><div id="s1-t1-in" class="sfx" style="font-size:80px;">tip…</div></div>
+    <div id="s1-t2" class="clip" data-start="0.75" data-duration="0.6" style="position:absolute;left:420px;top:1190px"><div id="s1-t2-in" class="sfx" style="font-size:80px;">tip…</div></div>
+    <div id="s1-t3" class="clip" data-start="1.35" data-duration="0.6" style="position:absolute;left:720px;top:1130px"><div id="s1-t3-in" class="sfx" style="font-size:80px;">tip…</div></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s1-cam",{scale:1.18,transformOrigin:"50% 55%"},{scale:1.05,duration:2.0,ease:"power1.out"},0);
+    tl.fromTo("#s1-ttl-in",{scale:2.2,opacity:0,rotation:-6},{scale:1,opacity:1,rotation:-3,duration:0.22,ease:"back.out(2.2)"},0.05);
+    tl.fromTo("#s1-t1-in",{scale:2.2,opacity:0,rotation:-14},{scale:1,opacity:1,rotation:-8,duration:0.16,ease:"back.out(2.4)"},0.15);
+    tl.to("#s1-t1-in",{opacity:0,duration:0.12},0.63);
+    tl.fromTo("#s1-t2-in",{scale:2.2,opacity:0,rotation:-2},{scale:1,opacity:1,rotation:4,duration:0.16,ease:"back.out(2.4)"},0.75);
+    tl.to("#s1-t2-in",{opacity:0,duration:0.12},1.23);
+    tl.fromTo("#s1-t3-in",{scale:2.2,opacity:0,rotation:-10},{scale:1,opacity:1,rotation:-4,duration:0.16,ease:"back.out(2.4)"},1.35);
+    tl.to("#s1-t3-in",{opacity:0,duration:0.12},1.83);
+    window.__timelines["s1"] = tl;
+  </script>
+</template>

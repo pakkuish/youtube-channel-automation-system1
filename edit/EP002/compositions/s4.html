@@ -1,0 +1,21 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} .rec{font-family:'Archivo Black';font-size:52px;color:#fff;background:rgba(27,27,30,0.92);padding:8px 22px;border-radius:12px;} .rec::first-letter{color:#D7263D;}
+  </style>
+  <div id="root" data-composition-id="s4" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s4-cam" class="cam"><img id="s4-img" class="bg" src="assets/img/scene-04.jpg" alt=""></div>
+    <div id="s4-lb" class="clip" data-start="0.1" data-duration="5.7" style="position:absolute;left:150px;top:380px"><div id="s4-lb-in" class="rec">● REC · JAN 1</div></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s4-cam",{scale:1.0,transformOrigin:"50% 30%"},{scale:1.1,duration:5.8,ease:"sine.inOut"},0);
+    tl.fromTo("#s4-lb-in",{opacity:0,x:-40},{opacity:1,x:0,duration:0.2},0.1);
+    window.__timelines["s4"] = tl;
+  </script>
+</template>

@@ -1,0 +1,21 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} .glow{position:absolute;inset:0;background:radial-gradient(circle at 75% 45%, rgba(255,214,90,0.7), rgba(255,170,40,0) 40%);mix-blend-mode:screen;opacity:0;}
+  </style>
+  <div id="root" data-composition-id="s11" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s11-cam" class="cam"><img id="s11-img" class="bg" src="assets/img/scene-11.jpg" alt=""></div>
+    <div id="s11-gl" class="glow"></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s11-cam",{scale:1.15,transformOrigin:"60% 45%"},{scale:1.0,duration:3.1,ease:"power2.out"},0);
+    tl.fromTo("#s11-gl",{opacity:0},{opacity:1,duration:0.5},0.1);
+    window.__timelines["s11"] = tl;
+  </script>
+</template>

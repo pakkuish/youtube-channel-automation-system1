@@ -1,0 +1,23 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} 
+  </style>
+  <div id="root" data-composition-id="s5" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s5-cam" class="cam"><img id="s5-img" class="bg" src="assets/img/scene-05.jpg" alt=""></div>
+    <div id="s5-plan" class="clip" data-start="0.2" data-duration="1.5" style="position:absolute;left:230px;top:1120px"><div id="s5-plan-in" class="sfx" style="font-size:120px;">NEW PLAN.</div></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s5-cam",{scale:1.25,transformOrigin:"50% 35%"},{scale:1.12,duration:1.9,ease:"power3.out"},0);
+    tl.fromTo("#s5-cam",{x:0,y:0},{x:0,y:0,keyframes:[{x:-14,y:7,duration:0.035},{x:12,y:-5,duration:0.035},{x:-7,y:3,duration:0.035},{x:0,y:0,duration:0.035}]},0.2);
+    tl.fromTo("#s5-plan-in",{scale:2.2,opacity:0,rotation:-10},{scale:1,opacity:1,rotation:-4,duration:0.16,ease:"back.out(2.4)"},0.2);
+    tl.to("#s5-plan-in",{opacity:0,duration:0.12},1.58);
+    window.__timelines["s5"] = tl;
+  </script>
+</template>
