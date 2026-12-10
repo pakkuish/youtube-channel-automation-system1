@@ -68,7 +68,7 @@ PANKO (eye twitching): Okay... new plan.
 9. `a plump grey city pigeon with an iridescent purple-and-green neck, big round eyes and an orange beak, smug expression, sitting on the windowsill of an open kitchen window at night, head tilted, watching curiously, city lights behind, medium shot, cold moonlight, [STYLE]`
 10. `[LOCK], slumped on the kitchen floor leaning against the fridge, deadpan half-closed eyes looking straight into camera, medium shot, cold fridge light, [STYLE]`
 11. `[LOCK], eyes huge and sparkling, curly hair bouncing happily, holding up a single steamed dumpling that glows golden like a treasure, light rays, close-up, [STYLE]`
-12. `[LOCK], mouth wide open about to bite, a plump grey city pigeon with an iridescent purple-and-green neck, big round eyes and an orange beak, smug expression snatching the dumpling mid-air, motion blur on wings, open window with city night behind, medium shot, [STYLE]`
+12. `[LOCK], mouth wide open about to bite, ONE single pigeon only (exactly one bird in the whole image): a plump grey city pigeon with an iridescent purple-and-green neck, big round eyes and an orange beak, smug expression snatching the dumpling mid-air, motion blur on wings, open window with city night behind, medium shot, [STYLE]`
 13. `[LOCK] in the foreground with wide eyes and a cartoon sweat drop, Mr. Shellby, an elderly tortoise standing upright with round wire spectacles, a brown tweed jacket over a brown waistcoat, white shirt and dark-red tie, leaning on a wooden walking cane, slow stern expression, standing silently right behind him in the kitchen doorway, over-the-shoulder shot, [STYLE]`
 14. `[LOCK], one eye twitching, forced calm smile, extreme close-up, [STYLE]`
 

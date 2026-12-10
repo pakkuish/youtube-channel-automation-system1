@@ -175,12 +175,15 @@ def build(a):
     scene = Image.open(a.image).convert("RGBA")
     cut = cutout(pathlib.Path(a.image))
     bbox = cut.split()[3].point(lambda v: 255 if v > 90 else 0).getbbox(); cut = cut.crop(bbox)
-    recent = reg[-6:]
+    reg = [r for r in reg if r["video"] != a.video or r["format"] != a.format]  # re-runs replace their own entry
+    same = [r for r in reg if r["format"] == a.format and r["video"] != a.video]
+    prev = same[-1] if same else None
+    recent = same[-6:]
     combos = [(l, b, k, e) for l in LAYOUTS for b in BGS for k in ACCENTS for e in EXTRAS]
     rnd = random.Random(a.video)
     rnd.shuffle(combos)
     def fresh(c):  # no field repeats the immediately previous upload; no exact combo in the last 6
-        if reg and (c[0] == reg[-1]["layout"] or c[1] == reg[-1]["bg"] or c[2] == reg[-1]["accent"]): return False
+        if prev and (c[0] == prev["layout"] or c[1] == prev["bg"] or c[2] == prev["accent"] or c[3] == prev["extra"]): return False
         return all(tuple(r[f] for f in ("layout", "bg", "accent", "extra")) != c for r in recent)
     for attempt, (layout, bgs, acc_name, ex) in enumerate([c for c in combos if fresh(c)]):
         accent = ACCENTS[acc_name]
