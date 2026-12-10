@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.4,
+    "speaker": "PANKO",
+    "text": "[desperate] Four people. FOUR. My noodles are dying.",
+    "file": "/home/user/yt-studio/voices/EP007/lines/01-panko.mp3",
+    "placed": 0.4,
+    "dur": 3.42
+  },
+  {
+    "n": 2,
+    "start": 3.4,
+    "speaker": "ZIGGY",
+    "text": "[hyped] Popcorn, mate! Three minutes! It's a vibe!",
+    "file": "/home/user/yt-studio/voices/EP007/lines/02-ziggy.mp3",
+    "placed": 3.97,
+    "dur": 2.79
+  },
+  {
+    "n": 3,
+    "start": 7.4,
+    "speaker": "PENNY",
+    "text": "[polite, breezy] Just a little salmon, bestie. Won't smell at all.",
+    "file": "/home/user/yt-studio/voices/EP007/lines/03-penny.mp3",
+    "placed": 7.4,
+    "dur": 2.85
+  },
+  {
+    "n": 4,
+    "start": 11.4,
+    "speaker": "PANKO",
+    "text": "[gagging] It smells like a harbour.",
+    "file": "/home/user/yt-studio/voices/EP007/lines/04-panko.mp3",
+    "placed": 11.4,
+    "dur": 2.8
+  },
+  {
+    "n": 5,
+    "start": 14.6,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, deep] ...Forty-five... minutes.",
+    "file": "/home/user/yt-studio/voices/EP007/lines/05-shellby.mp3",
+    "placed": 14.6,
+    "dur": 2.37
+  },
+  {
+    "n": 6,
+    "start": 22.6,
+    "speaker": "PANKO",
+    "text": "[defeated deadpan] Okay. New plan.",
+    "file": "/home/user/yt-studio/voices/EP007/lines/06-panko.mp3",
+    "placed": 22.6,
+    "dur": 1.56
+  },
+  {
+    "n": 7,
+    "start": 31.2,
+    "speaker": "PANKO",
+    "text": "[blissful] Cold noodles... are actually elite.",
+    "file": "/home/user/yt-studio/voices/EP007/lines/07-panko.mp3",
+    "placed": 31.2,
+    "dur": 3.94
+  },
+  {
+    "n": 8,
+    "start": 33.8,
+    "speaker": "ZIGGY",
+    "text": "[off-screen, shocked] No cap?!",
+    "file": "/home/user/yt-studio/voices/EP007/lines/08-ziggy.mp3",
+    "placed": 35.29,
+    "dur": 1.02
+  }
+]

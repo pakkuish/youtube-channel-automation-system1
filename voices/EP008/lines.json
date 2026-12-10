@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.4,
+    "speaker": "PANKO",
+    "text": "[reverent whisper] One slice. One panda. Destiny.",
+    "file": "/home/user/yt-studio/voices/EP008/lines/01-panko.mp3",
+    "placed": 0.4,
+    "dur": 4.34
+  },
+  {
+    "n": 2,
+    "start": 3.2,
+    "speaker": "ZIGGY",
+    "text": "[sliding in, hyped] Ayo, is that the last slice?!",
+    "file": "/home/user/yt-studio/voices/EP008/lines/02-ziggy.mp3",
+    "placed": 4.89,
+    "dur": 2.02
+  },
+  {
+    "n": 3,
+    "start": 6.8,
+    "speaker": "PANKO",
+    "text": "[fierce] Finders keepers, mate.",
+    "file": "/home/user/yt-studio/voices/EP008/lines/03-panko.mp3",
+    "placed": 7.07,
+    "dur": 1.51
+  },
+  {
+    "n": 4,
+    "start": 10.4,
+    "speaker": "PENNY",
+    "text": "[crisp] Pizza Friday is for everyone, Panko. It's literally in the policy.",
+    "file": "/home/user/yt-studio/voices/EP008/lines/04-penny.mp3",
+    "placed": 10.4,
+    "dur": 3.91
+  },
+  {
+    "n": 5,
+    "start": 18.6,
+    "speaker": "PANKO",
+    "text": "[conflicted sigh] ...Ugh. Fine.",
+    "file": "/home/user/yt-studio/voices/EP008/lines/05-panko.mp3",
+    "placed": 18.6,
+    "dur": 1.94
+  },
+  {
+    "n": 6,
+    "start": 22.4,
+    "speaker": "PANKO",
+    "text": "[forced brave] For you, Mr. Shellby.",
+    "file": "/home/user/yt-studio/voices/EP008/lines/06-panko.mp3",
+    "placed": 22.4,
+    "dur": 1.34
+  },
+  {
+    "n": 7,
+    "start": 26.6,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, deep, warm] ...Kind boy. I ordered... you one... yesterday.",
+    "file": "/home/user/yt-studio/voices/EP008/lines/07-shellby.mp3",
+    "placed": 26.6,
+    "dur": 6.28
+  },
+  {
+    "n": 8,
+    "start": 31.6,
+    "speaker": "PANKO",
+    "text": "[sobbing with joy] Best. Friday. EVER.",
+    "file": "/home/user/yt-studio/voices/EP008/lines/08-panko.mp3",
+    "placed": 33.03,
+    "dur": 2.42
+  }
+]
