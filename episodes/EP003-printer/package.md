@@ -39,7 +39,7 @@ PANKO (dead inside): ...Okay. New plan.
 ## 4. Image Prompts
 `[LOCK]` = the CHARACTER LOCK from the panda-episode skill. `[STYLE]` = the style string. Negative on every prompt: `no text, no logos, no watermark, no extra limbs, no realistic animal, no human characters, no brand names`. Aspect ratio 9:16.
 1. `[LOCK], wide-eyed panic, face pressed close to a beige office printer whose small display glows red, open-plan office background, extreme close-up from the printer's point of view, harsh fluorescent light, [STYLE]`
-2. `[LOCK], frantic, jabbing a button on a beige office printer, the printer's black power cord lying loose and unplugged on the carpet behind it next to an empty wall socket, medium shot, fluorescent office light, [STYLE]`
+2. `[LOCK], frantic, jabbing a button on a beige office printer, the printer's black power cord lying loose on the carpet in the foreground with its plug end clearly disconnected and resting on the floor far away from the wall, an empty wall socket with nothing in it, medium shot, fluorescent office light, [STYLE]`
 3. `[LOCK], kneeling with both paws resting on top of a beige office printer, sincere intense motivational expression, sparkles in the air, medium close-up, warm dramatic light, [STYLE]`
 4. `[LOCK], narrowed scheming eyes, paw on chin, dramatic rim lighting, dark background, extreme close-up, [STYLE]`
 5. `[LOCK], wild joyful rain dance around a beige office printer, banging a red stapler like a drum, one leg raised, the unplugged power cord on the carpet in the foreground, wide shot, office desks behind, [STYLE]`

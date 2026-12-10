@@ -18,7 +18,7 @@
 
 **[2:20 CH3: Tides]** "Now the oceans. Tides happen mostly because the Moon's gravity tugs on Earth's water. A lighter Moon tugs less, so the tides get much smaller. The Sun still makes small tides, so the sea doesn't stop moving, but those huge low tides where you can walk out across the sand? Mostly gone." (cut to Penny on a beach with an umbrella, unimpressed) "Surfers are furious. Crabs are confused. One crab has filed a complaint."
 
-**[3:20 CH4: Cheese in space]** "Next: the cheese. Space has almost no air, and the Moon's surface swings from over a hundred degrees in the day to below minus one hundred and fifty at night. So in the daytime the mozzarella bubbles. At night it freezes solid. Day, night, melt, freeze, for weeks. And with no air, the water boils off, so eventually our beautiful pizza becomes..." (beat) "...the world's biggest crouton." (Panko, devastated) "Panko is a breadcrumb. I didn't ask to be this relatable."
+**[3:20 CH4: Cheese in space]** "Next: the cheese. Space has almost no air, and the Moon's surface swings from over a hundred degrees in the day to around minus one hundred and thirty at night. So in the daytime the mozzarella bubbles. At night it freezes solid. Day, night, melt, freeze, for weeks. And with no air, the water boils off, so eventually our beautiful pizza becomes..." (beat) "...the world's biggest crouton." (Panko, devastated) "Panko is a breadcrumb. I didn't ask to be this relatable."
 
 **[4:30 CH5: The night sky]** "Good news, though. Moonlight is just sunlight bouncing off the Moon, so the pizza still has phases. Half pizza. Crescent pizza. And the real Moon is actually quite dark, about as reflective as old tarmac. Fresh cheese is brighter, so for a while full-pizza nights could be brighter than normal full-moon nights. Romantic. Slightly greasy." (Ziggy: "Can we still have eclipses?") "We can. Same size in the sky, so it can still cover the Sun. A total pizza eclipse. You'd still need proper eclipse glasses, Ziggy, not just sunglasses."
 
@@ -39,15 +39,15 @@ Description line 1: "What if the Moon was replaced by a pizza the exact same siz
 Tags: what if, what if the moon was a pizza, moon pizza, panko asks, pankotoons, animated comedy, science comedy, what if scenarios, moon facts, tides explained, funny science, cartoon science, space what if
 Hashtags: #PankoToons #WhatIf #Moon
 
-## 10. Fact-check (each must be ✓ before voicing)
+## 10. Fact-check (each must be ✓ before voicing) — all ✓ 2026-12-10 by Claude
 | Claim | Value used | Source to verify | ✓ |
 |---|---|---|---|
-| Moon diameter | 3,474 km | NASA Moon fact sheet | ☐ |
-| Mean Earth–Moon distance | ~384,400 km | NASA | ☐ |
-| Moon mass | 7.35×10^22 kg ≈ 73 quintillion tonnes | NASA | ☐ |
-| Pizza-sphere of same volume ≈ 1/5 the mass | Moon density 3.34 g/cm³ vs bread/cheese ~0.5–0.9 g/cm³ → 1/4–1/7 | NASA + food density refs | ☐ |
-| Bodies above a few hundred km become round | hydrostatic equilibrium | IAU / planetary science refs | ☐ |
-| Lunar tides > solar tides (solar ≈ 46% of lunar) | NOAA tides tutorial | ☐ |
-| Lunar surface temperature range | ~ +120 °C to below −150 °C (equator ~ −173 °C night) | NASA | ☐ |
-| Moon albedo ≈ 0.12 (like worn asphalt) | NASA / ESA | ☐ |
-| Moon stabilises Earth's axial tilt | Laskar et al. 1993 | ☐ |
+| Moon diameter | 3,474 km | NASA Moon fact sheet (mean radius 1,737.4 km) | ✓ |
+| Mean Earth–Moon distance | ~384,400 km | NASA Moon fact sheet | ✓ |
+| Moon mass | 7.35×10^22 kg = 7.35×10^19 t ≈ 73 quintillion tonnes | NASA Moon fact sheet (7.346×10^22 kg) | ✓ |
+| Pizza-sphere of same volume ≈ 1/5 the mass | Moon density 3.34 g/cm³ vs bread/cheese ~0.5–0.9 g/cm³ → 1/4–1/7 | NASA fact sheet (3.344 g/cm³); script says "roughly a fifth" (3.34/0.6 ≈ 5.5) | ✓ |
+| Bodies above a few hundred km become round | hydrostatic equilibrium | IAU 2006 dwarf-planet definition ("nearly round shape" from self-gravity) | ✓ |
+| Lunar tides > solar tides (solar ≈ about half of lunar) | NOAA Ocean Service tides tutorial, oceanservice.noaa.gov/education/tutorial_tides/tides02_cause.html | ✓ (46% wording dropped; script only says "small tides") |
+| Lunar surface temperature range | ~ +120 °C day to ~ −130 °C night at the equator | NASA LRO Diviner (NASA pages vary: −130 to −173 °C); script changed to "around minus one hundred and thirty" | ✓ |
+| Moon albedo ≈ 0.12 (like worn asphalt) | NASA Moon fact sheet (geometric albedo 0.12); asphalt 0.05–0.15 | ✓ |
+| Moon stabilises Earth's axial tilt | Laskar, Joutel & Robutel 1993, Nature 361:615 (script hedged: "could wobble more… millions of years") | ✓ |
