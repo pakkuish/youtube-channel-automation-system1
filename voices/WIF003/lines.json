@@ -1,0 +1,101 @@
+[
+  {
+    "n": 1,
+    "start": 0.2,
+    "speaker": "PANKO",
+    "text": "[flat, alarmed] That's not good.",
+    "file": "/home/user/yt-studio/voices/WIF003/lines/01-panko.mp3",
+    "placed": 0.2,
+    "dur": 0.88
+  },
+  {
+    "n": 2,
+    "start": 1.9,
+    "speaker": "ZIGGY",
+    "text": "[dreamy, eyes closed] I just want the world to stop for one second.",
+    "file": "/home/user/yt-studio/voices/WIF003/lines/02-ziggy.mp3",
+    "placed": 1.9,
+    "dur": 3.59
+  },
+  {
+    "n": 3,
+    "start": 4.9,
+    "speaker": "PANKO",
+    "text": "[deadpan] So it did. Here's the problem.",
+    "file": "/home/user/yt-studio/voices/WIF003/lines/03-panko.mp3",
+    "placed": 5.64,
+    "dur": 2.69
+  },
+  {
+    "n": 4,
+    "start": 7.0,
+    "speaker": "PANKO",
+    "text": "[calm explainer] Earth spins fast. At the equator, the ground moves at about one thousand six hundred and seventy kilometres an hour. Even here in London, it's over a thousand.",
+    "file": "/home/user/yt-studio/voices/WIF003/lines/04-panko.mp3",
+    "placed": 8.48,
+    "dur": 10.18
+  },
+  {
+    "n": 5,
+    "start": 14.9,
+    "speaker": "PANKO",
+    "text": "[building tension] If the ground stops in one second... you don't. Neither does the air. Neither does the sea.",
+    "file": "/home/user/yt-studio/voices/WIF003/lines/05-panko.mp3",
+    "placed": 18.81,
+    "dur": 6.92
+  },
+  {
+    "n": 6,
+    "start": 20.9,
+    "speaker": "ZIGGY",
+    "text": "[shocked] So we'd all just... keep going?",
+    "file": "/home/user/yt-studio/voices/WIF003/lines/06-ziggy.mp3",
+    "placed": 25.88,
+    "dur": 3.13
+  },
+  {
+    "n": 7,
+    "start": 23.0,
+    "speaker": "PANKO",
+    "text": "[deadpan] East. Very fast. Along with the wind, the oceans, and every unbuckled sandwich.",
+    "file": "/home/user/yt-studio/voices/WIF003/lines/07-panko.mp3",
+    "placed": 29.16,
+    "dur": 5.8
+  },
+  {
+    "n": 8,
+    "start": 28.0,
+    "speaker": "PANKO",
+    "text": "[serious, then dry] Scientists agree: this would be a very bad second.",
+    "file": "/home/user/yt-studio/voices/WIF003/lines/08-panko.mp3",
+    "placed": 35.11,
+    "dur": 3.94
+  },
+  {
+    "n": 9,
+    "start": 30.9,
+    "speaker": "PANKO",
+    "text": "[relieved] Good news: it's impossible. Earth can't stop that fast. Nothing could brake a whole planet.",
+    "file": "/home/user/yt-studio/voices/WIF003/lines/09-panko.mp3",
+    "placed": 39.2,
+    "dur": 5.72
+  },
+  {
+    "n": 10,
+    "start": 35.9,
+    "speaker": "ZIGGY",
+    "text": "[hopeful] Okay. What about stopping for one minute?",
+    "file": "/home/user/yt-studio/voices/WIF003/lines/10-ziggy.mp3",
+    "placed": 45.08,
+    "dur": 3.14
+  },
+  {
+    "n": 11,
+    "start": 38.1,
+    "speaker": "PANKO",
+    "text": "[dead inside, flat] Ziggy. No.",
+    "file": "/home/user/yt-studio/voices/WIF003/lines/11-panko.mp3",
+    "placed": 48.36,
+    "dur": 1.52
+  }
+]

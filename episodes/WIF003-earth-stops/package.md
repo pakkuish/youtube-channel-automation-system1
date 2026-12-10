@@ -45,7 +45,19 @@
 ANIM-COMIC panel motion. Code-drawn: globe spinning with latitude speed labels (s3), the globe freezing with a screech and a sideways motion blur; "IMPOSSIBLE" stamp (s7).
 
 ## 6. Voice-over Script
-Lines per §1; PANKO calm, deadpan; ZIGGY dreamy in [0:02], then shocked, then hopeful.
+```
+[00:00.2–00:01.6] PANKO [flat, alarmed]: "That's not good."
+[00:01.9–00:04.6] ZIGGY [dreamy, eyes closed]: "I just want the world to stop for one second."
+[00:04.9–00:06.8] PANKO [deadpan]: "So it did. Here's the problem."
+[00:07.0–00:14.6] PANKO [calm explainer]: "Earth spins fast. At the equator, the ground moves at about one thousand six hundred and seventy kilometres an hour. Even here in London, it's over a thousand."
+[00:14.9–00:20.6] PANKO [building tension]: "If the ground stops in one second... you don't. Neither does the air. Neither does the sea."
+[00:20.9–00:22.8] ZIGGY [shocked]: "So we'd all just... keep going?"
+[00:23.0–00:27.8] PANKO [deadpan]: "East. Very fast. Along with the wind, the oceans, and every unbuckled sandwich."
+[00:28.0–00:30.6] PANKO [serious, then dry]: "Scientists agree: this would be a very bad second."
+[00:30.9–00:35.6] PANKO [relieved]: "Good news: it's impossible. Earth can't stop that fast. Nothing could brake a whole planet."
+[00:35.9–00:37.8] ZIGGY [hopeful]: "Okay. What about stopping for one minute?"
+[00:38.1–00:39.4] PANKO [dead inside, flat]: "Ziggy. No."
+```
 
 ## 7. Sound & Transitions
 Licensed music bed, ducked. SFX: splash (s1), sparkle (s2), screech + whoosh (s3), wind (s4), boing (s5), whoosh (s6), stamp impact (s7), sad trombone-style sting (s8, CC0 only).

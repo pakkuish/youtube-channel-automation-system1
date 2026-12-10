@@ -1,0 +1,92 @@
+[
+  {
+    "n": 1,
+    "start": 0.2,
+    "speaker": "PANKO",
+    "text": "[panicked, shouting] Why is everyone on MY side?",
+    "file": "/home/user/yt-studio/voices/WIF002/lines/01-panko.mp3",
+    "placed": 0.2,
+    "dur": 2.13
+  },
+  {
+    "n": 2,
+    "start": 2.3,
+    "speaker": "PANKO",
+    "text": "[calm, deadpan explainer] Okay. Overnight, the UK switched to driving on the right. Has anyone actually done this? Yes. Sweden. Nineteen sixty-seven.",
+    "file": "/home/user/yt-studio/voices/WIF002/lines/02-panko.mp3",
+    "placed": 2.48,
+    "dur": 9.42
+  },
+  {
+    "n": 3,
+    "start": 8.8,
+    "speaker": "ZIGGY",
+    "text": "[excited] And it was chaos?",
+    "file": "/home/user/yt-studio/voices/WIF002/lines/03-ziggy.mp3",
+    "placed": 12.05,
+    "dur": 1.45
+  },
+  {
+    "n": 4,
+    "start": 10.2,
+    "speaker": "PANKO",
+    "text": "[deadpan] Weirdly, no. They banned almost all traffic for a few hours and swapped in one morning. Crashes actually went down for a while... because everyone was terrified.",
+    "file": "/home/user/yt-studio/voices/WIF002/lines/04-panko.mp3",
+    "placed": 13.66,
+    "dur": 10.43
+  },
+  {
+    "n": 5,
+    "start": 17.8,
+    "speaker": "PANKO",
+    "text": "[deadpan] Us? Overnight? Every roundabout now goes the other way.",
+    "file": "/home/user/yt-studio/voices/WIF002/lines/05-panko.mp3",
+    "placed": 24.24,
+    "dur": 4.16
+  },
+  {
+    "n": 6,
+    "start": 21.7,
+    "speaker": "ZIGGY",
+    "text": "[delighted] So it's a ride now!",
+    "file": "/home/user/yt-studio/voices/WIF002/lines/06-ziggy.mp3",
+    "placed": 28.55,
+    "dur": 1.74
+  },
+  {
+    "n": 7,
+    "start": 23.6,
+    "speaker": "PANKO",
+    "text": "[deadpan, tired] Every bus door opens into the road. And every steering wheel is on the wrong side, so overtaking is just... vibes.",
+    "file": "/home/user/yt-studio/voices/WIF002/lines/07-panko.mp3",
+    "placed": 30.44,
+    "dur": 9.33
+  },
+  {
+    "n": 8,
+    "start": 29.8,
+    "speaker": "PANKO",
+    "text": "[dramatic, slow] But the real disaster... the drive-thru window is on the passenger side.",
+    "file": "/home/user/yt-studio/voices/WIF002/lines/08-panko.mp3",
+    "placed": 39.92,
+    "dur": 5.35
+  },
+  {
+    "n": 9,
+    "start": 34.8,
+    "speaker": "ZIGGY",
+    "text": "[cheerful] I'll get it.",
+    "file": "/home/user/yt-studio/voices/WIF002/lines/09-ziggy.mp3",
+    "placed": 45.42,
+    "dur": 0.8
+  },
+  {
+    "n": 10,
+    "start": 36.6,
+    "speaker": "PANKO",
+    "text": "[dead inside, flat] He ordered for himself.",
+    "file": "/home/user/yt-studio/voices/WIF002/lines/10-panko.mp3",
+    "placed": 46.37,
+    "dur": 1.37
+  }
+]

@@ -48,7 +48,18 @@
 ANIM-COMIC panel motion. Code-drawn overlays: flipping lane arrows on s2; "DAY H · 3.9.1967" calendar card with a falling crash-chart arrow on s3; reversing roundabout arrows on s4.
 
 ## 6. Voice-over Script
-Lines per §1, voiced with the approved PANKO and ZIGGY ElevenLabs voices. Delivery: PANKO calm and deadpan, rising only on "MY side"; ZIGGY fast and delighted.
+```
+[00:00.2–00:02.0] PANKO [panicked, shouting]: "Why is everyone on MY side?"
+[00:02.3–00:08.5] PANKO [calm, deadpan explainer]: "Okay. Overnight, the UK switched to driving on the right. Has anyone actually done this? Yes. Sweden. Nineteen sixty-seven."
+[00:08.8–00:10.0] ZIGGY [excited]: "And it was chaos?"
+[00:10.2–00:17.5] PANKO [deadpan]: "Weirdly, no. They banned almost all traffic for a few hours and swapped in one morning. Crashes actually went down for a while... because everyone was terrified."
+[00:17.8–00:21.5] PANKO [deadpan]: "Us? Overnight? Every roundabout now goes the other way."
+[00:21.7–00:23.3] ZIGGY [delighted]: "So it's a ride now!"
+[00:23.6–00:29.5] PANKO [deadpan, tired]: "Every bus door opens into the road. And every steering wheel is on the wrong side, so overtaking is just... vibes."
+[00:29.8–00:34.5] PANKO [dramatic, slow]: "But the real disaster... the drive-thru window is on the passenger side."
+[00:34.8–00:36.2] ZIGGY [cheerful]: "I'll get it."
+[00:36.6–00:38.4] PANKO [dead inside, flat]: "He ordered for himself."
+```
 
 ## 7. Sound & Transitions
 Licensed music bed (ghost-editor kit, CC0/Mixkit), ducked under voice. SFX: car horn (s1), whoosh flips (s2, s4), ding (s3 card), boing (s5), bus hiss (s6), stretch creak (s7), pop (s8).
