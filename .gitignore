@@ -16,3 +16,4 @@ edit/*/assets/
 edit/*/renders/
 edit/*/.hyperframes/
 edit/*/node_modules/
+gpu-kits/*.zip
