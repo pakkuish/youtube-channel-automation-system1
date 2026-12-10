@@ -213,7 +213,9 @@ def build(a):
         near = (pos[0] + hw * (0.25 if layout == "hero-right" else 0.75), pos[1] + hh * 0.3, min(W, H) * 0.17)
         extra(canvas, ex, accent, near, rnd)
         canvas.alpha_composite(st, (int(pos[0]), int(pos[1])))
-        draw_text(canvas, a.text, a.hot, tbox, accent, rnd.choice([-4, -3, 3, 4]))
+        # on accent-filled backgrounds the hot word needs a contrasting colour, or it vanishes
+        hot_col = list(ACCENTS.values())[(list(ACCENTS.values()).index(accent) + 3) % len(ACCENTS)] if bgs in ("halftone", "split") else accent
+        draw_text(canvas, a.text, a.hot, tbox, hot_col, rnd.choice([-4, -3, 3, 4]))
         frame = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(frame).rectangle((0, 0, W - 1, H - 1), outline=INK, width=10)
         canvas.alpha_composite(frame)
         img = ImageEnhance.Color(canvas.convert("RGB")).enhance(1.12)
