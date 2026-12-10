@@ -6,6 +6,24 @@ Review cycle: **every Monday** (weekly plan) + **day 28** (first real Analytics 
 
 ---
 
+## 0. Niche: "Panko's office food wars" (decided 2026-12-10, owner gave full ownership)
+**One sentence:** every episode is Panko defending one specific food at work from coworkers, office chaos and the Pigeon, in under 40 seconds.
+
+**Why this niche (evidence):**
+- A brand-new channel has no viewer history, so YouTube matches it to an audience by topic. The clearer and narrower the topic, the faster it finds the seed audience; if early viewers don't respond, impressions stop ([vidIQ](https://vidiq.com/blog/post/youtube-algorithm/), [Buffer](https://buffer.com/library/youtube-algorithm/)). Mixing office comedy with science explainers would split that seed audience.
+- Original creator-made animated series are a format YouTube is actively promoting, and 63% of 14–24-year-old animation fans watch YouTube-original animated series weekly ([YouTube Culture & Trends via Tubefilter](https://www.tubefilter.com/2026/04/09/youtube-culture-trends-original-animated-series-digital-circus-hazbin-hotel/), [Google/SmithGeiger survey](https://services.google.com/fh/files/misc/yt_motion_report_accessibility.pdf)).
+- Office-culture comedy is a proven Shorts topic, but it is almost all live-action, one-off skits ([Fluxnote](https://fluxnote.io/guides/comedy-youtube-shorts-ideas)). The gap: a recurring animated cast with running gags (the Pigeon steals in every episode; "Okay. New plan.") that people subscribe for.
+- Food conflict is universally relatable, works without language (bubbles + visual gags), and gives every title a concrete, searchable noun (lasagna, yoghurt, biscuit, Secret Santa chocolates).
+
+**What changes:**
+- The "Panko Asks: What If…?" science series (V005–V007) is **paused**: off-niche. Scripts and voice-overs are kept in case data later supports a second format.
+- Their slots (14 and 15 Dec) go to EP005 "Who Stole Panko's Yoghurt?" and EP006 "Panko's Secret Santa Disaster" (seasonal search peak).
+- Target length drops to **30–40 s** (tighter punchlines, higher completion rate). EP004 (~55 s) is the last long one.
+- Every episode: one named food in the title, a conflict in frame 1, a planted fair-play twist, a looped ending, a Pigeon cameo, and a comment prompt ("Where's the Pigeon?").
+- **Name stays PankoToons:** it was just changed, it is short, unique and searchable; renaming again would cost recognition. Tagline in the banner/description: "Panko vs. the office snack thieves".
+
+**Review:** after 7 uploads and again at 28 days, compare views per Short, average % viewed, swipe-away rate and subs per 1,000 views by episode type (food heist, mystery, seasonal). Double down on the best type; drop the worst.
+
 ## 1. Channel name: CHANGE "Prakash S" → **PankoToons** (handle @PankoToons)
 The connected channel (created 2014, 0 videos) is still named after the owner, so viewers can't tell what it is.
 

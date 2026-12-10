@@ -1,0 +1,65 @@
+[
+  {
+    "n": 1,
+    "start": 0.4,
+    "speaker": "PANKO",
+    "text": "[shocked gasp] ZIGGY?!",
+    "file": "/home/user/yt-studio/voices/EP006/lines/01-panko.mp3",
+    "placed": 0.4,
+    "dur": 2.32
+  },
+  {
+    "n": 2,
+    "start": 2.6,
+    "speaker": "PANKO",
+    "text": "[proud, smug] Luxury chocolates. Best Secret Santa ever. He's gonna cry.",
+    "file": "/home/user/yt-studio/voices/EP006/lines/02-panko.mp3",
+    "placed": 2.87,
+    "dur": 4.84
+  },
+  {
+    "n": 3,
+    "start": 6.4,
+    "speaker": "PANKO",
+    "text": "[mouth full, guilty] Just checking one's not poisoned. ...And this one. For safety.",
+    "file": "/home/user/yt-studio/voices/EP006/lines/03-panko.mp3",
+    "placed": 7.86,
+    "dur": 4.68
+  },
+  {
+    "n": 4,
+    "start": 11.6,
+    "speaker": "PANKO",
+    "text": "[panicked whisper] Okay. New plan.",
+    "file": "/home/user/yt-studio/voices/EP006/lines/04-panko.mp3",
+    "placed": 12.68,
+    "dur": 1.22
+  },
+  {
+    "n": 5,
+    "start": 20.4,
+    "speaker": "PENNY",
+    "text": "[crisp, festive] Secret Santa time! Ziggy, bestie, this one's yours!",
+    "file": "/home/user/yt-studio/voices/EP006/lines/05-penny.mp3",
+    "placed": 20.4,
+    "dur": 3.74
+  },
+  {
+    "n": 6,
+    "start": 24.4,
+    "speaker": "ZIGGY",
+    "text": "[overjoyed, tearful] A sprout?! Mate... nobody's ever got me a vegetable. I'm actually crying.",
+    "file": "/home/user/yt-studio/voices/EP006/lines/06-ziggy.mp3",
+    "placed": 24.4,
+    "dur": 7.46
+  },
+  {
+    "n": 7,
+    "start": 29.6,
+    "speaker": "PANKO",
+    "text": "[stunned, chocolate mouth] ...You're welcome?",
+    "file": "/home/user/yt-studio/voices/EP006/lines/07-panko.mp3",
+    "placed": 32.01,
+    "dur": 1.17
+  }
+]
