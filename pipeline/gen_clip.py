@@ -19,10 +19,10 @@ a = p.parse_args()
 
 t0 = time.time()
 sd = StableDiffusion(diffusion_model_path=str(M / "Wan2.2-TI2V-5B-Q4_K_M.gguf"), t5xxl_path=str(M / "umt5-xxl-encoder-Q4_K_M.gguf"),
-                     vae_path=str(M / "wan2.2_vae.safetensors"), n_threads=4, diffusion_flash_attn=True, enable_mmap=True, verbose=True)
+                     vae_path=str(M / "wan2.2_vae.safetensors"), n_threads=4, diffusion_flash_attn=True, enable_mmap=True, vae_conv_direct=True, verbose=False)
 init = Image.open(a.image).convert("RGB").resize((a.w, a.h), Image.LANCZOS)
 frames = sd.generate_video(prompt=f"{a.prompt}. {STYLE}", negative_prompt=NEG, init_image=init, width=a.w, height=a.h,
-                           video_frames=a.frames, sample_steps=a.steps, cfg_scale=a.cfg, flow_shift=5.0, seed=a.seed, vae_tiling=True)
+                           video_frames=a.frames, sample_steps=a.steps, cfg_scale=a.cfg, flow_shift=5.0, seed=a.seed, vae_tiling=True, vae_tile_size="12x12", vae_tile_overlap=0.25)
 with tempfile.TemporaryDirectory() as d:
     for i, f in enumerate(frames):
         f.save(f"{d}/{i:04d}.png")

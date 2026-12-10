@@ -1,0 +1,1 @@
+{"out": "art/clips-test/ep4-s08.mp4", "image": "art/EP004/scenes/scene-08.png", "prompt": "the cartoon panda in sunglasses slowly lowers his head and gives one slow blink, then smirks", "model": "Wan2.2-TI2V-5B-Q4_K_M (Apache-2.0)", "frames": 13, "size": [288, 512], "steps": 8, "cfg": 1.0, "seed": 1, "secs": 597}

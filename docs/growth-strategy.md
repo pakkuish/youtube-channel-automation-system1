@@ -90,3 +90,8 @@ Every Monday the weekly plan says what changed and why.
 
 ## 6. Known constraint
 The YouTube API connection runs on a shared daily quota (it was exhausted on 2026-12-09, resets 08:00 UTC). Uploads cost far more quota than reads, so reads are kept to a minimum. If quota keeps blocking uploads, the fix is the owner's own Google Cloud project for the YouTube connection (one-time setup).
+
+## Video generation test (2026-12-10)
+- Wan2.2 TI2V-5B Q4 (Apache-2.0) via stable-diffusion.cpp on this 4-core cloud CPU: 13 frames (0.5 s) at 288x512, 8 steps = 597 s, peak RAM 14 GB (cannot run beside image generation).
+- Quality at that budget: Panko melts after ~0.3 s (face and ear plaster morph). Acceptable quality needs ~25 steps at 352x640+, i.e. hours per 2-s clip here. Not viable for daily uploads on this machine.
+- Viable routes: (1) owner's NVIDIA GPU via a local Claude Code session (free; minutes per clip), (2) paid image-to-video API (needs owner OK on spend). Gemini Omni via Composio is text-only (no reference image), so characters would drift off-model.

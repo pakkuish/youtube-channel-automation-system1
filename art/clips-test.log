@@ -28,12 +28,66 @@ ggml_extend.hpp:2580 - t5 params backend buffer size =  6664.20 MB(RAM) (242 ten
 ggml_extend.hpp:2580 - Wan2.2-TI2V-5B params backend buffer size =  3277.49 MB(RAM) (825 tensors)
 stable-diffusion.cpp:640  - using VAE for encoding / decoding
 ggml_extend.hpp:2580 - wan_vae params backend buffer size =  1344.24 MB(RAM) (196 tensors)
+stable-diffusion.cpp:655  - Using Conv2d direct in the vae model
 stable-diffusion.cpp:737  - Using flash attention in the diffusion model
 stable-diffusion.cpp:766  - loading weights
 model.cpp:742  - using 4 threads for model loading
 model.cpp:764  - loading tensors from /home/user/tools/imggen/models/wan/Wan2.2-TI2V-5B-Q4_K_M.gguf
 model.cpp:786  - using mmap for I/O
-  |===>                                              | 83/1263 - 1.19GB/s[K  |======>                                           | 164/1263 - 1.35GB/s[K  |=========>                                        | 245/1263 - 1.41GB/s[K  |=============>                                    | 330/1263 - 1.44GB/s[K  |=================>                                | 438/1263 - 1.56GB/s[K  |======================>                           | 559/1263 - 1.67GB/s[K  |===========================>                      | 694/1263 - 1.79GB/s[K  |================================>                 | 825/1263 - 1.93GB/s[K
+  |=====>                                            | 137/1263 - 2.20GB/s[K  |==========>                                       | 272/1263 - 2.36GB/s[K  |===============>                                  | 403/1263 - 2.40GB/s[K  |====================>                             | 527/1263 - 2.37GB/s[K  |==========================>                       | 662/1263 - 2.40GB/s[K  |===============================>                  | 802/1263 - 2.43GB/s[K  |================================>                 | 825/1263 - 2.28GB/s[K
 model.cpp:764  - loading tensors from /home/user/tools/imggen/models/wan/umt5-xxl-encoder-Q4_K_M.gguf
 model.cpp:786  - using mmap for I/O
-  |================================>                 | 827/1263 - 1.89GB/s[K  |==================================>               | 865/1263 - 1.89GB/s[K  |===================================>              | 896/1263 - 1.86GB/s[K  |====================================>             | 926/1263 - 1.84GB/s[K  |=====================================>            | 958/1263 - 1.82GB/s[K  |======================================>           | 979/1263 - 1.77GB/s[K  |=======================================>          | 996/1263 - 1.71GB/s[K  |========================================>         | 1014/1263 - 1.67GB/s[K  |========================================>         | 1029/1263 - 1.61GB/s[K  |=========================================>        | 1046/1263 - 1.57GB/s[K
+  |================================>                 | 826/1263 - 2.22GB/s[K  |==================================>               | 866/1263 - 2.18GB/s[K  |===================================>              | 906/1263 - 2.17GB/s[K  |=====================================>            | 946/1263 - 2.17GB/s[K  |=======================================>          | 989/1263 - 2.18GB/s[K  |========================================>         | 1031/1263 - 2.18GB/s[K  |==========================================>       | 1067/1263 - 1.17GB/s[K
+model.cpp:764  - loading tensors from /home/user/tools/imggen/models/wan/wan2.2_vae.safetensors
+model.cpp:786  - using mmap for I/O
+  |==========================================>       | 1069/1263 - 1.16GB/s[K  |===========================================>      | 1105/1263 - 1.16GB/s[K  |============================================>     | 1118/1263 - 1.16GB/s[K  |============================================>     | 1133/1263 - 1.16GB/s[K  |=============================================>    | 1154/1263 - 1.16GB/s[K  |==================================================| 1243/1263 - 1.16GB/s[K  |==================================================| 1263/1263 - 1.15GB/s[K
+model.cpp:993  - loading tensors completed, taking 6.89s (process: 0.00s, read: 3.66s, memcpy: 0.00s, convert: 0.59s, copy_to_backend: 0.00s)
+stable-diffusion.cpp:806  - finished loaded file
+stable-diffusion.cpp:858  - total params memory size = 11285.94MB (VRAM 0.00MB, RAM 11285.94MB): text_encoders 6664.20MB(RAM), diffusion_model 3277.49MB(RAM), vae 1344.24MB(RAM), controlnet 0.00MB(VRAM), pmid 0.00MB(RAM)
+stable-diffusion.cpp:942  - running in FLOW mode
+System Info: 
+    SSE3 = 1 |     AVX = 1 |     AVX2 = 1 |     AVX512 = 1 |     AVX512_VBMI = 1 |     AVX512_VNNI = 1 |     FMA = 1 |     NEON = 0 |     ARM_FMA = 0 |     F16C = 1 |     FP16_VA = 0 |     WASM_SIMD = 0 |     VSX = 0 | 
+denoiser.hpp:499  - get_sigmas with discrete scheduler
+stable-diffusion.cpp:2814 - sampling using Euler method
+stable-diffusion.cpp:3684 - IMG2VID
+vae.hpp:130  - VAE Tile size: 15x15
+ggml_extend.hpp:953  - num tiles : 2, 3 
+ggml_extend.hpp:954  - optimal overlap : 0.800000, 0.433333 (targeting 0.250000)
+ggml_extend.hpp:955  - processing 6 tiles
+ggml_extend.hpp:1921 - wan_vae compute buffer size: 181.72 MB(RAM)
+  |========>                                         | 1/6 - 1.71s/it[Kggml_extend.hpp:1921 - wan_vae compute buffer size: 181.72 MB(RAM)
+  |================>                                 | 2/6 - 1.78s/it[Kggml_extend.hpp:1921 - wan_vae compute buffer size: 181.72 MB(RAM)
+  |=========================>                        | 3/6 - 1.73s/it[Kggml_extend.hpp:1921 - wan_vae compute buffer size: 181.72 MB(RAM)
+  |=================================>                | 4/6 - 1.78s/it[Kggml_extend.hpp:1921 - wan_vae compute buffer size: 181.72 MB(RAM)
+  |=========================================>        | 5/6 - 1.76s/it[Kggml_extend.hpp:1921 - wan_vae compute buffer size: 181.72 MB(RAM)
+  |==================================================| 6/6 - 1.75s/it[K
+vae.hpp:154  - computing vae encode graph completed, taking 10.52s
+stable-diffusion.cpp:3701 - encode_first_stage completed, taking 10518 ms
+conditioner.hpp:1411 - parse 'the cartoon panda in sunglasses slowly lowers his head and gives one slow blink, then smirks. stylized 3D animated feature-film cartoon, smooth natural character animation, stable camera' to [['the cartoon panda in sunglasses slowly lowers his head and gives one slow blink, then smirks. stylized 3D animated feature-film cartoon, smooth natural character animation, stable camera', 1], ]
+t5_unigram_tokenizer.cpp:336  - split prompt "the cartoon panda in sunglasses slowly lowers his head and gives one slow blink, then smirks. stylized 3D animated feature-film cartoon, smooth natural character animation, stable camera" to tokens ["▁the", "▁cartoon", "▁panda", "▁in", "▁s", "unglasses", "▁slowly", "▁lower", "s", "▁his", "▁head", "▁and", "▁gives", "▁one", "▁slow", "▁blink", ",", "▁then", "▁s", "mir", "ks", ".", "▁styl", "ized", "▁", "3", "D", "▁", "animated", "▁feature", "-", "film", "▁cartoon", ",", "▁smooth", "▁natural", "▁character", "▁animation", ",", "▁stable", "▁camera", ]
+ggml_extend.hpp:1921 - t5 compute buffer size: 297.00 MB(RAM)
+conditioner.hpp:1503 - computing condition graph completed, taking 20803 ms
+stable-diffusion.cpp:3809 - get_learned_condition completed, taking 20.80s
+stable-diffusion.cpp:3876 - generate_video 288x512x13
+stable-diffusion.cpp:3936 - sample 18x32x4
+ggml_extend.hpp:1921 - Wan2.2-TI2V-5B compute buffer size: 61.02 MB(RAM)
+  |======>                                           | 1/8 - 25.93s/it[K  |============>                                     | 2/8 - 25.85s/it[K  |==================>                               | 3/8 - 25.73s/it[K  |=========================>                        | 4/8 - 25.60s/it[K  |===============================>                  | 5/8 - 25.52s/it[K  |=====================================>            | 6/8 - 25.48s/it[K  |===========================================>      | 7/8 - 25.42s/it[K  |==================================================| 8/8 - 25.35s/it[K
+stable-diffusion.cpp:3970 - sampling completed, taking 202.84s
+stable-diffusion.cpp:3977 - generating latent video completed, taking 202.87s
+vae.hpp:177  - VAE Tile size: 12x12
+ggml_extend.hpp:953  - num tiles : 2, 4 
+ggml_extend.hpp:954  - optimal overlap : 0.500000, 0.444444 (targeting 0.250000)
+ggml_extend.hpp:955  - processing 8 tiles
+ggml_extend.hpp:1921 - wan_vae compute buffer size: 1751.78 MB(RAM)
+  |======>                                           | 1/8 - 43.73s/it[Kggml_extend.hpp:1921 - wan_vae compute buffer size: 1751.78 MB(RAM)
+  |============>                                     | 2/8 - 44.70s/it[Kggml_extend.hpp:1921 - wan_vae compute buffer size: 1751.78 MB(RAM)
+  |==================>                               | 3/8 - 44.71s/it[Kggml_extend.hpp:1921 - wan_vae compute buffer size: 1751.78 MB(RAM)
+  |=========================>                        | 4/8 - 43.79s/it[Kggml_extend.hpp:1921 - wan_vae compute buffer size: 1751.78 MB(RAM)
+  |===============================>                  | 5/8 - 44.01s/it[Kggml_extend.hpp:1921 - wan_vae compute buffer size: 1751.78 MB(RAM)
+  |=====================================>            | 6/8 - 44.63s/it[Kggml_extend.hpp:1921 - wan_vae compute buffer size: 1751.78 MB(RAM)
+  |===========================================>      | 7/8 - 43.73s/it[Kggml_extend.hpp:1921 - wan_vae compute buffer size: 1751.78 MB(RAM)
+  |==================================================| 8/8 - 44.72s/it[K
+vae.hpp:207  - computing vae decode graph completed, taking 354.02s
+stable-diffusion.cpp:3827 - decode_first_stage completed, taking 354.02s
+stable-diffusion.cpp:3987 - generate_video completed in 588.23s
+done art/clips-test/ep4-s08.mp4 13 frames in 597s
