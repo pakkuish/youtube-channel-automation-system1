@@ -9,12 +9,12 @@
   </style>
   <div id="root" data-composition-id="s9" data-width="1080" data-height="1920" data-layout-allow-overflow>
     <div id="s9-cam" class="cam"><img id="s9-img" class="bg" src="assets/img/scene-09.jpg" alt=""></div>
-    <div id="s9-clk" class="clip" data-start="1.6" data-duration="1.3" style="position:absolute;left:560px;top:1000px"><div id="s9-clk-in" class="sfx" style="font-size:90px;color:#2EC4B6;">*click*</div></div>
+    <div id="s9-clk" class="clip" data-start="1.6" data-duration="1.3" style="position:absolute;left:520px;top:880px"><div id="s9-clk-in" class="sfx" style="font-size:90px;color:#2EC4B6;">*click*</div></div>
 
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#s9-cam",{scale:1.0,transformOrigin:"30% 60%"},{scale:1.12,duration:3.9,ease:"sine.inOut"},0);
+    tl.fromTo("#s9-cam",{scale:1.0,transformOrigin:"78% 62%"},{scale:1.15,duration:3.9,ease:"sine.inOut"},0);
     tl.fromTo("#s9-clk-in",{scale:2.2,opacity:0,rotation:-12},{scale:1,opacity:1,rotation:-6,duration:0.16,ease:"back.out(2.4)"},1.6);
     tl.to("#s9-clk-in",{opacity:0,duration:0.12},2.78);
     window.__timelines["s9"] = tl;

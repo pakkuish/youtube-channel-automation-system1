@@ -64,8 +64,8 @@ hosts.append(cam("s7",19.9,4.1,"scene-07.jpg",1.0,1.1,"60% 45%"))
 # s8 slumped silence
 hosts.append(cam("s8",24.0,3.0,"scene-08.jpg",1.06,1.18,"45% 35%",ease="sine.inOut"))
 # s9 Shellby plugs it in
-b,j=word("s9","clk","*click*",1.6,1.3,560,1000,90,rot=-6,color="#2EC4B6")
-hosts.append(cam("s9",27.0,3.9,"scene-09.jpg",1.0,1.12,"30% 60%",b,"",j))
+b,j=word("s9","clk","*click*",1.6,1.3,520,880,90,rot=-6,color="#2EC4B6")
+hosts.append(cam("s9",27.0,3.9,"scene-09.jpg",1.0,1.15,"78% 62%",b,"",j))
 # s10 paper storm, Shellby unbothered
 b,j=word("s10","wh","WHIRRR",0.1,1.4,150,560,100,rot=-6)
 hosts.append(cam("s10",30.9,4.3,"scene-10.jpg",1.0,1.1,"50% 35%",b,"",j,shake=0.1))
