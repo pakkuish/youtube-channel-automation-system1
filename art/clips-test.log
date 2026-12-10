@@ -1,0 +1,39 @@
+util.cpp:713  - Found 1 backend devices:
+util.cpp:716  - #0: CPU
+ggml_extend.hpp:110  - Initializing backend: CPU
+util.cpp:757  - Using CPU backend
+stable-diffusion.cpp:219  - loading diffusion model from '/home/user/tools/imggen/models/wan/Wan2.2-TI2V-5B-Q4_K_M.gguf'
+model.cpp:216  - load /home/user/tools/imggen/models/wan/Wan2.2-TI2V-5B-Q4_K_M.gguf using gguf format
+model.cpp:265  - init from '/home/user/tools/imggen/models/wan/Wan2.2-TI2V-5B-Q4_K_M.gguf'
+ggml_extend.hpp:69   - gguf_init_from_file_ptr: tensor 'patch_embedding.weight' has invalid number of dimensions: 5 > 4
+ggml_extend.hpp:69   - gguf_init_from_file_ptr: failed to read tensor info
+gguf_reader_ext.h:200  - GGUF v3, tensor_count=825, metadata_kv_count=3
+model.cpp:520  - patch_embedding_channels 147456
+stable-diffusion.cpp:259  - loading t5xxl from '/home/user/tools/imggen/models/wan/umt5-xxl-encoder-Q4_K_M.gguf'
+model.cpp:216  - load /home/user/tools/imggen/models/wan/umt5-xxl-encoder-Q4_K_M.gguf using gguf format
+model.cpp:265  - init from '/home/user/tools/imggen/models/wan/umt5-xxl-encoder-Q4_K_M.gguf'
+stable-diffusion.cpp:280  - loading vae from '/home/user/tools/imggen/models/wan/wan2.2_vae.safetensors'
+model.cpp:219  - load /home/user/tools/imggen/models/wan/wan2.2_vae.safetensors using safetensors format
+model.cpp:294  - init from '/home/user/tools/imggen/models/wan/wan2.2_vae.safetensors', prefix = 'vae.'
+model.cpp:520  - patch_embedding_channels 147456
+model.cpp:520  - patch_embedding_channels 147456
+stable-diffusion.cpp:305  - Version: Wan 2.2 TI2V 
+stable-diffusion.cpp:333  - Weight type stat:                      f32: 74   |     f16: 720  |    q4_K: 354  |    q6_K: 115  
+stable-diffusion.cpp:334  - Conditioner weight type stat:          f32: 73   |    q4_K: 144  |    q6_K: 25   
+stable-diffusion.cpp:335  - Diffusion model weight type stat:      f32: 1    |     f16: 524  |    q4_K: 210  |    q6_K: 90   
+stable-diffusion.cpp:336  - VAE weight type stat:                  f16: 196  
+stable-diffusion.cpp:338  - ggml tensor size = 400 bytes
+wan.hpp:2201 - Wan2.2-TI2V-5B
+ggml_extend.hpp:2580 - t5 params backend buffer size =  6664.20 MB(RAM) (242 tensors)
+ggml_extend.hpp:2580 - Wan2.2-TI2V-5B params backend buffer size =  3277.49 MB(RAM) (825 tensors)
+stable-diffusion.cpp:640  - using VAE for encoding / decoding
+ggml_extend.hpp:2580 - wan_vae params backend buffer size =  1344.24 MB(RAM) (196 tensors)
+stable-diffusion.cpp:737  - Using flash attention in the diffusion model
+stable-diffusion.cpp:766  - loading weights
+model.cpp:742  - using 4 threads for model loading
+model.cpp:764  - loading tensors from /home/user/tools/imggen/models/wan/Wan2.2-TI2V-5B-Q4_K_M.gguf
+model.cpp:786  - using mmap for I/O
+  |===>                                              | 83/1263 - 1.19GB/s[K  |======>                                           | 164/1263 - 1.35GB/s[K  |=========>                                        | 245/1263 - 1.41GB/s[K  |=============>                                    | 330/1263 - 1.44GB/s[K  |=================>                                | 438/1263 - 1.56GB/s[K  |======================>                           | 559/1263 - 1.67GB/s[K  |===========================>                      | 694/1263 - 1.79GB/s[K  |================================>                 | 825/1263 - 1.93GB/s[K
+model.cpp:764  - loading tensors from /home/user/tools/imggen/models/wan/umt5-xxl-encoder-Q4_K_M.gguf
+model.cpp:786  - using mmap for I/O
+  |================================>                 | 827/1263 - 1.89GB/s[K  |==================================>               | 865/1263 - 1.89GB/s[K  |===================================>              | 896/1263 - 1.86GB/s[K  |====================================>             | 926/1263 - 1.84GB/s[K  |=====================================>            | 958/1263 - 1.82GB/s[K  |======================================>           | 979/1263 - 1.77GB/s[K  |=======================================>          | 996/1263 - 1.71GB/s[K  |========================================>         | 1014/1263 - 1.67GB/s[K  |========================================>         | 1029/1263 - 1.61GB/s[K  |=========================================>        | 1046/1263 - 1.57GB/s[K

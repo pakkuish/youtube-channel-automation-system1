@@ -1,0 +1,65 @@
+[
+  {
+    "n": 1,
+    "start": 0.4,
+    "speaker": "PENNY",
+    "text": "[strict, sweet] No mince pies until four o'clock, Panko. I've hidden them.",
+    "file": "/home/user/yt-studio/voices/EP009/lines/01-penny.mp3",
+    "placed": 0.4,
+    "dur": 3.41
+  },
+  {
+    "n": 2,
+    "start": 3.6,
+    "speaker": "PANKO",
+    "text": "[narrowed, detective] Hidden. From me. Cute.",
+    "file": "/home/user/yt-studio/voices/EP009/lines/02-panko.mp3",
+    "placed": 3.96,
+    "dur": 2.64
+  },
+  {
+    "n": 3,
+    "start": 7.0,
+    "speaker": "PANKO",
+    "text": "[muffled, from inside the drawer] Not in admin. Not in invoices...",
+    "file": "/home/user/yt-studio/voices/EP009/lines/03-panko.mp3",
+    "placed": 7.0,
+    "dur": 2.67
+  },
+  {
+    "n": 4,
+    "start": 14.0,
+    "speaker": "ZIGGY",
+    "text": "[cheerful] Haven't seen 'em, mate. Got a hat though!",
+    "file": "/home/user/yt-studio/voices/EP009/lines/04-ziggy.mp3",
+    "placed": 14.0,
+    "dur": 2.35
+  },
+  {
+    "n": 5,
+    "start": 18.0,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, deep, sleepy] ...Is it... four... yet?",
+    "file": "/home/user/yt-studio/voices/EP009/lines/05-shellby.mp3",
+    "placed": 18.0,
+    "dur": 2.65
+  },
+  {
+    "n": 6,
+    "start": 22.0,
+    "speaker": "PANKO",
+    "text": "[lying in tinsel, defeated] I've checked everywhere. They don't exist.",
+    "file": "/home/user/yt-studio/voices/EP009/lines/06-panko.mp3",
+    "placed": 22.0,
+    "dur": 3.37
+  },
+  {
+    "n": 7,
+    "start": 30.4,
+    "speaker": "PANKO",
+    "text": "[pleading, to camera] ...You can see them, can't you? Tell me in the comments.",
+    "file": "/home/user/yt-studio/voices/EP009/lines/07-panko.mp3",
+    "placed": 30.4,
+    "dur": 3.45
+  }
+]
