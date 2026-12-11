@@ -55,3 +55,10 @@ Pipeline lead time is 3–5 days. Keep a buffer of **at least 3 approved videos*
 Comment inline as `[KEEP]`, `[CUT]`, `[REWRITE: …]`, `[FACT?]`, or give a 1–5 score for hook, pacing and tone.
 
 - Thumbnail staging: PUT the JPG to the presigned URL **with `-H "Content-Type: image/jpeg"`**, or YOUTUBE_UPDATE_THUMBNAIL rejects it as application/x-www-form-urlencoded (2026-12-11).
+
+## Cinematic pass (from EP012, 2026-12-11)
+Free 2.5D look, applied to every edit before render:
+1. `python3 pipeline/layers.py art/<EP>/scenes edit/<EP>/assets/img` → fg-NN.png (character cut-out) + bg-NN.jpg (character painted out).
+2. Check a fg-on-magenta / bg sheet. Scenes whose cut-out drops an important prop (fork, trophy…) keep the flat `cam()`; the rest use `cam25(scene, cid, start, dur, n, z0, z1, origin, dx, …)` from `pipeline/cinema.py` (fg pushes in, bg moves a third as much the other way, 3 px defocus).
+3. `hosts.append(grade(scene, DUR, leaks=(…)))` before the bubbles; bubbles on track 3. Grade = vignette + 12 fps film grain + warm light leaks on 2–3 key cuts (hook→s2, the twist, the payoff). No more than 3 leaks per episode.
+Paid image-to-video (Luma Ray 3.2 via Composio, $0.30 per 5 s 720p clip) is OFF: the owner chose to stay free (2026-12-11). Test clip kept at art/EP013/clips/scene-01-luma.mp4.

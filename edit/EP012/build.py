@@ -26,6 +26,9 @@ def scene(cid, start, dur, body, css, js):
 """)
     return f'      <div id="{cid}" data-composition-id="{cid}" data-composition-src="compositions/{cid}.html" data-start="{start}" data-duration="{round(dur,3)}" data-track-index="0" data-track-kind="graphics" data-width="{W}" data-height="{H}"></div>'
 
+import sys; sys.path.insert(0, str(R.parent.parent/'pipeline'))
+from cinema import cam25, grade, make_grain
+make_grain(R/'assets/img')
 hosts = []
 CUTS = [0,4.85,7.62,12.72,16.73,20.47,24.33,27.4,31.8]
 def cam(cid, start, dur, img, z0, z1, origin, extra_body="", extra_css="", extra_js="", shake=None, ease="sine.inOut"):
@@ -44,26 +47,27 @@ def badge(cid,text,t,d):
             f'    tl.fromTo("#{cid}-bd-in",{{scale:2.2,opacity:0,rotation:-6}},{{scale:1,opacity:1,rotation:-3,duration:0.22,ease:"back.out(2.2)"}},{t});\n    tl.to("#{cid}-bd-in",{{opacity:0,duration:0.15}},{round(t+d-0.15,2)});')
 GLOW=".glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 78%, rgba(255,214,90,0.6), rgba(255,170,40,0) 40%);mix-blend-mode:screen;opacity:0;}"
 # s1 hook: Ziggy begging Panko to take his sprouts
-hosts.append(cam("s1",0,4.85,"scene-01.jpg",1.12,1.0,"55% 35%","","","",ease="power2.out"))
+hosts.append(cam25(scene,"s1",0,4.85,1,1.14,1.0,"55% 35%",ease="power2.out"))
 # s2 Panko delighted
-hosts.append(cam("s2",4.85,2.77,"scene-02.jpg",1.0,1.1,"50% 45%"))
+hosts.append(cam25(scene,"s2",4.85,2.77,2,1.0,1.1,"50% 45%"))
 # s3 Mr. Shellby slides his plate over
-hosts.append(cam("s3",7.62,5.1,"scene-03.jpg",1.0,1.12,"50% 40%"))
+hosts.append(cam25(scene,"s3",7.62,5.1,3,1.0,1.12,"50% 40%",dx=-24))
 # s4 forty-two sprouts
 b,j=badge("s4","SPROUTS: 42",0.3,3.6); b=b.replace("top:270px","top:1290px")
-hosts.append(cam("s4",12.72,4.01,"scene-04.jpg",1.0,1.1,"50% 40%",b,TCSS,j))
+hosts.append(cam25(scene,"s4",12.72,4.01,4,1.0,1.1,"50% 40%",20,b,TCSS,j))
 # s5 Penny announces the prize
 b,j=word("s5","dy","+1 DAY OFF",0.6,2.8,360,1560,84,rot=-5,color="#FFD23F")
 hosts.append(cam("s5",16.73,3.74,"scene-05.jpg",1.08,1.0,"75% 40%",b,"",j,shake=0.05,ease="power2.out"))
 # s6 Ziggy wants them back
-hosts.append(cam("s6",20.47,3.86,"scene-06.jpg",1.0,1.12,"55% 35%","","","",shake=0.05))
+hosts.append(cam25(scene,"s6",20.47,3.86,6,1.0,1.12,"55% 35%",dx=-20,shake=0.05))
 # s7 Panko guards the pile
 b,j=word("s7","mn","MINE.",0.2,2.8,60,1060,110,rot=-8,color="#D7263D")
 hosts.append(cam("s7",24.33,3.07,"scene-07.jpg",1.1,1.0,"55% 40%",b,"",j,ease="power2.out"))
 # s8 the winner
 b,j=badge("s8","WINNER: PANKO",0.6,3.6); b=b.replace("top:270px","top:1560px")
-hosts.append(cam("s8",27.4,4.4,"scene-08.jpg",1.0,1.12,"50% 30%",b,TCSS,j))
+hosts.append(cam25(scene,"s8",27.4,4.4,8,1.0,1.12,"50% 30%",16,b,TCSS,j))
 
+hosts.append(grade(scene, DUR, leaks=(4.85, 16.73, 27.4)))
 # speech bubbles = the caption track (rounded white, 4px black stroke, tail to the speaker)
 L = {x["n"]: x for x in json.load(open(R/"../../voices/EP012/lines.json"))}
 T = {x["n"]: x for x in json.load(open(R/"../../voices/EP012/timing.json"))}
@@ -104,7 +108,7 @@ for n,(lx,bw,by,bx,tx,ty,fs) in B.items():
   </script>
 </template>
 """)
-hosts.append(f'      <div id="bubbles" data-composition-id="bubbles" data-composition-src="compositions/bubbles.html" data-start="0" data-duration="{DUR}" data-track-index="1" data-track-kind="captions" data-width="{W}" data-height="{H}"></div>')
+hosts.append(f'      <div id="bubbles" data-composition-id="bubbles" data-composition-src="compositions/bubbles.html" data-start="0" data-duration="{DUR}" data-track-index="3" data-track-kind="captions" data-width="{W}" data-height="{H}"></div>')
 
 sfx = [("pop-2",1.2,0.4),("pop-3",5.0,0.4),("whoosh-1",7.7,0.35),("cc0-swell-short",12.8,0.3),("cc0-tada",16.8,0.35),
        ("cc0-vinyl-scratch",20.5,0.4),("cc0-whip-crack",24.4,0.35),("reaction-ding-ding",27.45,0.3),("reaction-rimshot",30.95,0.35)]
