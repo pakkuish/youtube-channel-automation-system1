@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[intense whisper] Nobody. Touches. This sandwich.",
+    "file": "/home/user/yt-studio/voices/EP013/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 3.6
+  },
+  {
+    "n": 2,
+    "start": 3.8,
+    "speaker": "PANKO",
+    "text": "[focused] Bell. String. And the duck. Always the duck.",
+    "file": "/home/user/yt-studio/voices/EP013/lines/02-panko.mp3",
+    "placed": 4.05,
+    "dur": 5.46
+  },
+  {
+    "n": 3,
+    "start": 7.8,
+    "speaker": "ZIGGY",
+    "text": "[startled, fast] Bro! Why is it ringing?!",
+    "file": "/home/user/yt-studio/voices/EP013/lines/03-ziggy.mp3",
+    "placed": 9.66,
+    "dur": 1.53
+  },
+  {
+    "n": 4,
+    "start": 11.2,
+    "speaker": "PENNY",
+    "text": "[falling] Who put a string\u2014 Oh, come on!",
+    "file": "/home/user/yt-studio/voices/EP013/lines/04-penny.mp3",
+    "placed": 11.34,
+    "dur": 2.69
+  },
+  {
+    "n": 5,
+    "start": 15.2,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, deep] A duck... In nineteen... seventy-four... we had... a dog.",
+    "file": "/home/user/yt-studio/voices/EP013/lines/05-shellby.mp3",
+    "placed": 15.2,
+    "dur": 5.83
+  },
+  {
+    "n": 6,
+    "start": 19.8,
+    "speaker": "PANKO",
+    "text": "[smug] Undefeated. Time for lunch.",
+    "file": "/home/user/yt-studio/voices/EP013/lines/06-panko.mp3",
+    "placed": 21.18,
+    "dur": 2.64
+  },
+  {
+    "n": 7,
+    "start": 24.8,
+    "speaker": "PANKO",
+    "text": "[strangled] Wait\u2014 no\u2014",
+    "file": "/home/user/yt-studio/voices/EP013/lines/07-panko.mp3",
+    "placed": 24.8,
+    "dur": 0.96
+  },
+  {
+    "n": 8,
+    "start": 28.4,
+    "speaker": "PANKO",
+    "text": "[tiny, sad] ...Can somebody pass me my sandwich?",
+    "file": "/home/user/yt-studio/voices/EP013/lines/08-panko.mp3",
+    "placed": 28.4,
+    "dur": 2.3
+  }
+]
