@@ -1,0 +1,22 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} 
+  </style>
+  <div id="root" data-composition-id="s6" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s6-cam" class="cam"><img id="s6-img" class="bg" src="assets/img/scene-06.jpg" alt=""></div>
+    <div id="s6-z" class="clip" data-start="0.1" data-duration="3.6" style="position:absolute;left:760px;top:300px"><div id="s6-z-in" class="sfx" style="font-size:90px;color:#F7F7F2;">zzz</div></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s6-cam",{scale:1.05,transformOrigin:"50% 40%"},{scale:1.15,duration:4.0,ease:"sine.inOut"},0);
+    tl.fromTo("#s6-z-in",{scale:2.2,opacity:0,rotation:-14},{scale:1,opacity:1,rotation:-8,duration:0.16,ease:"back.out(2.4)"},0.1);
+    tl.to("#s6-z-in",{opacity:0,duration:0.12},3.58);
+    window.__timelines["s6"] = tl;
+  </script>
+</template>

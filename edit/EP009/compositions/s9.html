@@ -1,0 +1,22 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} .badge{font-family:'Archivo Black';font-size:62px;color:#fff;background:#D7263D;border:8px solid #1B1B1E;border-radius:24px;padding:10px 34px;white-space:nowrap;}
+  </style>
+  <div id="root" data-composition-id="s9" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s9-cam" class="cam"><img id="s9-img" class="bg" src="assets/img/scene-09.jpg" alt=""></div>
+    <div id="s9-bd" class="clip" data-start="0.6" data-duration="4.0" style="position:absolute;left:0;width:100%;top:1560px;display:flex;justify-content:center"><div id="s9-bd-in" class="badge">CAN YOU SEE THEM?</div></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s9-cam",{scale:1.0,transformOrigin:"50% 40%"},{scale:1.12,duration:4.6,ease:"sine.inOut"},0);
+    tl.fromTo("#s9-bd-in",{scale:2.2,opacity:0,rotation:-6},{scale:1,opacity:1,rotation:-3,duration:0.22,ease:"back.out(2.2)"},0.6);
+    tl.to("#s9-bd-in",{opacity:0,duration:0.15},4.45);
+    window.__timelines["s9"] = tl;
+  </script>
+</template>
