@@ -32,6 +32,17 @@ def split(png: pathlib.Path, dst: pathlib.Path):
     for i in range(1, n_lab):
         if stats[i, cv2.CC_STAT_AREA] > 4000: keep |= lab == i
     a = np.where(keep, a, 0).astype(np.uint8)
+    # make the inside of the character fully opaque (white shirts, open mouths, semi-transparent patches):
+    # fill enclosed holes in the silhouette, erode it a little, and set alpha to 255 there; edges stay soft
+    sil = (a > 30).astype(np.uint8)
+    low = 1 - sil
+    n_h, lab_h, st_h, _ = cv2.connectedComponentsWithStats(low, 4)
+    for k in range(1, n_h):
+        x, y, w, h, area = st_h[k]
+        if x > 0 and y > 0 and x + w < W and y + h < H and area < 60000:
+            sil[lab_h == k] = 1
+    core = cv2.erode(sil, np.ones((9, 9), np.uint8))
+    a = np.where(core > 0, 255, np.where(sil > 0, np.maximum(a, 1), 0)).astype(np.uint8)
     a = cv2.GaussianBlur(a, (3, 3), 0)
     fg = Image.merge("RGBA", (*src.split(), Image.fromarray(a)))
     fg.save(fg_out)

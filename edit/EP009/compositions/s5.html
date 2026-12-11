@@ -8,12 +8,16 @@
     .cam{position:absolute;inset:0;} 
   </style>
   <div id="root" data-composition-id="s5" data-width="1080" data-height="1920" data-layout-allow-overflow>
-    <div id="s5-cam" class="cam"><img id="s5-img" class="bg" src="assets/img/scene-05.jpg" alt=""></div>
+    <div id="s5-cam" class="cam">
+      <img id="s5-bg" class="bg" style="filter:blur(3px) brightness(0.94)" src="assets/img/bg-05.jpg" alt="">
+      <img id="s5-fg" class="bg" src="assets/img/fg-05.png" alt="">
+    </div>
 
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#s5-cam",{scale:1.05,transformOrigin:"50% 40%"},{scale:1.15,duration:3.8,ease:"sine.inOut"},0);
+    tl.fromTo("#s5-bg",{scale:1.057,x:10.0,transformOrigin:"50% 40%"},{scale:1.090,x:-10.0,duration:3.8,ease:"sine.inOut"},0);
+    tl.fromTo("#s5-fg",{scale:1.05,x:-10.0,transformOrigin:"50% 40%"},{scale:1.15,x:10.0,duration:3.8,ease:"sine.inOut"},0);
     window.__timelines["s5"] = tl;
   </script>
 </template>

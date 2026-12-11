@@ -43,19 +43,23 @@ def badge(cid,text,t,d):
     return (f'    <div id="{cid}-bd" class="clip" data-start="{t}" data-duration="{d}" style="position:absolute;left:0;width:100%;top:270px;display:flex;justify-content:center"><div id="{cid}-bd-in" class="badge">{text}</div></div>\n',
             f'    tl.fromTo("#{cid}-bd-in",{{scale:2.2,opacity:0,rotation:-6}},{{scale:1,opacity:1,rotation:-3,duration:0.22,ease:"back.out(2.2)"}},{t});\n    tl.to("#{cid}-bd-in",{{opacity:0,duration:0.15}},{round(t+d-0.15,2)});')
 GLOW=".glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 78%, rgba(255,214,90,0.6), rgba(255,170,40,0) 40%);mix-blend-mode:screen;opacity:0;}"
+import sys; sys.path.insert(0, str(R.parent.parent/'pipeline'))
+from cinema import cam25, grade, make_grain
+make_grain(R/'assets/img')
+
 # s1 hook: Penny's rule
 b,j=badge("s1","NOT UNTIL 4 PM",0.05,3.6); b=b.replace("top:270px","top:1480px")
-hosts.append(cam("s1",0,3.8,"scene-01.jpg",1.12,1.0,"45% 40%",b,TCSS,j,ease="power2.out"))
+hosts.append(cam25(scene,"s1",0,3.8,1,1.12,1.0,"45% 40%",18,b,TCSS,j,ease="power2.out"))
 # s2 detective squint
 b,j=word("s2","hd","HIDDEN?",0.4,2.4,520,1480,100,rot=6,color="#D7263D")
-hosts.append(cam("s2",3.8,3.0,"scene-02.jpg",1.0,1.12,"50% 35%",b,"",j))
+hosts.append(cam25(scene,"s2",3.8,3.0,2,1.0,1.12,"50% 35%",-20,b,"",j))
 # s3 the filing cabinet search
 b,j=word("s3","rm","*rummage*",0.3,3.2,520,1560,84,rot=-6,color="#F7F7F2")
 hosts.append(cam("s3",6.8,3.7,"scene-03.jpg",1.1,1.0,"50% 50%",b,"",j,shake=0.15,ease="power2.out"))
 # s4 the Pigeon on the tin (plant, no text: let viewers spot it)
 hosts.append(cam("s4",10.5,3.3,"scene-04.jpg",1.0,1.1,"55% 75%"))
 # s5 Ziggy
-hosts.append(cam("s5",13.8,3.8,"scene-05.jpg",1.05,1.15,"50% 40%"))
+hosts.append(cam25(scene,"s5",13.8,3.8,5,1.05,1.15,"50% 40%",20,))
 # s6 Mr. Shellby asleep
 b,j=word("s6","z","zzz",0.1,3.6,760,300,90,rot=-8,color="#F7F7F2")
 hosts.append(cam("s6",17.6,4.0,"scene-06.jpg",1.05,1.15,"50% 40%",b,"",j))
@@ -66,7 +70,8 @@ hosts.append(cam("s7",21.6,4.4,"scene-07.jpg",1.0,1.12,"50% 45%",b,TCSS,j))
 hosts.append(cam("s8",26.0,4.2,"scene-08.jpg",1.12,1.0,"55% 70%","","","",ease="power2.out"))
 # s9 ask the viewer
 b,j=badge("s9","CAN YOU SEE THEM?",0.6,4.0); b=b.replace("top:270px","top:1560px")
-hosts.append(cam("s9",30.2,4.6,"scene-09.jpg",1.0,1.12,"50% 40%",b,TCSS,j))
+hosts.append(cam25(scene,"s9",30.2,4.6,9,1.0,1.12,"50% 40%",16,b,TCSS,j))
+hosts.append(grade(scene, DUR, leaks=(3.8, 21.6, 30.2)))
 
 # speech bubbles = the caption track (rounded white, 4px black stroke, tail to the speaker)
 L = {x["n"]: x for x in json.load(open(R/"../../voices/EP009/lines.json"))}
@@ -108,7 +113,7 @@ for n,(lx,bw,by,bx,tx,ty,fs) in B.items():
   </script>
 </template>
 """)
-hosts.append(f'      <div id="bubbles" data-composition-id="bubbles" data-composition-src="compositions/bubbles.html" data-start="0" data-duration="{DUR}" data-track-index="1" data-track-kind="captions" data-width="{W}" data-height="{H}"></div>')
+hosts.append(f'      <div id="bubbles" data-composition-id="bubbles" data-composition-src="compositions/bubbles.html" data-start="0" data-duration="{DUR}" data-track-index="3" data-track-kind="captions" data-width="{W}" data-height="{H}"></div>')
 
 sfx = [("ding-1",0.05,0.35),("cc0-dark-sting",3.85,0.35),("wood-hit",6.85,0.45),("cc0-paper-riffle",7.3,0.4),("pop-1",10.6,0.35),("reaction-boing",13.9,0.3),
        ("cc0-cricket-chirp",17.7,0.3),("reaction-fail-trombone",21.7,0.3),("pop-2",26.1,0.35),("cc0-vinyl-scratch",30.15,0.4)]
