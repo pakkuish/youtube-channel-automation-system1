@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "ZIGGY",
+    "text": "[disgusted] Mate, take my sprouts. Please. I'm begging.",
+    "file": "/home/user/yt-studio/voices/EP012/lines/01-ziggy.mp3",
+    "placed": 0.3,
+    "dur": 4.47
+  },
+  {
+    "n": 2,
+    "start": 3.6,
+    "speaker": "PANKO",
+    "text": "[delighted whisper] Oh, absolutely. Pass them over.",
+    "file": "/home/user/yt-studio/voices/EP012/lines/02-panko.mp3",
+    "placed": 4.92,
+    "dur": 2.63
+  },
+  {
+    "n": 3,
+    "start": 7.2,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, deep] Panko... I have... never liked... a sprout.",
+    "file": "/home/user/yt-studio/voices/EP012/lines/03-shellby.mp3",
+    "placed": 7.69,
+    "dur": 4.95
+  },
+  {
+    "n": 4,
+    "start": 11.2,
+    "speaker": "PANKO",
+    "text": "[blissful] Forty-two sprouts. Best Christmas ever.",
+    "file": "/home/user/yt-studio/voices/EP012/lines/04-panko.mp3",
+    "placed": 12.79,
+    "dur": 3.86
+  },
+  {
+    "n": 5,
+    "start": 15.2,
+    "speaker": "PENNY",
+    "text": "[bright announcer] Prize for the best plate: a golden trophy and a day off!",
+    "file": "/home/user/yt-studio/voices/EP012/lines/05-penny.mp3",
+    "placed": 16.8,
+    "dur": 3.59
+  },
+  {
+    "n": 6,
+    "start": 19.4,
+    "speaker": "ZIGGY",
+    "text": "[panicked, fast] Wait. Panko, mate. Bestie. About those sprouts...",
+    "file": "/home/user/yt-studio/voices/EP012/lines/06-ziggy.mp3",
+    "placed": 20.54,
+    "dur": 3.71
+  },
+  {
+    "n": 7,
+    "start": 23.4,
+    "speaker": "PANKO",
+    "text": "[cold, deadpan] Sprouts? What sprouts? Never heard of them.",
+    "file": "/home/user/yt-studio/voices/EP012/lines/07-panko.mp3",
+    "placed": 24.4,
+    "dur": 2.64
+  },
+  {
+    "n": 8,
+    "start": 27.6,
+    "speaker": "PANKO",
+    "text": "[smug, mouth full] Mmm. Tastes like... a day off.",
+    "file": "/home/user/yt-studio/voices/EP012/lines/08-panko.mp3",
+    "placed": 27.6,
+    "dur": 3.25
+  }
+]
