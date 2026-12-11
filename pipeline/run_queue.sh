@@ -3,7 +3,7 @@
 cd /home/user/yt-studio
 PY=/home/user/tools/imggen/venv/bin/python
 pgrep -f gen_episode.py >/dev/null && { echo "already running"; exit 0; }
-for e in "EP005-yoghurt-thief EP005" "EP006-secret-santa EP006" "EP007-microwave-noodles EP007" "EP008-pizza-friday EP008" "EP009-mince-pies EP009" "EP010-hot-chocolate EP010"; do
+for e in "EP005-yoghurt-thief EP005" "EP006-secret-santa EP006" "EP007-microwave-noodles EP007" "EP008-pizza-friday EP008" "EP009-mince-pies EP009" "EP010-hot-chocolate EP010" "EP011-crisps EP011"; do
   set -- $e; mkdir -p art/$2/scenes
   $PY pipeline/gen_episode.py episodes/$1 art/$2/scenes >> art/queue.log 2>&1
 done

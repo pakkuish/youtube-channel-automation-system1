@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.4,
+    "speaker": "PENNY",
+    "text": "[crisp, cheerful] Surprise healthy desk inspection! Ten seconds, everyone.",
+    "file": "/home/user/yt-studio/voices/EP011/lines/01-penny.mp3",
+    "placed": 0.4,
+    "dur": 3.36
+  },
+  {
+    "n": 2,
+    "start": 3.6,
+    "speaker": "PANKO",
+    "text": "[panicked whisper] Ten seconds?! I have a family-size bag.",
+    "file": "/home/user/yt-studio/voices/EP011/lines/02-panko.mp3",
+    "placed": 3.91,
+    "dur": 2.75
+  },
+  {
+    "n": 3,
+    "start": 10.4,
+    "speaker": "ZIGGY",
+    "text": "[smug] One carrot stick. Clean living, bruv.",
+    "file": "/home/user/yt-studio/voices/EP011/lines/03-ziggy.mp3",
+    "placed": 10.4,
+    "dur": 2.82
+  },
+  {
+    "n": 4,
+    "start": 14.0,
+    "speaker": "PANKO",
+    "text": "[too calm] Nothing to declare, Penny. Just vibes.",
+    "file": "/home/user/yt-studio/voices/EP011/lines/04-panko.mp3",
+    "placed": 14.0,
+    "dur": 2.3
+  },
+  {
+    "n": 5,
+    "start": 18.4,
+    "speaker": "PENNY",
+    "text": "[suspicious, slow] Hmm. You look... rectangular.",
+    "file": "/home/user/yt-studio/voices/EP011/lines/05-penny.mp3",
+    "placed": 18.4,
+    "dur": 3.24
+  },
+  {
+    "n": 6,
+    "start": 21.8,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, deep, warm] Panko... you look... like you need... a hug.",
+    "file": "/home/user/yt-studio/voices/EP011/lines/06-shellby.mp3",
+    "placed": 21.8,
+    "dur": 4.58
+  },
+  {
+    "n": 7,
+    "start": 26.6,
+    "speaker": "PANKO",
+    "text": "[strangled] No no no no\u2014",
+    "file": "/home/user/yt-studio/voices/EP011/lines/07-panko.mp3",
+    "placed": 26.6,
+    "dur": 1.97
+  },
+  {
+    "n": 8,
+    "start": 30.0,
+    "speaker": "PANKO",
+    "text": "[sheepish] ...Crisp, anyone?",
+    "file": "/home/user/yt-studio/voices/EP011/lines/08-panko.mp3",
+    "placed": 30.0,
+    "dur": 1.07
+  }
+]
