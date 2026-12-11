@@ -1,0 +1,79 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; pointer-events:none; }
+    .grp, .pop { position:absolute; inset:0; }
+    .bub { position:absolute; background:#fff; border:5px solid #1B1B1E; border-radius:44px; padding:22px 30px; color:#1B1B1E;
+           font-family:'Nunito'; font-weight:900; line-height:1.12; text-align:center; box-shadow:0 10px 0 rgba(27,27,30,0.25); }
+    .tail { position:absolute; left:0; top:0; }
+  </style>
+  <div id="root" data-composition-id="bubbles" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div id="b1" class="clip grp" data-start="0.22" data-duration="4.6">
+      <div id="b1-in" class="pop" style="transform-origin:600px 1290px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M566,1230 L600,860 L634,1230" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:630px;font-size:54px">Mate, take my sprouts. Please. I'm begging.</div>
+      </div>
+    </div>
+    <div id="b2" class="clip grp" data-start="4.84" data-duration="2.75">
+      <div id="b2-in" class="pop" style="transform-origin:540px 1260px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M506,1200 L540,990 L574,1200" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:660px;font-size:56px">Oh, absolutely. Pass them over.</div>
+      </div>
+    </div>
+    <div id="b3" class="clip grp" data-start="7.61" data-duration="5.08">
+      <div id="b3-in" class="pop" style="transform-origin:540px 1290px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M506,1230 L540,820 L574,1230" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:630px;font-size:54px">Panko... I have... never liked... a sprout.</div>
+      </div>
+    </div>
+    <div id="b4" class="clip grp" data-start="12.71" data-duration="3.99">
+      <div id="b4-in" class="pop" style="transform-origin:540px 1760px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M506,1700 L540,1560 L574,1700" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:160px;font-size:56px">Forty-two sprouts. Best Christmas ever.</div>
+      </div>
+    </div>
+    <div id="b5" class="clip grp" data-start="16.72" data-duration="3.72">
+      <div id="b5-in" class="pop" style="transform-origin:560px 1300px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M526,1240 L560,940 L594,1240" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:620px;font-size:54px">Prize for the best plate: a golden trophy and a day off!</div>
+      </div>
+    </div>
+    <div id="b6" class="clip grp" data-start="20.46" data-duration="3.84">
+      <div id="b6-in" class="pop" style="transform-origin:640px 1290px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M606,1230 L650,880 L674,1230" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:630px;font-size:54px">Wait. Panko, mate. Bestie. About those sprouts...</div>
+      </div>
+    </div>
+    <div id="b7" class="clip grp" data-start="24.32" data-duration="2.97">
+      <div id="b7-in" class="pop" style="transform-origin:580px 1800px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M546,1740 L580,1560 L614,1740" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:120px;font-size:56px">Sprouts? What sprouts? Never heard of them.</div>
+      </div>
+    </div>
+    <div id="b8" class="clip grp" data-start="27.52" data-duration="3.58">
+      <div id="b8-in" class="pop" style="transform-origin:560px 1290px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M526,1230 L560,950 L594,1230" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:630px;font-size:56px">Mmm. Tastes like... a day off.</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b1-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},0.22);
+    tl.to("#b1-in",{opacity:0,duration:0.1,ease:"power2.in"},4.72);
+    tl.fromTo("#b2-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},4.84);
+    tl.to("#b2-in",{opacity:0,duration:0.1,ease:"power2.in"},7.49);
+    tl.fromTo("#b3-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},7.61);
+    tl.to("#b3-in",{opacity:0,duration:0.1,ease:"power2.in"},12.59);
+    tl.fromTo("#b4-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},12.71);
+    tl.to("#b4-in",{opacity:0,duration:0.1,ease:"power2.in"},16.6);
+    tl.fromTo("#b5-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},16.72);
+    tl.to("#b5-in",{opacity:0,duration:0.1,ease:"power2.in"},20.34);
+    tl.fromTo("#b6-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},20.46);
+    tl.to("#b6-in",{opacity:0,duration:0.1,ease:"power2.in"},24.2);
+    tl.fromTo("#b7-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},24.32);
+    tl.to("#b7-in",{opacity:0,duration:0.1,ease:"power2.in"},27.19);
+    tl.fromTo("#b8-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},27.52);
+    tl.to("#b8-in",{opacity:0,duration:0.1,ease:"power2.in"},31.0);
+    window.__timelines["bubbles"] = tl;
+  </script>
+</template>
