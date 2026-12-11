@@ -53,3 +53,5 @@ Pipeline lead time is 3–5 days. Keep a buffer of **at least 3 approved videos*
 
 ## Feedback format (to make revisions fast)
 Comment inline as `[KEEP]`, `[CUT]`, `[REWRITE: …]`, `[FACT?]`, or give a 1–5 score for hook, pacing and tone.
+
+- Thumbnail staging: PUT the JPG to the presigned URL **with `-H "Content-Type: image/jpeg"`**, or YOUTUBE_UPDATE_THUMBNAIL rejects it as application/x-www-form-urlencoded (2026-12-11).

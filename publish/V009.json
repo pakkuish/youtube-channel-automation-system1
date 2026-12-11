@@ -31,6 +31,12 @@
   "youtube_video_id": "FXde6WdIBGk",
   "url": "https://youtube.com/shorts/FXde6WdIBGk",
   "uploaded_at": "2026-12-10",
-  "custom_thumbnail": "set 2026-12-10",
-  "pending": "publishAt NOT set yet: YouTube API quota exceeded 2026-12-10 17:2xZ; retry status PUT after quota reset (08:00 UTC 11 Dec)"
+  "custom_thumbnail": true,
+  "verified": {
+    "at": "2026-12-11T08:20Z",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-15T14:30:00Z",
+    "selfDeclaredMadeForKids": false,
+    "thumbnail": "set"
+  }
 }

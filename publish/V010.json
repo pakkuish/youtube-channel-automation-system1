@@ -28,5 +28,14 @@
   "containsSyntheticMedia": false,
   "defaultLanguage": "en-GB",
   "defaultAudioLanguage": "en-GB",
-  "pending": "ready; upload after the 11 Dec quota reset (after V009 is scheduled)"
+  "youtube_video_id": "jJ1m3WLfkXE",
+  "url": "https://youtube.com/shorts/jJ1m3WLfkXE",
+  "custom_thumbnail": true,
+  "verified": {
+    "at": "2026-12-11T08:20Z",
+    "privacyStatus": "private",
+    "publishAt": "2026-12-16T14:30:00Z",
+    "selfDeclaredMadeForKids": false,
+    "thumbnail": "set"
+  }
 }
