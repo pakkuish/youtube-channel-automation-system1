@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[eyes shining, reverent] Office Christmas dinner. I've trained for this.",
+    "file": "/home/user/yt-studio/voices/EP015/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 3.43
+  },
+  {
+    "n": 2,
+    "start": 3.8,
+    "speaker": "PANKO",
+    "text": "[dreamy, slow] A mountain. Of pigs. In blankets.",
+    "file": "/home/user/yt-studio/voices/EP015/lines/02-panko.mp3",
+    "placed": 3.88,
+    "dur": 4.6
+  },
+  {
+    "n": 3,
+    "start": 8.0,
+    "speaker": "PENNY",
+    "text": "[strict, crisp] One each. I counted. Fourteen staff, fourteen sausages.",
+    "file": "/home/user/yt-studio/voices/EP015/lines/03-penny.mp3",
+    "placed": 8.63,
+    "dur": 4.69
+  },
+  {
+    "n": 4,
+    "start": 12.4,
+    "speaker": "PANKO",
+    "text": "[heartbroken whisper] ...He's so small.",
+    "file": "/home/user/yt-studio/voices/EP015/lines/04-panko.mp3",
+    "placed": 13.46,
+    "dur": 1.26
+  },
+  {
+    "n": 5,
+    "start": 16.0,
+    "speaker": "ZIGGY",
+    "text": "[cheeky] You gonna eat that, bruv?",
+    "file": "/home/user/yt-studio/voices/EP015/lines/05-ziggy.mp3",
+    "placed": 16.0,
+    "dur": 1.95
+  },
+  {
+    "n": 6,
+    "start": 19.6,
+    "speaker": "PANKO",
+    "text": "[fierce] I will protect him with my life.",
+    "file": "/home/user/yt-studio/voices/EP015/lines/06-panko.mp3",
+    "placed": 19.6,
+    "dur": 1.75
+  },
+  {
+    "n": 7,
+    "start": 23.8,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, deep] I... made... extra.",
+    "file": "/home/user/yt-studio/voices/EP015/lines/07-shellby.mp3",
+    "placed": 23.8,
+    "dur": 3.31
+  },
+  {
+    "n": 8,
+    "start": 28.6,
+    "speaker": "PANKO",
+    "text": "[sobbing with joy] ...Expectation. MET.",
+    "file": "/home/user/yt-studio/voices/EP015/lines/08-panko.mp3",
+    "placed": 28.6,
+    "dur": 2.69
+  }
+]
