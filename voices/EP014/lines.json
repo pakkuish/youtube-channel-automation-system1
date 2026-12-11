@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[devastated] My cheese. Gone. Again.",
+    "file": "/home/user/yt-studio/voices/EP014/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 3.27
+  },
+  {
+    "n": 2,
+    "start": 3.8,
+    "speaker": "PANKO",
+    "text": "[detective, low] Someone in this office is a cheese criminal.",
+    "file": "/home/user/yt-studio/voices/EP014/lines/02-panko.mp3",
+    "placed": 3.8,
+    "dur": 2.33
+  },
+  {
+    "n": 3,
+    "start": 7.8,
+    "speaker": "ZIGGY",
+    "text": "[too innocent] Cheese? Never heard of her, bruv.",
+    "file": "/home/user/yt-studio/voices/EP014/lines/03-ziggy.mp3",
+    "placed": 7.8,
+    "dur": 1.93
+  },
+  {
+    "n": 4,
+    "start": 11.8,
+    "speaker": "PENNY",
+    "text": "[nervous, fast] Nothing behind my back! Go away! Merry Christmas!",
+    "file": "/home/user/yt-studio/voices/EP014/lines/04-penny.mp3",
+    "placed": 11.8,
+    "dur": 3.16
+  },
+  {
+    "n": 5,
+    "start": 15.8,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, deep] This... is not... a cheese grater.",
+    "file": "/home/user/yt-studio/voices/EP014/lines/05-shellby.mp3",
+    "placed": 15.8,
+    "dur": 3.14
+  },
+  {
+    "n": 6,
+    "start": 20.2,
+    "speaker": "PANKO",
+    "text": "[furious] That's it! I'm calling an office meeting!",
+    "file": "/home/user/yt-studio/voices/EP014/lines/06-panko.mp3",
+    "placed": 20.2,
+    "dur": 2.14
+  },
+  {
+    "n": 7,
+    "start": 24.4,
+    "speaker": "ZIGGY",
+    "text": "[proud] Surprise, mate. We made you a toastie.",
+    "file": "/home/user/yt-studio/voices/EP014/lines/07-ziggy.mp3",
+    "placed": 24.4,
+    "dur": 2.49
+  },
+  {
+    "n": 8,
+    "start": 28.6,
+    "speaker": "PANKO",
+    "text": "[teary, whispering] ...Best. Crime. Ever.",
+    "file": "/home/user/yt-studio/voices/EP014/lines/08-panko.mp3",
+    "placed": 28.6,
+    "dur": 2.56
+  }
+]
