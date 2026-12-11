@@ -43,15 +43,19 @@ def badge(cid,text,t,d):
     return (f'    <div id="{cid}-bd" class="clip" data-start="{t}" data-duration="{d}" style="position:absolute;left:0;width:100%;top:270px;display:flex;justify-content:center"><div id="{cid}-bd-in" class="badge">{text}</div></div>\n',
             f'    tl.fromTo("#{cid}-bd-in",{{scale:2.2,opacity:0,rotation:-6}},{{scale:1,opacity:1,rotation:-3,duration:0.22,ease:"back.out(2.2)"}},{t});\n    tl.to("#{cid}-bd-in",{{opacity:0,duration:0.15}},{round(t+d-0.15,2)});')
 GLOW=".glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 78%, rgba(255,214,90,0.6), rgba(255,170,40,0) 40%);mix-blend-mode:screen;opacity:0;}"
+import sys; sys.path.insert(0, str(R.parent.parent/'pipeline'))
+from cinema import cam25, grade, make_grain
+make_grain(R/'assets/img')
+
 # s1 hook: the last slice
 b,j=badge("s1","LAST SLICE",0.05,4.5); b=b.replace("top:270px","top:1480px")
-hosts.append(cam("s1",0,4.8,"scene-01.jpg",1.12,1.0,"40% 55%",b,TCSS,j,ease="power2.out"))
+hosts.append(cam25(scene,"s1",0,4.8,1,1.12,1.0,"40% 55%",18,b,TCSS,j,ease="power2.out"))
 # s2 Ziggy slides in
 b,j=word("s2","sk","*SKRRT*",0.1,1.8,560,520,96,rot=8,color="#FFD23F")
-hosts.append(cam("s2",4.8,2.15,"scene-02.jpg",1.15,1.0,"60% 45%",b,"",j,shake=0.1,ease="power2.out"))
+hosts.append(cam25(scene,"s2",4.8,2.15,2,1.15,1.0,"60% 45%",-22,b,"",j,shake=0.1,ease="power2.out"))
 # s3 MINE
 b,j=word("s3","mn","MINE.",0.3,2.8,560,1480,120,rot=6,color="#D7263D")
-hosts.append(cam("s3",6.95,3.25,"scene-03.jpg",1.0,1.15,"50% 40%",b,"",j,shake=0.3))
+hosts.append(cam25(scene,"s3",6.95,3.25,3,1.0,1.15,"50% 40%",18,b,"",j,shake=0.3))
 # s4 Penny's policy
 b,j=word("s4","po","POLICY.",2.2,1.9,520,1480,96,rot=-6,color="#2EC4B6")
 hosts.append(cam("s4",10.2,4.4,"scene-04.jpg",1.05,1.15,"50% 40%",b,"",j))
@@ -60,7 +64,7 @@ b,j=word("s5","sn","*sniff*",0.8,2.2,90,560,84,rot=-6,color="#F7F7F2")
 hosts.append(cam("s5",14.6,3.7,"scene-05.jpg",1.12,1.0,"50% 55%",b,"",j,ease="power2.out"))
 # s6 conflicted
 b,j=word("s6","sw","*sweat*",0.5,2.0,90,620,80,rot=-6,color="#2EC4B6")
-hosts.append(cam("s6",18.3,3.9,"scene-06.jpg",1.0,1.15,"45% 35%",b,"",j))
+hosts.append(cam25(scene,"s6",18.3,3.9,6,1.0,1.15,"45% 35%",-20,b,"",j))
 # s7 the noble sacrifice
 b,j=word("s7","gp","*gulp*",0.4,1.6,90,600,84,rot=-6,color="#F7F7F2")
 hosts.append(cam("s7",22.2,4.2,"scene-07.jpg",1.0,1.12,"55% 40%",b,"",j))
@@ -69,7 +73,8 @@ b,j=badge("s8","A WHOLE PIZZA?!",4.4,2.0); b=b.replace("top:270px","top:1600px")
 hosts.append(cam("s8",26.4,6.55,"scene-08.jpg",1.0,1.15,"50% 60%",b,TCSS,j,shake=4.4))
 # s9 joy
 b,j=word("s9","sb","*sob*",0.9,2.0,90,620,90,rot=-6,color="#2EC4B6")
-hosts.append(cam("s9",32.95,3.45,"scene-09.jpg",1.0,1.12,"50% 40%",b,"",j,shake=0.1))
+hosts.append(cam25(scene,"s9",32.95,3.45,9,1.0,1.12,"50% 40%",16,b,"",j,shake=0.1))
+hosts.append(grade(scene, DUR, leaks=(6.95, 26.4, 32.95)))
 
 # speech bubbles = the caption track (rounded white, 4px black stroke, tail to the speaker)
 L = {x["n"]: x for x in json.load(open(R/"../../voices/EP008/lines.json"))}
@@ -111,7 +116,7 @@ for n,(lx,bw,by,bx,tx,ty,fs) in B.items():
   </script>
 </template>
 """)
-hosts.append(f'      <div id="bubbles" data-composition-id="bubbles" data-composition-src="compositions/bubbles.html" data-start="0" data-duration="{DUR}" data-track-index="1" data-track-kind="captions" data-width="{W}" data-height="{H}"></div>')
+hosts.append(f'      <div id="bubbles" data-composition-id="bubbles" data-composition-src="compositions/bubbles.html" data-start="0" data-duration="{DUR}" data-track-index="3" data-track-kind="captions" data-width="{W}" data-height="{H}"></div>')
 
 sfx = [("cc0-swell-short",0.05,0.35),("reaction-slide-whistle",4.8,0.35),("cc0-whip-crack",7.0,0.4),("click-1",10.25,0.4),("cc0-violin-sad",14.7,0.3),
        ("cinematic-heartbeat",18.4,0.35),("whoosh-1",22.2,0.35),("reaction-ding-ding",30.75,0.35),("cc0-group-ooh",31.0,0.3),("reaction-applause-short",33.1,0.25)]
