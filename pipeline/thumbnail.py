@@ -156,12 +156,12 @@ def extra(canvas, kind, accent, near, rnd):
         d.polygon(pts, fill=(255, 225, 60, 255), outline=INK, width=8)
     elif kind == "arrow":
         L = r * 1.6; a = math.radians(rnd.choice([30, 150, 210, 330]))
-        tip = (cx, cy); tail = (cx + L * math.cos(a), cy + L * math.sin(a))
+        tip = (cx + r * 1.1 * math.cos(a), cy + r * 1.1 * math.sin(a)); tail = (cx + (r * 1.1 + L) * math.cos(a), cy + (r * 1.1 + L) * math.sin(a))  # tip outside the cut-out so it stays visible
         d.line([tail, tip], fill=INK, width=int(r * .32)); d.line([tail, tip], fill=(235, 59, 90), width=int(r * .2))
         ah = r * .5
         for s in (-1, 1):
             b = a + s * math.radians(28)
-            p = (cx + ah * math.cos(b), cy + ah * math.sin(b))
+            p = (tip[0] + ah * math.cos(b), tip[1] + ah * math.sin(b))
             d.line([tip, p], fill=INK, width=int(r * .32)); d.line([tip, p], fill=(235, 59, 90), width=int(r * .2))
     else:  # glow ring
         g = Image.new("RGBA", canvas.size, (0, 0, 0, 0)); gd = ImageDraw.Draw(g)
@@ -214,7 +214,7 @@ def build(a):
         extra(canvas, ex, accent, near, rnd)
         canvas.alpha_composite(st, (int(pos[0]), int(pos[1])))
         # on accent-filled backgrounds the hot word needs a contrasting colour, or it vanishes
-        hot_col = list(ACCENTS.values())[(list(ACCENTS.values()).index(accent) + (3 if bgs == "halftone" else 5)) % len(ACCENTS)] if bgs in ("halftone", "split", "rays") else accent  # split: avoid both halves (accent, accent+3)
+        hot_col = list(ACCENTS.values())[(list(ACCENTS.values()).index(accent) + (3 if bgs == "halftone" else 5)) % len(ACCENTS)] if bgs in ("halftone", "split", "rays", "tinted-scene") else accent  # split: avoid both halves (accent, accent+3)
         draw_text(canvas, a.text, a.hot, tbox, hot_col, rnd.choice([-4, -3, 3, 4]))
         frame = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ImageDraw.Draw(frame).rectangle((0, 0, W - 1, H - 1), outline=INK, width=10)
         canvas.alpha_composite(frame)

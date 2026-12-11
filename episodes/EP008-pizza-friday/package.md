@@ -21,7 +21,7 @@
 
 ## 4. Image Prompts
 `[LOCK]` = the CHARACTER LOCK. `[STYLE]` = the style string. Negative on every prompt: no text, no logos, no humans.
-1. `[LOCK], awestruck, staring down at an open plain cardboard pizza box with exactly one slice of pizza glowing inside, office desk, close-up, [STYLE]`
+1. `[LOCK], awestruck, staring down at an open plain cardboard pizza box that is almost completely empty: only ONE single triangular slice of pepperoni pizza left in one corner, glowing, the rest of the box bare with crumbs and grease spots, office desk, close-up, [STYLE]`
 2. `Ziggy, a small hyperactive orange squirrel with a huge fluffy tail and spiky tufted hair, wearing a purple zip-up hoodie over a white T-shirt, black headphones around his neck, olive cargo shorts and plain purple-and-white high-top sneakers with no logos, alone in the shot, sliding across a shiny office floor in socks with one paw reaching forward, excited, medium shot, [STYLE]`
 3. `[LOCK], narrowed suspicious eyes, clutching one slice of pizza protectively to his chest, office, close-up, [STYLE]`
 4. `Penny, a red panda office worker with russet fur and a striped tail, wearing a mustard-yellow blazer, a navy skirt and a lanyard with a plain blank ID badge, alone in the shot, one eyebrow raised, holding a clipboard, standing next to an empty pizza box on an office desk, medium shot, [STYLE]`
