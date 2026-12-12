@@ -21,14 +21,14 @@
 
 ## 4. Image Prompts
 `[LOCK]` = the CHARACTER LOCK. `[STYLE]` = the style string. Negative on every prompt: no text, no logos, no humans.
-1. `[LOCK], wearing a plain red knitted beanie, sitting alone at an office desk holding a bowl of dark Christmas pudding with a sprig of holly on top, cosy content smile, empty office after hours with nobody else in the room, warm desk lamp and fairy lights, close-up, [STYLE]`
-2. `[LOCK], wearing a plain red knitted beanie, staring down at an empty bowl with only a few crumbs in it, shocked wide eyes and open mouth, empty office with nobody else in the room, close-up, [STYLE]`
+1. `[LOCK], with a small red-and-white Santa hat perched on top of his curly dark-brown hair so the curls show all around it, ear plaster visible, sitting alone at an office desk holding a bowl of dark Christmas pudding with a sprig of holly on top, cosy content smile, empty office after hours with nobody else in the room, warm desk lamp and fairy lights, close-up, [STYLE]`
+2. `[LOCK], with a small red-and-white Santa hat perched on top of his curly dark-brown hair so the curls show all around it, ear plaster visible, staring down at an empty bowl with only a few crumbs in it, shocked wide eyes and open mouth, empty office with nobody else in the room, close-up, [STYLE]`
 3. `a trail of dark cake crumbs and a few holly leaves across a grey office carpet leading to an open metal air-vent grille low on the wall, empty office at night with nobody in the room, low dramatic angle, wide shot, no characters, [STYLE]`
-4. `[LOCK], wearing a plain red knitted beanie, crawling on all fours through a narrow metal air duct holding a small torch, determined narrowed eyes, torch beam lighting the duct, medium shot, [STYLE]`
+4. `[LOCK], with a small red-and-white Santa hat perched on top of his curly dark-brown hair so the curls show all around it, ear plaster visible, crawling on all fours through a narrow metal air duct holding a small torch, determined narrowed eyes, torch beam lighting the duct, medium shot, [STYLE]`
 5. `inside a metal air duct, a cosy nest made of tinsel and paper napkins piled high with stolen office food: a foil tray of lasagna, a round biscuit tin, a yoghurt pot, a crisp packet with no label, a clear plastic sandwich box, a tiny decorated Christmas tree with fairy lights, warm glow, no characters, wide shot, [STYLE]`
 6. `a plump grey city pigeon with an iridescent purple-and-green neck, big round eyes and an orange beak, wearing a tiny yellow paper Christmas crown, alone in the shot, holding out a small spoon in its beak, sheepish guilty look, inside a cosy tinsel nest in an air duct, warm fairy lights, medium shot, [STYLE]`
-7. `[LOCK], wearing a plain red knitted beanie, softening expression with a small reluctant smile, one eyebrow raised, inside a metal air duct lit by warm fairy lights, close-up, [STYLE]`
-8. `[LOCK], wearing a plain red knitted beanie, sitting cross-legged in a cosy tinsel nest eating Christmas pudding from a bowl with a small spoon, happy content smile, warm fairy lights, inside an air duct, close-up, [STYLE]`
+7. `[LOCK], with a small red-and-white Santa hat perched on top of his curly dark-brown hair so the curls show all around it, ear plaster visible, softening expression with a small reluctant smile, one eyebrow raised, inside a metal air duct lit by warm fairy lights, close-up, [STYLE]`
+8. `[LOCK], with a small red-and-white Santa hat perched on top of his curly dark-brown hair so the curls show all around it, ear plaster visible, sitting cross-legged in a cosy tinsel nest eating Christmas pudding from a bowl with a small spoon, happy content smile, warm fairy lights, inside an air duct, close-up, [STYLE]`
 
 ## 6. Voice-over Script
 ```

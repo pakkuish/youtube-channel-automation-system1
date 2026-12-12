@@ -64,3 +64,5 @@ Free 2.5D look, applied to every edit before render:
 Paid image-to-video (Luma Ray 3.2 via Composio, $0.30 per 5 s 720p clip) is OFF: the owner chose to stay free (2026-12-11). Test clip kept at art/EP013/clips/scene-01-luma.mp4.
 - layers.py now makes the character's interior fully opaque (fills enclosed holes, erodes 9 px, alpha 255 inside), so white shirts and open mouths no longer show the background plate through them (fixed on EP009, 2026-12-11).
 - Image prompts: never name a food after an animal ("pigs in blankets", "toad in the hole") — FLUX draws the animal. Describe the food literally and add "(food only, no animals)". Party/office scenes need "empty office … nobody else in the room" or the model adds human guests (EP015, 2026-12-12).
+
+- Costume rule (EP016): never put a beanie or full hat on Panko — it hides his curly hair, his main identifier. Festive headwear must be small and "perched on top of his curly dark-brown hair so the curls show all around it, ear plaster visible".
