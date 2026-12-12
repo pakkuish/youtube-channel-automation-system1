@@ -43,24 +43,28 @@ def badge(cid,text,t,d):
     return (f'    <div id="{cid}-bd" class="clip" data-start="{t}" data-duration="{d}" style="position:absolute;left:0;width:100%;top:270px;display:flex;justify-content:center"><div id="{cid}-bd-in" class="badge">{text}</div></div>\n',
             f'    tl.fromTo("#{cid}-bd-in",{{scale:2.2,opacity:0,rotation:-6}},{{scale:1,opacity:1,rotation:-3,duration:0.22,ease:"back.out(2.2)"}},{t});\n    tl.to("#{cid}-bd-in",{{opacity:0,duration:0.15}},{round(t+d-0.15,2)});')
 GLOW=".glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 78%, rgba(255,214,90,0.6), rgba(255,170,40,0) 40%);mix-blend-mode:screen;opacity:0;}"
+import sys; sys.path.insert(0, str(R.parent.parent/'pipeline'))
+from cinema import cam25, grade, make_grain
+make_grain(R/'assets/img')
+
 # s1 hook: the perfect hot chocolate, first sip incoming
 b,j=badge("s1","THE FIRST SIP",0.2,5.0); b=b.replace("top:270px","top:1500px")
 hosts.append(cam("s1",0,5.4,"scene-01.jpg",1.12,1.0,"48% 35%",b,TCSS,j,ease="power2.out"))
 # s2 Penny interrupts
 b,j=word("s2","mt","MEETING!",0.15,1.9,430,1520,96,rot=6,color="#D7263D")
-hosts.append(cam("s2",5.4,2.15,"scene-02.jpg",1.0,1.1,"55% 35%",b,"",j,shake=0.1))
+hosts.append(cam25(scene,"s2",5.4,2.15,2,1.0,1.1,"55% 35%",-20,b,"",j,shake=0.1))
 # s3 forty minutes later
 b,j=badge("s3","40 MINUTES LATER",0.1,3.0)
 hosts.append(cam("s3",7.55,3.15,"scene-03.jpg",1.0,1.12,"80% 55%",b,TCSS,j))
 # s4 Ziggy can't unmute
 b,j=word("s4","mu","UNMUTE?!",0.3,3.0,90,1520,96,rot=-6,color="#7B2CBF")
-hosts.append(cam("s4",10.7,3.6,"scene-04.jpg",1.05,1.0,"55% 40%",b,"",j,shake=0.12,ease="power2.out"))
+hosts.append(cam25(scene,"s4",10.7,3.6,4,1.05,1.0,"55% 40%",20,b,"",j,shake=0.12,ease="power2.out"))
 # s5 Mr. Shellby, 1974
 b,j=word("s5","yr","*1974*",0.8,4.0,620,1560,90,rot=-6,color="#F7F7F2")
-hosts.append(cam("s5",14.3,5.1,"scene-05.jpg",1.0,1.15,"50% 30%",b,"",j))
+hosts.append(cam25(scene,"s5",14.3,5.1,5,1.0,1.15,"50% 30%",-18,b,"",j))
 # s6 cold, with a skin
 b,j=word("s6","cd","COLD.",0.4,2.2,80,1080,104,rot=-8,color="#4CC9F0")
-hosts.append(cam("s6",19.4,5.85,"scene-06.jpg",1.0,1.14,"50% 60%",b,"",j))
+hosts.append(cam25(scene,"s6",19.4,5.85,6,1.0,1.14,"50% 60%",18,b,"",j))
 # s7 new one, fresh start
 b,j=word("s7","st","*stir stir*",0.2,2.2,520,1000,72,rot=6,color="#F7F7F2")
 hosts.append(cam("s7",25.25,2.45,"scene-07.jpg",1.08,1.0,"50% 50%",b,"",j,ease="power2.out"))
@@ -68,7 +72,8 @@ hosts.append(cam("s7",25.25,2.45,"scene-07.jpg",1.08,1.0,"50% 50%",b,"",j,ease="
 hosts.append(cam("s8",27.7,3.8,"scene-08.jpg",1.0,1.12,"50% 30%"))
 # s9 Penny again: loop back to the start
 b,j=badge("s9","NOT AGAIN",0.4,2.7); b=b.replace("top:270px","top:1560px")
-hosts.append(cam("s9",31.5,3.2,"scene-09.jpg",1.0,1.12,"55% 35%",b,TCSS,j,shake=0.1))
+hosts.append(cam25(scene,"s9",31.5,3.2,9,1.0,1.12,"55% 35%",-16,b,TCSS,j,shake=0.1))
+hosts.append(grade(scene, DUR, leaks=(5.4, 19.4, 31.5)))
 
 # speech bubbles = the caption track (rounded white, 4px black stroke, tail to the speaker)
 L = {x["n"]: x for x in json.load(open(R/"../../voices/EP010/lines.json"))}
@@ -110,7 +115,7 @@ for n,(lx,bw,by,bx,tx,ty,fs) in B.items():
   </script>
 </template>
 """)
-hosts.append(f'      <div id="bubbles" data-composition-id="bubbles" data-composition-src="compositions/bubbles.html" data-start="0" data-duration="{DUR}" data-track-index="1" data-track-kind="captions" data-width="{W}" data-height="{H}"></div>')
+hosts.append(f'      <div id="bubbles" data-composition-id="bubbles" data-composition-src="compositions/bubbles.html" data-start="0" data-duration="{DUR}" data-track-index="3" data-track-kind="captions" data-width="{W}" data-height="{H}"></div>')
 
 sfx = [("cc0-swell-short",0.1,0.3),("tech-notification-2",5.45,0.4),("cc0-paper-flip",7.6,0.4),("click-1",10.75,0.5),("reaction-boing",11.0,0.3),
        ("tick-1",14.4,0.3),("cc0-cricket-chirp",17.5,0.25),("cc0-violin-sad",19.6,0.3),("pop-1",25.3,0.4),("cc0-swell-short",27.75,0.3),("reaction-rimshot",31.55,0.35)]

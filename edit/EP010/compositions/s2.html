@@ -8,13 +8,17 @@
     .cam{position:absolute;inset:0;} 
   </style>
   <div id="root" data-composition-id="s2" data-width="1080" data-height="1920" data-layout-allow-overflow>
-    <div id="s2-cam" class="cam"><img id="s2-img" class="bg" src="assets/img/scene-02.jpg" alt=""></div>
+    <div id="s2-cam" class="cam">
+      <img id="s2-bg" class="bg" style="filter:blur(3px) brightness(0.94)" src="assets/img/bg-02.jpg" alt="">
+      <img id="s2-fg" class="bg" src="assets/img/fg-02.png" alt="">
+    </div>
     <div id="s2-mt" class="clip" data-start="0.15" data-duration="1.9" style="position:absolute;left:430px;top:1520px"><div id="s2-mt-in" class="sfx" style="font-size:96px;color:#D7263D;">MEETING!</div></div>
 
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#s2-cam",{scale:1.0,transformOrigin:"55% 35%"},{scale:1.1,duration:2.15,ease:"sine.inOut"},0);
+    tl.fromTo("#s2-bg",{scale:1.040,x:-10.0,transformOrigin:"55% 35%"},{scale:1.073,x:10.0,duration:2.15,ease:"sine.inOut"},0);
+    tl.fromTo("#s2-fg",{scale:1.0,x:10.0,transformOrigin:"55% 35%"},{scale:1.1,x:-10.0,duration:2.15,ease:"sine.inOut"},0);
     tl.fromTo("#s2-cam",{x:0,y:0},{x:0,y:0,keyframes:[{x:-14,y:7,duration:0.035},{x:12,y:-5,duration:0.035},{x:-7,y:3,duration:0.035},{x:0,y:0,duration:0.035}]},0.1);
     tl.fromTo("#s2-mt-in",{scale:2.2,opacity:0,rotation:0},{scale:1,opacity:1,rotation:6,duration:0.16,ease:"back.out(2.4)"},0.15);
     tl.to("#s2-mt-in",{opacity:0,duration:0.12},1.93);

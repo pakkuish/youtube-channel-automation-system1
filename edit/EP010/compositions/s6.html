@@ -8,13 +8,17 @@
     .cam{position:absolute;inset:0;} 
   </style>
   <div id="root" data-composition-id="s6" data-width="1080" data-height="1920" data-layout-allow-overflow>
-    <div id="s6-cam" class="cam"><img id="s6-img" class="bg" src="assets/img/scene-06.jpg" alt=""></div>
+    <div id="s6-cam" class="cam">
+      <img id="s6-bg" class="bg" style="filter:blur(3px) brightness(0.94)" src="assets/img/bg-06.jpg" alt="">
+      <img id="s6-fg" class="bg" src="assets/img/fg-06.png" alt="">
+    </div>
     <div id="s6-cd" class="clip" data-start="0.4" data-duration="2.2" style="position:absolute;left:80px;top:1080px"><div id="s6-cd-in" class="sfx" style="font-size:104px;color:#4CC9F0;">COLD.</div></div>
 
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#s6-cam",{scale:1.0,transformOrigin:"50% 60%"},{scale:1.14,duration:5.85,ease:"sine.inOut"},0);
+    tl.fromTo("#s6-bg",{scale:1.040,x:9.0,transformOrigin:"50% 60%"},{scale:1.087,x:-9.0,duration:5.85,ease:"sine.inOut"},0);
+    tl.fromTo("#s6-fg",{scale:1.0,x:-9.0,transformOrigin:"50% 60%"},{scale:1.14,x:9.0,duration:5.85,ease:"sine.inOut"},0);
     tl.fromTo("#s6-cd-in",{scale:2.2,opacity:0,rotation:-14},{scale:1,opacity:1,rotation:-8,duration:0.16,ease:"back.out(2.4)"},0.4);
     tl.to("#s6-cd-in",{opacity:0,duration:0.12},2.48);
     window.__timelines["s6"] = tl;
