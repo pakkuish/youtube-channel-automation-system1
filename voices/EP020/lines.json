@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[cheerful] Toast. Simple. What could go wrong?",
+    "file": "/home/user/yt-studio/voices/EP020/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 2.34
+  },
+  {
+    "n": 2,
+    "start": 4.2,
+    "speaker": "PANKO",
+    "text": "[determined] Setting: maximum crunch.",
+    "file": "/home/user/yt-studio/voices/EP020/lines/02-panko.mp3",
+    "placed": 4.2,
+    "dur": 1.99
+  },
+  {
+    "n": 3,
+    "start": 7.8,
+    "speaker": "ZIGGY",
+    "text": "[alarmed] Bruv... why can I smell smoke?",
+    "file": "/home/user/yt-studio/voices/EP020/lines/03-ziggy.mp3",
+    "placed": 7.8,
+    "dur": 2.21
+  },
+  {
+    "n": 4,
+    "start": 11.6,
+    "speaker": "PANKO",
+    "text": "[small] ...Extra crispy.",
+    "file": "/home/user/yt-studio/voices/EP020/lines/04-panko.mp3",
+    "placed": 11.6,
+    "dur": 1.07
+  },
+  {
+    "n": 5,
+    "start": 15.2,
+    "speaker": "PENNY",
+    "text": "[cold, crisp] The whole building. Outside. In the snow. Panko.",
+    "file": "/home/user/yt-studio/voices/EP020/lines/05-penny.mp3",
+    "placed": 15.2,
+    "dur": 3.84
+  },
+  {
+    "n": 6,
+    "start": 19.6,
+    "speaker": "PANKO",
+    "text": "[sheepish] In my defence... it was very crunchy.",
+    "file": "/home/user/yt-studio/voices/EP020/lines/06-panko.mp3",
+    "placed": 19.6,
+    "dur": 3.54
+  },
+  {
+    "n": 7,
+    "start": 23.8,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, deep] I... made... mine... at home.",
+    "file": "/home/user/yt-studio/voices/EP020/lines/07-shellby.mp3",
+    "placed": 23.8,
+    "dur": 5.0
+  },
+  {
+    "n": 8,
+    "start": 28.2,
+    "speaker": "PANKO",
+    "text": "[deadpan, longing] ...Can I have a bit?",
+    "file": "/home/user/yt-studio/voices/EP020/lines/08-panko.mp3",
+    "placed": 28.95,
+    "dur": 0.91
+  }
+]
