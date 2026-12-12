@@ -155,8 +155,14 @@ def extra(canvas, kind, accent, near, rnd):
             pts.append((cx + rr * math.cos(a), cy + rr * math.sin(a)))
         d.polygon(pts, fill=(255, 225, 60, 255), outline=INK, width=8)
     elif kind == "arrow":
-        L = r * 1.6; a = math.radians(rnd.choice([30, 150, 210, 330]))
-        tip = (cx + r * 1.1 * math.cos(a), cy + r * 1.1 * math.sin(a)); tail = (cx + (r * 1.1 + L) * math.cos(a), cy + (r * 1.1 + L) * math.sin(a))  # tip outside the cut-out so it stays visible
+        L = r * 1.6; Wc, Hc = canvas.size; m = 40
+        def ends(deg):
+            a = math.radians(deg)
+            return a, (cx + r * 1.1 * math.cos(a), cy + r * 1.1 * math.sin(a)), (cx + (r * 1.1 + L) * math.cos(a), cy + (r * 1.1 + L) * math.sin(a))
+        fits = [ends(g) for g in (30, 150, 210, 330) if all(m <= q[0] <= Wc - m and m <= q[1] <= Hc - m for q in ends(g)[1:])]
+        if not fits:  # no direction keeps the whole arrow on the canvas: use the glow ring instead
+            return extra(canvas, "glow", accent, near, rnd)
+        a, tip, tail = rnd.choice(fits)  # tip outside the cut-out so it stays visible; whole arrow on canvas
         d.line([tail, tip], fill=INK, width=int(r * .32)); d.line([tail, tip], fill=(235, 59, 90), width=int(r * .2))
         ah = r * .5
         for s in (-1, 1):
