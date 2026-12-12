@@ -8,13 +8,17 @@
     .cam{position:absolute;inset:0;} 
   </style>
   <div id="root" data-composition-id="s5" data-width="1080" data-height="1920" data-layout-allow-overflow>
-    <div id="s5-cam" class="cam"><img id="s5-img" class="bg" src="assets/img/scene-05.jpg" alt=""></div>
+    <div id="s5-cam" class="cam">
+      <img id="s5-bg" class="bg" style="filter:blur(3px) brightness(0.94)" src="assets/img/bg-05.jpg" alt="">
+      <img id="s5-fg" class="bg" src="assets/img/fg-05.png" alt="">
+    </div>
     <div id="s5-wh" class="clip" data-start="0.3" data-duration="3.8" style="position:absolute;left:560px;top:1180px"><div id="s5-wh-in" class="sfx" style="font-size:66px;color:#F7F7F2;">*whistles*</div></div>
 
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#s5-cam",{scale:1.0,transformOrigin:"50% 50%"},{scale:1.1,duration:4.4,ease:"sine.inOut"},0);
+    tl.fromTo("#s5-bg",{scale:1.040,x:-9.0,transformOrigin:"50% 50%"},{scale:1.073,x:9.0,duration:4.4,ease:"sine.inOut"},0);
+    tl.fromTo("#s5-fg",{scale:1.0,x:9.0,transformOrigin:"50% 50%"},{scale:1.1,x:-9.0,duration:4.4,ease:"sine.inOut"},0);
     tl.fromTo("#s5-wh-in",{scale:2.2,opacity:0,rotation:2},{scale:1,opacity:1,rotation:8,duration:0.16,ease:"back.out(2.4)"},0.3);
     tl.to("#s5-wh-in",{opacity:0,duration:0.12},3.98);
     window.__timelines["s5"] = tl;
