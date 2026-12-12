@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[delighted whisper] Boxing Day fridge. The leftovers are calling.",
+    "file": "/home/user/yt-studio/voices/EP017/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 3.43
+  },
+  {
+    "n": 2,
+    "start": 3.8,
+    "speaker": "PANKO",
+    "text": "[sly] No name on it. Finders keepers.",
+    "file": "/home/user/yt-studio/voices/EP017/lines/02-panko.mp3",
+    "placed": 3.88,
+    "dur": 2.11
+  },
+  {
+    "n": 3,
+    "start": 7.6,
+    "speaker": "ZIGGY",
+    "text": "[disgusted] Bruv. That's been in there since LAST Christmas.",
+    "file": "/home/user/yt-studio/voices/EP017/lines/03-ziggy.mp3",
+    "placed": 7.6,
+    "dur": 3.64
+  },
+  {
+    "n": 4,
+    "start": 11.8,
+    "speaker": "PANKO",
+    "text": "[sniffing, thoughtful] ...Smells festive.",
+    "file": "/home/user/yt-studio/voices/EP017/lines/04-panko.mp3",
+    "placed": 11.8,
+    "dur": 1.38
+  },
+  {
+    "n": 5,
+    "start": 15.2,
+    "speaker": "PENNY",
+    "text": "[crisp, brisk] Fridge clear-out at noon. Anything unlabelled gets binned.",
+    "file": "/home/user/yt-studio/voices/EP017/lines/05-penny.mp3",
+    "placed": 15.2,
+    "dur": 3.04
+  },
+  {
+    "n": 6,
+    "start": 19.6,
+    "speaker": "PANKO",
+    "text": "[blissful, mouth full] Best turkey sandwich of my life.",
+    "file": "/home/user/yt-studio/voices/EP017/lines/06-panko.mp3",
+    "placed": 19.6,
+    "dur": 2.08
+  },
+  {
+    "n": 7,
+    "start": 24.6,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, deep] Has anyone... seen... my sandwich... from last year?",
+    "file": "/home/user/yt-studio/voices/EP017/lines/07-shellby.mp3",
+    "placed": 24.6,
+    "dur": 5.73
+  },
+  {
+    "n": 8,
+    "start": 29.6,
+    "speaker": "PANKO",
+    "text": "[mouth full, tiny] ...Mm.",
+    "file": "/home/user/yt-studio/voices/EP017/lines/08-panko.mp3",
+    "placed": 30.48,
+    "dur": 0.95
+  }
+]
