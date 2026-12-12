@@ -1,0 +1,65 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[outraged] My trifle. Stolen. In broad daylight.",
+    "file": "/home/user/yt-studio/voices/EP021/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 4.34
+  },
+  {
+    "n": 2,
+    "start": 4.2,
+    "speaker": "PANKO",
+    "text": "[heroic] A masked thief. Ninja moves. I fought bravely.",
+    "file": "/home/user/yt-studio/voices/EP021/lines/02-panko.mp3",
+    "placed": 4.79,
+    "dur": 3.71
+  },
+  {
+    "n": 3,
+    "start": 8.4,
+    "speaker": "ZIGGY",
+    "text": "[sceptical] Bruv. A ninja? In accounts?",
+    "file": "/home/user/yt-studio/voices/EP021/lines/03-ziggy.mp3",
+    "placed": 8.65,
+    "dur": 3.35
+  },
+  {
+    "n": 4,
+    "start": 11.8,
+    "speaker": "PENNY",
+    "text": "[dry] I checked the office camera.",
+    "file": "/home/user/yt-studio/voices/EP021/lines/04-penny.mp3",
+    "placed": 12.16,
+    "dur": 1.83
+  },
+  {
+    "n": 5,
+    "start": 19.2,
+    "speaker": "PENNY",
+    "text": "[dry] Your ninja was a wet floor.",
+    "file": "/home/user/yt-studio/voices/EP021/lines/05-penny.mp3",
+    "placed": 19.2,
+    "dur": 1.58
+  },
+  {
+    "n": 6,
+    "start": 22.6,
+    "speaker": "PANKO",
+    "text": "[sheepish] ...He was very slippery.",
+    "file": "/home/user/yt-studio/voices/EP021/lines/06-panko.mp3",
+    "placed": 22.6,
+    "dur": 1.39
+  },
+  {
+    "n": 7,
+    "start": 27.0,
+    "speaker": "PANKO",
+    "text": "[defeated] Fine. Enjoy it, you menace.",
+    "file": "/home/user/yt-studio/voices/EP021/lines/07-panko.mp3",
+    "placed": 27.0,
+    "dur": 2.13
+  }
+]
