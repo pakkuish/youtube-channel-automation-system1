@@ -28,7 +28,7 @@
 5. `[LOCK], slipping on a shiny wet office floor with both feet in the air, a glass bowl of trifle with layers of red jelly, yellow custard and whipped cream flying out of his paws, shocked face, slightly grainy security-camera look, empty office with nobody else in the room, medium shot, [STYLE]`
 6. `close-up of a splattered trifle on a grey office floor, red jelly, yellow custard, sponge and whipped cream spread in a messy splash, a tipped-over glass bowl beside it, empty office with nobody in the room, no characters, [STYLE]`
 7. `[LOCK], sheepish embarrassed smile, a dollop of whipped cream on the tip of his nose, rubbing the back of his head with one paw, empty office with nobody else in the room, close-up, [STYLE]`
-8. `a plump grey city pigeon with an iridescent purple-and-green neck, big round eyes and an orange beak, alone in the shot, happily pecking at splattered trifle with red jelly and whipped cream on a grey office floor, cream on its beak, blissful face, empty office with nobody else in the room, medium shot, [STYLE]`
+8. `exactly one single plump grey city pigeon with one head with an iridescent purple-and-green neck, big round eyes and an orange beak, the only bird in the shot, no other birds, standing on two feet beside and happily pecking at splattered trifle with red jelly and whipped cream on a grey office floor, cream on its beak, blissful face, empty office with nobody else in the room, medium shot, [STYLE]`
 
 ## 6. Voice-over Script
 ```

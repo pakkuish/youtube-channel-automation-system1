@@ -1,0 +1,71 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; pointer-events:none; }
+    .grp, .pop { position:absolute; inset:0; }
+    .bub { position:absolute; background:#fff; border:5px solid #1B1B1E; border-radius:44px; padding:22px 30px; color:#1B1B1E;
+           font-family:'Nunito'; font-weight:900; line-height:1.12; text-align:center; box-shadow:0 10px 0 rgba(27,27,30,0.25); }
+    .tail { position:absolute; left:0; top:0; }
+  </style>
+  <div id="root" data-composition-id="bubbles" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div id="b1" class="clip grp" data-start="0.22" data-duration="4.47">
+      <div id="b1-in" class="pop" style="transform-origin:560px 1130px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M526,1070 L540,820 L594,1070" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:300px;width:700px;bottom:790px;font-size:52px">My trifle. Stolen. In broad daylight.</div>
+      </div>
+    </div>
+    <div id="b2" class="clip grp" data-start="4.71" data-duration="3.84">
+      <div id="b2-in" class="pop" style="transform-origin:560px 1150px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M526,1090 L560,800 L594,1090" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:770px;font-size:52px">A masked thief. Ninja moves. I fought bravely.</div>
+      </div>
+    </div>
+    <div id="b3" class="clip grp" data-start="8.57" data-duration="3.49">
+      <div id="b3-in" class="pop" style="transform-origin:620px 1180px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M586,1120 L640,760 L654,1120" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:740px;font-size:54px">Bruv. A ninja? In accounts?</div>
+      </div>
+    </div>
+    <div id="b4" class="clip grp" data-start="12.08" data-duration="2.16">
+      <div id="b4-in" class="pop" style="transform-origin:560px 300px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M526,240 L580,345 L594,240" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:1620px;font-size:54px">I checked the office camera.</div>
+      </div>
+    </div>
+    <div id="b5" class="clip grp" data-start="19.12" data-duration="1.91">
+      <div id="b5-in" class="pop" style="transform-origin:300px 1820px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M266,1760 L40,1560 L334,1760" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:100px;font-size:56px">Your ninja was a wet floor.</div>
+      </div>
+    </div>
+    <div id="b6" class="clip grp" data-start="22.52" data-duration="1.72">
+      <div id="b6-in" class="pop" style="transform-origin:560px 1150px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M526,1090 L540,760 L594,1090" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:770px;font-size:54px">...He was very slippery.</div>
+      </div>
+    </div>
+    <div id="b7" class="clip grp" data-start="26.92" data-duration="2.46">
+      <div id="b7-in" class="pop" style="transform-origin:300px 330px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M266,270 L40,560 L334,270" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:1590px;font-size:54px">Fine. Enjoy it, you menace.</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b1-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},0.22);
+    tl.to("#b1-in",{opacity:0,duration:0.1,ease:"power2.in"},4.59);
+    tl.fromTo("#b2-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},4.71);
+    tl.to("#b2-in",{opacity:0,duration:0.1,ease:"power2.in"},8.45);
+    tl.fromTo("#b3-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},8.57);
+    tl.to("#b3-in",{opacity:0,duration:0.1,ease:"power2.in"},11.96);
+    tl.fromTo("#b4-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},12.08);
+    tl.to("#b4-in",{opacity:0,duration:0.1,ease:"power2.in"},14.14);
+    tl.fromTo("#b5-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},19.12);
+    tl.to("#b5-in",{opacity:0,duration:0.1,ease:"power2.in"},20.93);
+    tl.fromTo("#b6-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},22.52);
+    tl.to("#b6-in",{opacity:0,duration:0.1,ease:"power2.in"},24.14);
+    tl.fromTo("#b7-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},26.92);
+    tl.to("#b7-in",{opacity:0,duration:0.1,ease:"power2.in"},29.28);
+    window.__timelines["bubbles"] = tl;
+  </script>
+</template>
