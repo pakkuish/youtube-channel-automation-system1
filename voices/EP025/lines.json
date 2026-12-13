@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[excited] Freezing day. Hot soup. Perfect.",
+    "file": "/home/user/yt-studio/voices/EP025/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 2.58
+  },
+  {
+    "n": 2,
+    "start": 4.2,
+    "speaker": "PANKO",
+    "text": "[burnt tongue, panicked] HOT. HOT. Tongue's gone.",
+    "file": "/home/user/yt-studio/voices/EP025/lines/02-panko.mp3",
+    "placed": 4.2,
+    "dur": 2.1
+  },
+  {
+    "n": 3,
+    "start": 8.2,
+    "speaker": "ZIGGY",
+    "text": "[casual] Bruv, just chuck some ice in it.",
+    "file": "/home/user/yt-studio/voices/EP025/lines/03-ziggy.mp3",
+    "placed": 8.2,
+    "dur": 1.55
+  },
+  {
+    "n": 4,
+    "start": 12.6,
+    "speaker": "PANKO",
+    "text": "[smug] Genius.",
+    "file": "/home/user/yt-studio/voices/EP025/lines/04-panko.mp3",
+    "placed": 12.6,
+    "dur": 0.72
+  },
+  {
+    "n": 5,
+    "start": 15.0,
+    "speaker": "PANKO",
+    "text": "[disgusted] Now it's cold. And it tastes like a puddle.",
+    "file": "/home/user/yt-studio/voices/EP025/lines/05-panko.mp3",
+    "placed": 15.0,
+    "dur": 2.92
+  },
+  {
+    "n": 6,
+    "start": 19.0,
+    "speaker": "PENNY",
+    "text": "[apologetic] Microwave's booked till three. Sorry.",
+    "file": "/home/user/yt-studio/voices/EP025/lines/06-penny.mp3",
+    "placed": 19.0,
+    "dur": 2.23
+  },
+  {
+    "n": 7,
+    "start": 22.8,
+    "speaker": "PANKO",
+    "text": "[devastated] Why is soup so hard?",
+    "file": "/home/user/yt-studio/voices/EP025/lines/07-panko.mp3",
+    "placed": 22.8,
+    "dur": 2.54
+  },
+  {
+    "n": 8,
+    "start": 27.0,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, deep, content] I... waited... ten... minutes.",
+    "file": "/home/user/yt-studio/voices/EP025/lines/08-shellby.mp3",
+    "placed": 27.0,
+    "dur": 4.41
+  }
+]
