@@ -1,0 +1,26 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} 
+  </style>
+  <div id="root" data-composition-id="s7" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s7-cam" class="cam">
+      <img id="s7-bg" class="bg" style="filter:blur(3px) brightness(0.94)" src="assets/img/bg-07.jpg" alt="">
+      <img id="s7-fg" class="bg" src="assets/img/fg-07.png" alt="">
+    </div>
+    <div id="s7-w" class="clip" data-start="1.0" data-duration="2.0" style="position:absolute;left:300px;top:1500px"><div id="s7-w-in" class="sfx" style="font-size:120px;">EMPTY.</div></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s7-bg",{scale:1.100,x:3.0,transformOrigin:"50% 50%"},{scale:1.040,x:-3.0,duration:3.2,ease:"power2.out"},0);
+    tl.fromTo("#s7-fg",{scale:1.18,x:-3.0,transformOrigin:"50% 50%"},{scale:1.0,x:3.0,duration:3.2,ease:"power2.out"},0);
+    tl.fromTo("#s7-w-in",{scale:2.2,opacity:0,rotation:-10},{scale:1,opacity:1,rotation:-4,duration:0.16,ease:"back.out(2.4)"},1.0);
+    tl.to("#s7-w-in",{opacity:0,duration:0.12},2.88);
+    window.__timelines["s7"] = tl;
+  </script>
+</template>
