@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[intense whisper] One chocolate left. Nobody's taking it.",
+    "file": "/home/user/yt-studio/voices/EP026/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 2.96
+  },
+  {
+    "n": 2,
+    "start": 4.2,
+    "speaker": "PENNY",
+    "text": "[polite, crisp] Oh no, you have it.",
+    "file": "/home/user/yt-studio/voices/EP026/lines/02-penny.mp3",
+    "placed": 4.2,
+    "dur": 1.45
+  },
+  {
+    "n": 3,
+    "start": 7.6,
+    "speaker": "ZIGGY",
+    "text": "[awkward polite] Nah, I couldn't, bruv.",
+    "file": "/home/user/yt-studio/voices/EP026/lines/03-ziggy.mp3",
+    "placed": 7.6,
+    "dur": 1.96
+  },
+  {
+    "n": 4,
+    "start": 10.8,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, gracious] After you... young man.",
+    "file": "/home/user/yt-studio/voices/EP026/lines/04-shellby.mp3",
+    "placed": 10.8,
+    "dur": 2.28
+  },
+  {
+    "n": 5,
+    "start": 15.0,
+    "speaker": "PANKO",
+    "text": "[narrating, dramatic] Five o'clock. Still there. Fine.",
+    "file": "/home/user/yt-studio/voices/EP026/lines/05-panko.mp3",
+    "placed": 15.0,
+    "dur": 2.51
+  },
+  {
+    "n": 6,
+    "start": 18.6,
+    "speaker": "PANKO",
+    "text": "[triumphant] Finally... mine.",
+    "file": "/home/user/yt-studio/voices/EP026/lines/06-panko.mp3",
+    "placed": 18.6,
+    "dur": 2.06
+  },
+  {
+    "n": 7,
+    "start": 22.6,
+    "speaker": "PANKO",
+    "text": "[tiny voice] ...It's empty.",
+    "file": "/home/user/yt-studio/voices/EP026/lines/07-panko.mp3",
+    "placed": 22.6,
+    "dur": 0.62
+  },
+  {
+    "n": 8,
+    "start": 25.6,
+    "speaker": "PANKO",
+    "text": "[outraged shout] Who folds the wrapper BACK?!",
+    "file": "/home/user/yt-studio/voices/EP026/lines/08-panko.mp3",
+    "placed": 25.6,
+    "dur": 1.94
+  }
+]
