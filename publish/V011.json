@@ -28,7 +28,8 @@
   "containsSyntheticMedia": false,
   "defaultLanguage": "en-GB",
   "defaultAudioLanguage": "en-GB",
-  "pending": "uploaded private 2026-12-12; publishAt + thumbnail blocked by quotaExceeded — retry 2026-12-13 08:05 UTC",
   "youtube_video_id": "r3Hmwmzhl9Y",
-  "url": "https://youtube.com/shorts/r3Hmwmzhl9Y"
+  "url": "https://youtube.com/shorts/r3Hmwmzhl9Y",
+  "youtube_id": "r3Hmwmzhl9Y",
+  "custom_thumbnail_set": true
 }
