@@ -1,0 +1,26 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} 
+  </style>
+  <div id="root" data-composition-id="s4" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s4-cam" class="cam">
+      <img id="s4-bg" class="bg" style="filter:blur(3px) brightness(0.94)" src="assets/img/bg-04.jpg" alt="">
+      <img id="s4-fg" class="bg" src="assets/img/fg-04.png" alt="">
+    </div>
+    <div id="s4-sn" class="clip" data-start="0.1" data-duration="1.6" style="position:absolute;left:60px;top:1120px"><div id="s4-sn-in" class="sfx" style="font-size:84px;color:#F7F7F2;">*sniff*</div></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s4-bg",{scale:1.040,x:-7.0,transformOrigin:"50% 35%"},{scale:1.087,x:7.0,duration:3.4,ease:"sine.inOut"},0);
+    tl.fromTo("#s4-fg",{scale:1.0,x:7.0,transformOrigin:"50% 35%"},{scale:1.14,x:-7.0,duration:3.4,ease:"sine.inOut"},0);
+    tl.fromTo("#s4-sn-in",{scale:2.2,opacity:0,rotation:-12},{scale:1,opacity:1,rotation:-6,duration:0.16,ease:"back.out(2.4)"},0.1);
+    tl.to("#s4-sn-in",{opacity:0,duration:0.12},1.58);
+    window.__timelines["s4"] = tl;
+  </script>
+</template>
