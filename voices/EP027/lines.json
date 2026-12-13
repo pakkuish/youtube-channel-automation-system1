@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[proud] Office bake-off. My homemade flapjacks.",
+    "file": "/home/user/yt-studio/voices/EP027/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 3.09
+  },
+  {
+    "n": 2,
+    "start": 4.0,
+    "speaker": "ZIGGY",
+    "text": "[mouth full, amazed] Bruv. These are elite.",
+    "file": "/home/user/yt-studio/voices/EP027/lines/02-ziggy.mp3",
+    "placed": 4.0,
+    "dur": 2.44
+  },
+  {
+    "n": 3,
+    "start": 7.4,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, approving] Remarkably... consistent.",
+    "file": "/home/user/yt-studio/voices/EP027/lines/03-shellby.mp3",
+    "placed": 7.4,
+    "dur": 3.24
+  },
+  {
+    "n": 4,
+    "start": 11.2,
+    "speaker": "PENNY",
+    "text": "[excited, announcing] And the winner is... Panko!",
+    "file": "/home/user/yt-studio/voices/EP027/lines/04-penny.mp3",
+    "placed": 11.2,
+    "dur": 2.9
+  },
+  {
+    "n": 5,
+    "start": 14.6,
+    "speaker": "PANKO",
+    "text": "[tearful] I'd like to thank... my oven.",
+    "file": "/home/user/yt-studio/voices/EP027/lines/05-panko.mp3",
+    "placed": 14.6,
+    "dur": 3.11
+  },
+  {
+    "n": 6,
+    "start": 19.0,
+    "speaker": "PENNY",
+    "text": "[suspicious, slow] Panko. Why does the tray have...",
+    "file": "/home/user/yt-studio/voices/EP027/lines/06-penny.mp3",
+    "placed": 19.0,
+    "dur": 3.86
+  },
+  {
+    "n": 7,
+    "start": 22.4,
+    "speaker": "PENNY",
+    "text": "[flat] ...a yellow reduced sticker?",
+    "file": "/home/user/yt-studio/voices/EP027/lines/07-penny.mp3",
+    "placed": 23.01,
+    "dur": 2.02
+  },
+  {
+    "n": 8,
+    "start": 26.6,
+    "speaker": "PENNY",
+    "text": "[deadpan] I'll take that back.",
+    "file": "/home/user/yt-studio/voices/EP027/lines/08-penny.mp3",
+    "placed": 26.6,
+    "dur": 0.87
+  }
+]
