@@ -1,0 +1,65 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[miserable] New year. New rules. Celery.",
+    "file": "/home/user/yt-studio/voices/EP023/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 3.73
+  },
+  {
+    "n": 2,
+    "start": 4.2,
+    "speaker": "PENNY",
+    "text": "[proud, crisp] Healthy January. No sugar in this office.",
+    "file": "/home/user/yt-studio/voices/EP023/lines/02-penny.mp3",
+    "placed": 4.2,
+    "dur": 2.84
+  },
+  {
+    "n": 3,
+    "start": 8.4,
+    "speaker": "ZIGGY",
+    "text": "[hollow] Day one, bruv. I can hear colours.",
+    "file": "/home/user/yt-studio/voices/EP023/lines/03-ziggy.mp3",
+    "placed": 8.4,
+    "dur": 2.34
+  },
+  {
+    "n": 4,
+    "start": 12.2,
+    "speaker": "PANKO",
+    "text": "[hopeful sniff] ...Is that... doughnut?",
+    "file": "/home/user/yt-studio/voices/EP023/lines/04-panko.mp3",
+    "placed": 12.2,
+    "dur": 2.76
+  },
+  {
+    "n": 5,
+    "start": 19.2,
+    "speaker": "PENNY",
+    "text": "[muffled, caught] Mmph!",
+    "file": "/home/user/yt-studio/voices/EP023/lines/05-penny.mp3",
+    "placed": 19.2,
+    "dur": 0.3
+  },
+  {
+    "n": 6,
+    "start": 23.2,
+    "speaker": "PANKO",
+    "text": "[deadpan] Healthy January?",
+    "file": "/home/user/yt-studio/voices/EP023/lines/06-panko.mp3",
+    "placed": 23.2,
+    "dur": 1.1
+  },
+  {
+    "n": 7,
+    "start": 27.0,
+    "speaker": "PENNY",
+    "text": "[sheepish] ...Want one?",
+    "file": "/home/user/yt-studio/voices/EP023/lines/07-penny.mp3",
+    "placed": 27.0,
+    "dur": 0.98
+  }
+]
