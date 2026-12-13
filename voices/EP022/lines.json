@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[reverent] New Year's Eve. One sausage roll. Saved for midnight.",
+    "file": "/home/user/yt-studio/voices/EP022/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 5.92
+  },
+  {
+    "n": 2,
+    "start": 4.4,
+    "speaker": "PANKO",
+    "text": "[intense whisper] Ten seconds...",
+    "file": "/home/user/yt-studio/voices/EP022/lines/02-panko.mp3",
+    "placed": 6.37,
+    "dur": 1.01
+  },
+  {
+    "n": 3,
+    "start": 7.8,
+    "speaker": "PANKO",
+    "text": "[excited] Three... two... one...",
+    "file": "/home/user/yt-studio/voices/EP022/lines/03-panko.mp3",
+    "placed": 7.8,
+    "dur": 3.35
+  },
+  {
+    "n": 4,
+    "start": 11.2,
+    "speaker": "PANKO",
+    "text": "[ecstatic, mouth full] HAPPY NEW YEAR!",
+    "file": "/home/user/yt-studio/voices/EP022/lines/04-panko.mp3",
+    "placed": 11.3,
+    "dur": 1.41
+  },
+  {
+    "n": 5,
+    "start": 14.8,
+    "speaker": "PENNY",
+    "text": "[deadpan] Panko. That clock is an hour fast.",
+    "file": "/home/user/yt-studio/voices/EP022/lines/05-penny.mp3",
+    "placed": 14.8,
+    "dur": 2.72
+  },
+  {
+    "n": 6,
+    "start": 19.0,
+    "speaker": "PANKO",
+    "text": "[mouth full, small] ...So it's eleven?",
+    "file": "/home/user/yt-studio/voices/EP022/lines/06-panko.mp3",
+    "placed": 19.0,
+    "dur": 1.0
+  },
+  {
+    "n": 7,
+    "start": 22.6,
+    "speaker": "PANKO",
+    "text": "[devastated] I've got nothing left for midnight.",
+    "file": "/home/user/yt-studio/voices/EP022/lines/07-panko.mp3",
+    "placed": 22.6,
+    "dur": 1.92
+  },
+  {
+    "n": 8,
+    "start": 26.8,
+    "speaker": "ZIGGY",
+    "text": "[cheeky] Relax, bruv. Second round's here.",
+    "file": "/home/user/yt-studio/voices/EP022/lines/08-ziggy.mp3",
+    "placed": 26.8,
+    "dur": 2.22
+  }
+]
