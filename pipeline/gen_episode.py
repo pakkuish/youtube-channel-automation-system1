@@ -5,7 +5,6 @@ usage: /home/user/tools/imggen/venv/bin/python pipeline/gen_episode.py episodes/
 Skips scenes that already exist; writes a log next to the images."""
 import re, sys, os, time, json, pathlib
 from PIL import Image
-from stable_diffusion_cpp import StableDiffusion
 EP, OUT = pathlib.Path(sys.argv[1]), pathlib.Path(sys.argv[2]); OUT.mkdir(parents=True, exist_ok=True)
 M = "/home/user/tools/imggen/models"; REF = pathlib.Path(__file__).resolve().parent.parent/"art/references"
 LOCK = ("Panko, an original young adult cartoon panda character: round pear-shaped body about 3.5 heads tall with a soft cream belly, a mop of curly dark-brown hair on top of his head, a small peach-coloured sticking plaster on his right ear, thick black eyebrows, oval black eye patches, big glossy brown eyes, small black nose, wearing an oversized bamboo-green zip-up hoodie with white drawstrings and a front pocket, and plain green-and-white high-top sneakers")
@@ -17,6 +16,8 @@ NEG = "No text, no letters, no speech bubbles, no logos, no watermark, no extra 
 pkg = (EP/"package.md").read_text()
 sec = pkg.split("## 4. Image Prompts",1)[1].split("## 5.",1)[0]
 prompts = [(int(a),b) for a,b in re.findall(r"^(\d+)\. `(.*)`$", sec, re.M)]
+if all((OUT/f"scene-{n:02d}.png").exists() for n,_ in prompts): sys.exit(0)   # finished episode: skip without loading the model
+from stable_diffusion_cpp import StableDiffusion
 def refs(p):
     r = [f for f,k in (("ref-panko.png","[LOCK]"),("ref-ziggy.png","Ziggy"),("ref-shellby.png","Mr. Shellby"),("ref-penny.png","Penny"),("ref-pigeon.png","pigeon")) if k in p]
     return [Image.open(REF/f).convert("RGB") for f in r[:2]], r[:2]   # max 2 refs (each adds a lot of CPU time)
