@@ -13,7 +13,7 @@
 | 1 | 0–3.8 | medium | Panko alone, napkin tucked into his hoodie, holding an empty plate and a fork, beaming |
 | 2 | 3.8–7.2 | medium | Ziggy alone, confused, scratching his head |
 | 3 | 7.2–10.6 | close | Panko alone, dreamy, eyes closed, hugging the empty plate |
-| 4 | 10.6–14 | close | a cold unplugged waffle iron and an empty plate on an office kitchen counter, no characters |
+| 4 | 10.6–14 | close | an empty plate and fork on a bare office kitchen counter, no characters |
 | 5 | 14–17.4 | medium | Mr. Shellby alone, slowly shaking his head |
 | 6 | 17.4–21.2 | close | Panko alone, furious, pointing his fork accusingly |
 | 7 | 21.2–24.8 | medium | Penny alone, calm, sipping from a plain mug |
@@ -24,7 +24,7 @@
 1. `[LOCK], a white paper napkin tucked into the collar of his hoodie like a bib, holding an empty white plate in one paw and a metal fork in the other, huge excited beaming grin, empty office with nobody else in the room, medium shot, [STYLE]`
 2. `Ziggy, a small hyperactive orange squirrel with a huge fluffy tail and spiky tufted hair, wearing a purple zip-up hoodie over a white T-shirt, black headphones around his neck, olive cargo shorts and plain purple-and-white high-top sneakers with no logos, alone in the shot, confused face, one eyebrow raised, scratching his head with one paw, empty office with nobody else in the room, medium shot, [STYLE]`
 3. `[LOCK], a white paper napkin tucked into his collar, eyes closed in a dreamy blissful smile, hugging an empty white plate to his chest, empty office with nobody else in the room, close-up, [STYLE]`
-4. `close-up of a shiny black electric waffle maker standing alone on a plain office kitchen counter, its lid firmly CLOSED, the power cord unplugged and coiled beside it, a clean empty white plate sitting separately on the counter a little to the side, no food anywhere, no waffles, cold and unused, empty office kitchen with nobody in the room, [STYLE]`
+4. `close-up of one clean completely empty white plate with a metal fork lying on it, on a bare plain office kitchen counter, nothing else on the counter, no food anywhere, no appliances, sad lonely mood, empty office kitchen with nobody in the room, [STYLE]`
 5. `Mr. Shellby, an elderly completely bald tortoise with a smooth green scaly head and no hair at all, round wire spectacles, a brown tweed jacket over a brown waistcoat, white shirt and dark-red tie, alone in the shot, slowly shaking his head, calm puzzled face, empty office with nobody else in the room, medium shot, [STYLE]`
 6. `[LOCK], a white paper napkin tucked into his collar, furious outraged face, pointing a metal fork forward accusingly, other paw clenched, empty office with nobody else in the room, close-up, [STYLE]`
 7. `Penny, a red panda office worker with russet fur and a striped tail, wearing a mustard-yellow blazer, a navy skirt and a lanyard with a plain blank ID badge, alone in the shot, calmly sipping from a plain white mug with no writing, relaxed unbothered face, empty office with nobody else in the room, medium shot, [STYLE]`
