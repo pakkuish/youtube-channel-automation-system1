@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[cocky] Watch this. Perfect flip.",
+    "file": "/home/user/yt-studio/voices/EP038/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 1.93
+  },
+  {
+    "n": 2,
+    "start": 4.0,
+    "speaker": "PANKO",
+    "text": "[excited] And... FLIP!",
+    "file": "/home/user/yt-studio/voices/EP038/lines/02-panko.mp3",
+    "placed": 4.0,
+    "dur": 1.52
+  },
+  {
+    "n": 3,
+    "start": 7.2,
+    "speaker": "ZIGGY",
+    "text": "[confused] Bruv... where'd it go?",
+    "file": "/home/user/yt-studio/voices/EP038/lines/03-ziggy.mp3",
+    "placed": 7.2,
+    "dur": 1.96
+  },
+  {
+    "n": 4,
+    "start": 10.6,
+    "speaker": "PANKO",
+    "text": "[puzzled] It... didn't come down.",
+    "file": "/home/user/yt-studio/voices/EP038/lines/04-panko.mp3",
+    "placed": 10.6,
+    "dur": 2.29
+  },
+  {
+    "n": 5,
+    "start": 14.0,
+    "speaker": "PENNY",
+    "text": "[flat] Panko. Behind you.",
+    "file": "/home/user/yt-studio/voices/EP038/lines/05-penny.mp3",
+    "placed": 14.0,
+    "dur": 1.65
+  },
+  {
+    "n": 6,
+    "start": 17.4,
+    "speaker": "PANKO",
+    "text": "[quiet dread] ...Oh no.",
+    "file": "/home/user/yt-studio/voices/EP038/lines/06-panko.mp3",
+    "placed": 17.4,
+    "dur": 1.21
+  },
+  {
+    "n": 7,
+    "start": 21.0,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, dry] Is it... raining pancakes, Panko?",
+    "file": "/home/user/yt-studio/voices/EP038/lines/07-shellby.mp3",
+    "placed": 21.0,
+    "dur": 4.27
+  },
+  {
+    "n": 8,
+    "start": 25.4,
+    "speaker": "MR. SHELLBY",
+    "text": "[chewing, very slowly, dry] Mmm. Needs... syrup.",
+    "file": "/home/user/yt-studio/voices/EP038/lines/08-shellby.mp3",
+    "placed": 25.42,
+    "dur": 2.35
+  }
+]
