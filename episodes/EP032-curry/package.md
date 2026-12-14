@@ -21,7 +21,7 @@
 
 ## 4. Image Prompts
 `[LOCK]` = the CHARACTER LOCK. `[STYLE]` = the style string. Negative on every prompt: no text, no logos, no humans.
-1. `[LOCK], holding up an empty clear plastic takeaway tub with smears of orange-brown curry sauce inside and a few grains of rice, furious trembling face, gritted teeth, empty office with nobody else in the room, close-up, [STYLE]`
+1. `[LOCK], holding a completely EMPTY clear plastic takeaway tub upside down above his head, the tub scraped totally clean with nothing inside it, only a thin orange smear on the inside walls, no food left at all, furious trembling face, gritted teeth, empty office with nobody else in the room, close-up, [STYLE]`
 2. `[LOCK], holding a large round magnifying glass up to one eye so the eye looks huge, dramatic suspicious detective squint, leaning forward, empty office with nobody else in the room, medium shot, [STYLE]`
 3. `Ziggy, a small hyperactive orange squirrel with a huge fluffy tail and spiky tufted hair, wearing a purple zip-up hoodie over a white T-shirt, black headphones around his neck, olive cargo shorts and plain purple-and-white high-top sneakers with no logos, alone in the shot, casually raising one paw like answering a question, holding a metal spoon in the other paw, orange curry sauce smeared on his chin, relaxed carefree grin, empty office with nobody else in the room, medium shot, [STYLE]`
 4. `[LOCK], frozen completely still, blank deflated stare, mouth slightly open, one eye twitching, holding a large round magnifying glass limply at his side, empty office with nobody else in the room, close-up, [STYLE]`
