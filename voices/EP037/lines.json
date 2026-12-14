@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[smug, confident] Extra-hot samosa? Easy. I'm built different.",
+    "file": "/home/user/yt-studio/voices/EP037/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 3.47
+  },
+  {
+    "n": 2,
+    "start": 4.0,
+    "speaker": "ZIGGY",
+    "text": "[worried] Bruv... that's the hot one.",
+    "file": "/home/user/yt-studio/voices/EP037/lines/02-ziggy.mp3",
+    "placed": 4.0,
+    "dur": 2.44
+  },
+  {
+    "n": 3,
+    "start": 7.6,
+    "speaker": "PANKO",
+    "text": "[chewing, bored] Mild. Weak, honestly.",
+    "file": "/home/user/yt-studio/voices/EP037/lines/03-panko.mp3",
+    "placed": 7.6,
+    "dur": 2.23
+  },
+  {
+    "n": 4,
+    "start": 10.8,
+    "speaker": "PENNY",
+    "text": "[flat] Give it a second.",
+    "file": "/home/user/yt-studio/voices/EP037/lines/04-penny.mp3",
+    "placed": 10.8,
+    "dur": 0.88
+  },
+  {
+    "n": 5,
+    "start": 13.6,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, calm] Three... two... one.",
+    "file": "/home/user/yt-studio/voices/EP037/lines/05-shellby.mp3",
+    "placed": 13.6,
+    "dur": 2.94
+  },
+  {
+    "n": 6,
+    "start": 17.4,
+    "speaker": "PANKO",
+    "text": "[strangled, panicked] Oh no.",
+    "file": "/home/user/yt-studio/voices/EP037/lines/06-panko.mp3",
+    "placed": 17.4,
+    "dur": 1.48
+  },
+  {
+    "n": 7,
+    "start": 20.6,
+    "speaker": "PENNY",
+    "text": "[flat] Milk?",
+    "file": "/home/user/yt-studio/voices/EP037/lines/07-penny.mp3",
+    "placed": 20.6,
+    "dur": 0.5
+  },
+  {
+    "n": 8,
+    "start": 24.0,
+    "speaker": "PANKO",
+    "text": "[croaky, gulping, still proud] ...Built. Different.",
+    "file": "/home/user/yt-studio/voices/EP037/lines/08-panko.mp3",
+    "placed": 24.0,
+    "dur": 2.44
+  }
+]
