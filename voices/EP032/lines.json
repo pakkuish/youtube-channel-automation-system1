@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[furious, slow] Someone. Ate. My curry.",
+    "file": "/home/user/yt-studio/voices/EP032/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 4.15
+  },
+  {
+    "n": 2,
+    "start": 4.0,
+    "speaker": "PANKO",
+    "text": "[dramatic] Nobody leaves until I find the thief.",
+    "file": "/home/user/yt-studio/voices/EP032/lines/02-panko.mp3",
+    "placed": 4.6,
+    "dur": 2.62
+  },
+  {
+    "n": 3,
+    "start": 7.8,
+    "speaker": "ZIGGY",
+    "text": "[casual, mouth full] Yeah, that was me.",
+    "file": "/home/user/yt-studio/voices/EP032/lines/03-ziggy.mp3",
+    "placed": 7.8,
+    "dur": 1.13
+  },
+  {
+    "n": 4,
+    "start": 11.0,
+    "speaker": "PANKO",
+    "text": "[deflated] ...I had a whole speech.",
+    "file": "/home/user/yt-studio/voices/EP032/lines/04-panko.mp3",
+    "placed": 11.0,
+    "dur": 1.42
+  },
+  {
+    "n": 5,
+    "start": 14.0,
+    "speaker": "PENNY",
+    "text": "[flat] Case closed, then.",
+    "file": "/home/user/yt-studio/voices/EP032/lines/05-penny.mp3",
+    "placed": 14.0,
+    "dur": 1.05
+  },
+  {
+    "n": 6,
+    "start": 17.4,
+    "speaker": "PANKO",
+    "text": "[desperate] No! We do the investigation properly!",
+    "file": "/home/user/yt-studio/voices/EP032/lines/06-panko.mp3",
+    "placed": 17.4,
+    "dur": 2.93
+  },
+  {
+    "n": 7,
+    "start": 21.4,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, sleepy] Wake me... when it's over.",
+    "file": "/home/user/yt-studio/voices/EP032/lines/07-shellby.mp3",
+    "placed": 21.4,
+    "dur": 3.84
+  },
+  {
+    "n": 8,
+    "start": 25.2,
+    "speaker": "ZIGGY",
+    "text": "[cheeky] Also, I ate your crisps.",
+    "file": "/home/user/yt-studio/voices/EP032/lines/08-ziggy.mp3",
+    "placed": 25.39,
+    "dur": 1.77
+  }
+]
