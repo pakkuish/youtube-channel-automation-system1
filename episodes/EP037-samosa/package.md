@@ -49,7 +49,7 @@ Music: a light playful Mixkit bed, ducked under voices. SFX: whoosh + ding (s1),
 1. **Panko vs. the Extra-Hot Samosa 🥵** (33)
 2. It's Not Even Spicy… (21)
 3. Panko Said He Could Handle It (29)
-Thumbnail: Panko red-faced with steam, "MILD?!"
+Thumbnail: Panko red-faced with steam, "BUILT DIFFERENT?" (MILD?! and TOO HOT! are already used)
 **Description:**
 Panko says the extra-hot samosa is "mild". Mr. Shellby starts counting. 🥵🐼
 What's the spiciest thing you've ever eaten? 👇
