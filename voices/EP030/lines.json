@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[proud, announcing] New year, new Panko. Salad only.",
+    "file": "/home/user/yt-studio/voices/EP030/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 3.73
+  },
+  {
+    "n": 2,
+    "start": 4.2,
+    "speaker": "PENNY",
+    "text": "[touched] Panko. I'm genuinely proud of you.",
+    "file": "/home/user/yt-studio/voices/EP030/lines/02-penny.mp3",
+    "placed": 4.2,
+    "dur": 2.44
+  },
+  {
+    "n": 3,
+    "start": 8.0,
+    "speaker": "ZIGGY",
+    "text": "[shocked] Bruv's eating LEAVES?!",
+    "file": "/home/user/yt-studio/voices/EP030/lines/03-ziggy.mp3",
+    "placed": 8.0,
+    "dur": 1.92
+  },
+  {
+    "n": 4,
+    "start": 11.0,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, approving] Discipline... at last.",
+    "file": "/home/user/yt-studio/voices/EP030/lines/04-shellby.mp3",
+    "placed": 11.0,
+    "dur": 2.85
+  },
+  {
+    "n": 5,
+    "start": 14.6,
+    "speaker": "PANKO",
+    "text": "[strained, through a smile] Mmm. Crunchy. Fresh. Lovely.",
+    "file": "/home/user/yt-studio/voices/EP030/lines/05-panko.mp3",
+    "placed": 14.6,
+    "dur": 3.95
+  },
+  {
+    "n": 6,
+    "start": 18.4,
+    "speaker": "PENNY",
+    "text": "[suspicious, slow] Why is the salad... steaming?",
+    "file": "/home/user/yt-studio/voices/EP030/lines/06-penny.mp3",
+    "placed": 18.7,
+    "dur": 3.11
+  },
+  {
+    "n": 7,
+    "start": 22.0,
+    "speaker": "ZIGGY",
+    "text": "[outraged] CHIPS! It's all chips!",
+    "file": "/home/user/yt-studio/voices/EP030/lines/07-ziggy.mp3",
+    "placed": 22.0,
+    "dur": 2.46
+  },
+  {
+    "n": 8,
+    "start": 25.6,
+    "speaker": "PANKO",
+    "text": "[mouth full, sheepish] ...It's a potato salad.",
+    "file": "/home/user/yt-studio/voices/EP030/lines/08-panko.mp3",
+    "placed": 25.6,
+    "dur": 1.4
+  }
+]
