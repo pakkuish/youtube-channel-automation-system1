@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[possessive, happy] Pretzels. All mine.",
+    "file": "/home/user/yt-studio/voices/EP034/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 1.93
+  },
+  {
+    "n": 2,
+    "start": 4.0,
+    "speaker": "PENNY",
+    "text": "[sweet] Could I have just one handful?",
+    "file": "/home/user/yt-studio/voices/EP034/lines/02-penny.mp3",
+    "placed": 4.0,
+    "dur": 2.48
+  },
+  {
+    "n": 3,
+    "start": 7.8,
+    "speaker": "PANKO",
+    "text": "[reluctant] ...Fine. One handful.",
+    "file": "/home/user/yt-studio/voices/EP034/lines/03-panko.mp3",
+    "placed": 7.8,
+    "dur": 1.91
+  },
+  {
+    "n": 4,
+    "start": 11.0,
+    "speaker": "ZIGGY",
+    "text": "[cheeky] One handful for me too, bruv.",
+    "file": "/home/user/yt-studio/voices/EP034/lines/04-ziggy.mp3",
+    "placed": 11.0,
+    "dur": 1.7
+  },
+  {
+    "n": 5,
+    "start": 14.2,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly] One... handful... please.",
+    "file": "/home/user/yt-studio/voices/EP034/lines/05-shellby.mp3",
+    "placed": 14.2,
+    "dur": 3.3
+  },
+  {
+    "n": 6,
+    "start": 17.8,
+    "speaker": "PANKO",
+    "text": "[horrified] Wait. Where did it all GO?!",
+    "file": "/home/user/yt-studio/voices/EP034/lines/06-panko.mp3",
+    "placed": 17.8,
+    "dur": 2.28
+  },
+  {
+    "n": 7,
+    "start": 21.8,
+    "speaker": "PANKO",
+    "text": "[relieved, quiet] Well. At least there's one left.",
+    "file": "/home/user/yt-studio/voices/EP034/lines/07-panko.mp3",
+    "placed": 21.8,
+    "dur": 1.79
+  },
+  {
+    "n": 8,
+    "start": 26.4,
+    "speaker": "PANKO",
+    "text": "[outraged, off screen] ...Oi!",
+    "file": "/home/user/yt-studio/voices/EP034/lines/08-panko.mp3",
+    "placed": 26.4,
+    "dur": 0.52
+  }
+]
