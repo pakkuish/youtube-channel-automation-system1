@@ -103,3 +103,6 @@ The YouTube API connection runs on a shared daily quota (it was exhausted on 202
 | EP002 Fridge (T-7yoQNlTNU) | 24 h | 1 | 0 | 0 | 0 | not yet reported |
 Channel: @pankotoons confirmed, 0 subscribers. Read: the test audience YouTube gives a brand-new channel hasn't opened up yet (normal for the first 5–10 uploads); there is no retention data yet to judge the content.
 **Change for next episodes:** front-load the visual gag even harder — the first frame now carries the payoff object (food + Panko's reaction) and the first spoken line lands by 0.3 s (already true for EP013+). Next check: 7-upload comparison on 16 Dec with analytics (avg view %, viewed vs swiped).
+
+## Owner decision (2026-12-15): organic growth only
+The owner does not want the channel shared from personal accounts or groups. Growth must come from YouTube's own recommendations (Shorts feed, search, suggested). Do not suggest manual sharing again. Levers to use instead: hook strength in the first 1–2 s, completion/loop rate, title and thumbnail CTR, search-friendly titles and tags, posting consistency, and topic choice driven by Analytics.
