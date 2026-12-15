@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[admiring] Shellby's \u00e9clair. Untouched. Perfect.",
+    "file": "/home/user/yt-studio/voices/EP047/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 3.51
+  },
+  {
+    "n": 2,
+    "start": 4.1,
+    "speaker": "ZIGGY",
+    "text": "[warning] Don't even think about it, bruv.",
+    "file": "/home/user/yt-studio/voices/EP047/lines/02-ziggy.mp3",
+    "placed": 4.1,
+    "dur": 1.85
+  },
+  {
+    "n": 3,
+    "start": 7.7,
+    "speaker": "PANKO",
+    "text": "[offended] I'm guarding it. For him.",
+    "file": "/home/user/yt-studio/voices/EP047/lines/03-panko.mp3",
+    "placed": 7.7,
+    "dur": 1.71
+  },
+  {
+    "n": 4,
+    "start": 10.9,
+    "speaker": "PENNY",
+    "text": "[flat] It's right on the edge, Panko.",
+    "file": "/home/user/yt-studio/voices/EP047/lines/04-penny.mp3",
+    "placed": 10.9,
+    "dur": 1.93
+  },
+  {
+    "n": 5,
+    "start": 14.1,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly] Back... in a minute.",
+    "file": "/home/user/yt-studio/voices/EP047/lines/05-shellby.mp3",
+    "placed": 14.1,
+    "dur": 1.91
+  },
+  {
+    "n": 6,
+    "start": 17.1,
+    "speaker": "PANKO",
+    "text": "[panicked] It's falling!",
+    "file": "/home/user/yt-studio/voices/EP047/lines/06-panko.mp3",
+    "placed": 17.1,
+    "dur": 0.9
+  },
+  {
+    "n": 7,
+    "start": 21.3,
+    "speaker": "PANKO",
+    "text": "[heroic, shouting] I've got it!",
+    "file": "/home/user/yt-studio/voices/EP047/lines/07-panko.mp3",
+    "placed": 21.3,
+    "dur": 1.08
+  },
+  {
+    "n": 8,
+    "start": 24.8,
+    "speaker": "PANKO",
+    "text": "[mouth full, guilty] ...Saved it. Technically.",
+    "file": "/home/user/yt-studio/voices/EP047/lines/08-panko.mp3",
+    "placed": 24.8,
+    "dur": 1.9
+  }
+]
