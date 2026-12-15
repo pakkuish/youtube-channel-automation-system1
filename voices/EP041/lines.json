@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[proud] Taco Tuesday. Maximum fillings.",
+    "file": "/home/user/yt-studio/voices/EP041/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 2.77
+  },
+  {
+    "n": 2,
+    "start": 4.1,
+    "speaker": "ZIGGY",
+    "text": "[worried] Bruv, that shell's not gonna hold.",
+    "file": "/home/user/yt-studio/voices/EP041/lines/02-ziggy.mp3",
+    "placed": 4.1,
+    "dur": 2.33
+  },
+  {
+    "n": 3,
+    "start": 7.7,
+    "speaker": "PANKO",
+    "text": "[smug] Engineering, mate.",
+    "file": "/home/user/yt-studio/voices/EP041/lines/03-panko.mp3",
+    "placed": 7.7,
+    "dur": 1.25
+  },
+  {
+    "n": 4,
+    "start": 10.8,
+    "speaker": "PENNY",
+    "text": "[flat] It's leaning, Panko.",
+    "file": "/home/user/yt-studio/voices/EP041/lines/04-penny.mp3",
+    "placed": 10.8,
+    "dur": 1.63
+  },
+  {
+    "n": 5,
+    "start": 14.0,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly] Brace... yourselves.",
+    "file": "/home/user/yt-studio/voices/EP041/lines/05-shellby.mp3",
+    "placed": 14.0,
+    "dur": 2.74
+  },
+  {
+    "n": 6,
+    "start": 17.8,
+    "speaker": "PANKO",
+    "text": "[mouth full, panicked] Mmf\u2014NO!",
+    "file": "/home/user/yt-studio/voices/EP041/lines/06-panko.mp3",
+    "placed": 17.8,
+    "dur": 1.25
+  },
+  {
+    "n": 7,
+    "start": 21.2,
+    "speaker": "PANKO",
+    "text": "[devastated] My taco...",
+    "file": "/home/user/yt-studio/voices/EP041/lines/07-panko.mp3",
+    "placed": 21.2,
+    "dur": 1.12
+  },
+  {
+    "n": 8,
+    "start": 24.8,
+    "speaker": "ZIGGY",
+    "text": "[cheeky] Taco Tuesday's mine now, bruv.",
+    "file": "/home/user/yt-studio/voices/EP041/lines/08-ziggy.mp3",
+    "placed": 24.8,
+    "dur": 2.24
+  }
+]
