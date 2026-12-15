@@ -21,7 +21,7 @@
 
 ## 4. Image Prompts
 `[LOCK]` = the CHARACTER LOCK. `[STYLE]` = the style string. Negative on every prompt: no text, no logos, no humans, no clocks.
-1. `[LOCK], gazing lovingly with sparkling eyes at one long chocolate éclair (a finger-shaped choux pastry filled with cream and topped with shiny chocolate) on a small white plate on a wooden desk in front of him, paws clasped together, empty office with nobody else in the room, medium shot, [STYLE]`
+1. `[LOCK], paws clasped together under his chin and NOT touching any food, gazing lovingly down with sparkling eyes at one long chocolate éclair (a finger-shaped choux pastry filled with cream and topped with shiny chocolate) lying flat on a small white plate on a wooden desk in front of him, empty office with nobody else in the room, medium shot, [STYLE]`
 2. `Ziggy, a small hyperactive orange squirrel with a huge fluffy tail and spiky tufted hair, wearing a purple zip-up hoodie over a white T-shirt, black headphones around his neck, olive cargo shorts and plain purple-and-white high-top sneakers with no logos, alone in the shot, stern warning face, one finger raised and wagging, empty office with nobody else in the room, medium shot, [STYLE]`
 3. `[LOCK], offended innocent face, one paw on his chest, paws empty, empty office with nobody else in the room, close-up, [STYLE]`
 4. `Penny, a red panda office worker with russet fur and a striped tail, wearing a mustard-yellow blazer, a navy skirt and a lanyard with a plain blank ID badge, alone in the shot, flat deadpan face, pointing sideways with one paw, empty office with nobody else in the room, medium shot, [STYLE]`
