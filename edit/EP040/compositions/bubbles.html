@@ -1,0 +1,79 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; pointer-events:none; }
+    .grp, .pop { position:absolute; inset:0; }
+    .bub { position:absolute; background:#fff; border:5px solid #1B1B1E; border-radius:44px; padding:22px 30px; color:#1B1B1E;
+           font-family:'Nunito'; font-weight:900; line-height:1.12; text-align:center; box-shadow:0 10px 0 rgba(27,27,30,0.25); }
+    .tail { position:absolute; left:0; top:0; }
+  </style>
+  <div id="root" data-composition-id="bubbles" data-width="1080" data-height="1920" data-layout-allow-overlap>
+    <div id="b1" class="clip grp" data-start="0.22" data-duration="3.57">
+      <div id="b1-in" class="pop" style="transform-origin:540px 1560px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M506,1500 L540,1340 L574,1500" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:360px;font-size:56px">Last cupcake. I'm licking it. Now it's mine.</div>
+      </div>
+    </div>
+    <div id="b2" class="clip grp" data-start="4.02" data-duration="2.67">
+      <div id="b2-in" class="pop" style="transform-origin:540px 1560px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M506,1500 L540,1340 L574,1500" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:360px;font-size:60px">Bruv. That's grim.</div>
+      </div>
+    </div>
+    <div id="b3" class="clip grp" data-start="7.42" data-duration="2.11">
+      <div id="b3-in" class="pop" style="transform-origin:540px 1560px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M506,1500 L540,1340 L574,1500" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:360px;font-size:58px">Rules of the office, mate.</div>
+      </div>
+    </div>
+    <div id="b4" class="clip grp" data-start="10.92" data-duration="3.62">
+      <div id="b4-in" class="pop" style="transform-origin:540px 1560px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M506,1500 L540,1340 L574,1500" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:360px;font-size:52px">That one... was Penny's.</div>
+      </div>
+    </div>
+    <div id="b5" class="clip grp" data-start="14.56" data-duration="1.49">
+      <div id="b5-in" class="pop" style="transform-origin:540px 1560px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M506,1500 L540,1340 L574,1500" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:360px;font-size:64px">Was?</div>
+      </div>
+    </div>
+    <div id="b6" class="clip grp" data-start="17.32" data-duration="2.26">
+      <div id="b6-in" class="pop" style="transform-origin:540px 1560px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M506,1500 L540,1340 L574,1500" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:360px;font-size:56px">Mm. I licked it this morning.</div>
+      </div>
+    </div>
+    <div id="b7" class="clip grp" data-start="20.92" data-duration="1.48">
+      <div id="b7-in" class="pop" style="transform-origin:540px 1560px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M506,1500 L540,1340 L574,1500" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:360px;font-size:60px">WHY would you—</div>
+      </div>
+    </div>
+    <div id="b8" class="clip grp" data-start="24.52" data-duration="1.66">
+      <div id="b8-in" class="pop" style="transform-origin:540px 1560px">
+        <svg class="tail" width="1080" height="1920" viewBox="0 0 1080 1920"><path d="M506,1500 L540,1340 L574,1500" fill="#fff" stroke="#1B1B1E" stroke-width="5" stroke-linejoin="round"/></svg>
+        <div class="bub" style="left:110px;width:860px;bottom:360px;font-size:60px">Rules of the office.</div>
+      </div>
+    </div>
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#b1-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},0.22);
+    tl.to("#b1-in",{opacity:0,duration:0.1,ease:"power2.in"},3.69);
+    tl.fromTo("#b2-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},4.02);
+    tl.to("#b2-in",{opacity:0,duration:0.1,ease:"power2.in"},6.59);
+    tl.fromTo("#b3-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},7.42);
+    tl.to("#b3-in",{opacity:0,duration:0.1,ease:"power2.in"},9.43);
+    tl.fromTo("#b4-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},10.92);
+    tl.to("#b4-in",{opacity:0,duration:0.1,ease:"power2.in"},14.44);
+    tl.fromTo("#b5-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},14.56);
+    tl.to("#b5-in",{opacity:0,duration:0.1,ease:"power2.in"},15.95);
+    tl.fromTo("#b6-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},17.32);
+    tl.to("#b6-in",{opacity:0,duration:0.1,ease:"power2.in"},19.48);
+    tl.fromTo("#b7-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},20.92);
+    tl.to("#b7-in",{opacity:0,duration:0.1,ease:"power2.in"},22.3);
+    tl.fromTo("#b8-in",{scale:0.6,opacity:0},{scale:1,opacity:1,duration:0.16,ease:"back.out(2.4)"},24.52);
+    tl.to("#b8-in",{opacity:0,duration:0.1,ease:"power2.in"},26.08);
+    window.__timelines["bubbles"] = tl;
+  </script>
+</template>
