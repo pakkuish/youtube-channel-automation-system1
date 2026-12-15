@@ -28,7 +28,7 @@
 5. `[LOCK], proud dignified face with eyes closed and chin raised, paws on his hips, empty office with nobody else in the room, close-up, [STYLE]`
 6. `Mr. Shellby, an elderly completely bald tortoise with a smooth green scaly head and no hair at all, round wire spectacles, a brown tweed jacket over a brown waistcoat, white shirt and dark-red tie, alone in the shot, holding out one empty plain white plate with both hands, hopeful polite face, empty office with nobody else in the room, medium shot, [STYLE]`
 7. `[LOCK], surprised face, eyebrows raised high, mouth in a small round O, paws empty, empty office with nobody else in the room, close-up, [STYLE]`
-8. `Ziggy, a small hyperactive orange squirrel with a huge fluffy tail and spiky tufted hair, wearing a purple zip-up hoodie over a white T-shirt, black headphones around his neck, olive cargo shorts and plain purple-and-white high-top sneakers with no logos, alone in the shot, sheepish embarrassed grin, holding one empty plain white plate in one paw and rubbing the back of his head with the other, empty office with nobody else in the room, medium shot, [STYLE]`
+8. `Ziggy, a small hyperactive orange squirrel with a huge fluffy tail and spiky tufted hair, wearing a purple zip-up hoodie over a white T-shirt, black headphones around his neck, olive cargo shorts and plain purple-and-white high-top sneakers with no logos, alone in the shot, sheepish embarrassed grin, holding exactly one empty plain white plate in his left paw, his right paw scratching the back of his head, only one single plate in the whole image, empty office with nobody else in the room, medium shot, [STYLE]`
 
 ## 6. Voice-over Script
 ```
