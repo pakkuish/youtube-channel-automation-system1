@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[proud] Cheesecake. Six perfect slices. Watch.",
+    "file": "/home/user/yt-studio/voices/EP050/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 2.86
+  },
+  {
+    "n": 2,
+    "start": 4.1,
+    "speaker": "PANKO",
+    "text": "[horrified] ...It smeared.",
+    "file": "/home/user/yt-studio/voices/EP050/lines/02-panko.mp3",
+    "placed": 4.1,
+    "dur": 1.25
+  },
+  {
+    "n": 3,
+    "start": 7.7,
+    "speaker": "ZIGGY",
+    "text": "[knowing] Hot knife, bruv. Dip it in water.",
+    "file": "/home/user/yt-studio/voices/EP050/lines/03-ziggy.mp3",
+    "placed": 7.7,
+    "dur": 2.69
+  },
+  {
+    "n": 4,
+    "start": 10.9,
+    "speaker": "PANKO",
+    "text": "[frustrated] Now it's crumbs.",
+    "file": "/home/user/yt-studio/voices/EP050/lines/04-panko.mp3",
+    "placed": 10.9,
+    "dur": 1.35
+  },
+  {
+    "n": 5,
+    "start": 14.1,
+    "speaker": "PENNY",
+    "text": "[smug] Use string. Professionals do.",
+    "file": "/home/user/yt-studio/voices/EP050/lines/05-penny.mp3",
+    "placed": 14.1,
+    "dur": 1.99
+  },
+  {
+    "n": 6,
+    "start": 17.1,
+    "speaker": "PANKO",
+    "text": "[despairing] It's a crime scene.",
+    "file": "/home/user/yt-studio/voices/EP050/lines/06-panko.mp3",
+    "placed": 17.1,
+    "dur": 1.38
+  },
+  {
+    "n": 7,
+    "start": 21.3,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly] Or... just... spoons.",
+    "file": "/home/user/yt-studio/voices/EP050/lines/07-shellby.mp3",
+    "placed": 21.3,
+    "dur": 2.95
+  },
+  {
+    "n": 8,
+    "start": 24.8,
+    "speaker": "MR. SHELLBY",
+    "text": "[very slowly, content] Mm. Crime... solved.",
+    "file": "/home/user/yt-studio/voices/EP050/lines/08-shellby.mp3",
+    "placed": 24.8,
+    "dur": 3.47
+  }
+]
