@@ -21,7 +21,7 @@
 
 ## 4. Image Prompts
 `[LOCK]` = the CHARACTER LOCK. `[STYLE]` = the style string. Negative on every prompt: no text, no logos, no humans, no clocks.
-1. `[LOCK], proud beaming face, holding up one whole golden-brown loaf of banana bread with a cracked top on both paws, empty office with nobody else in the room, medium shot, [STYLE]`
+1. `[LOCK], proud beaming face, holding up on both paws one whole rectangular dark-brown banana bread loaf (baked in a loaf-tin shape, moist and dense, with a long crack along the top and one halved banana baked on top), clearly banana bread and not a crusty white bread loaf, empty office with nobody else in the room, medium shot, [STYLE]`
 2. `Ziggy, a small hyperactive orange squirrel with a huge fluffy tail and spiky tufted hair, wearing a purple zip-up hoodie over a white T-shirt, black headphones around his neck, olive cargo shorts and plain purple-and-white high-top sneakers with no logos, alone in the shot, suspicious narrowed eyes, leaning back with both paws raised in refusal, empty office with nobody else in the room, medium shot, [STYLE]`
 3. `Penny, a red panda office worker with russet fur and a striped tail, wearing a mustard-yellow blazer, a navy skirt and a lanyard with a plain blank ID badge, alone in the shot, polite flat bored face, one paw raised palm-out to say no thanks, empty office with nobody else in the room, medium shot, [STYLE]`
 4. `[LOCK], offended huffy face, arms folded tightly, paws empty, empty office with nobody else in the room, close-up, [STYLE]`
