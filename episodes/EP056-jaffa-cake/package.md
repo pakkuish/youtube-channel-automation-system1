@@ -61,3 +61,4 @@ Hashtags: #PankoToons #shorts #jaffacake #cakeorbiscuit #officehumor
 > QC 2026-12-16: s1 (seed 1001) drew the jaffa cake as a tall stacked tower → prompts now stress a single very flat disc; s1 redrawn with seed 2501.
 
 > QC 2026-12-16 (2): s1 seed 2501 showed an orange top with no chocolate → prompt now puts the chocolate top facing the camera; redraw with seed 2601 (last try, then accept the best).
+> QC 2026-12-16 (3): s1 seed 2601 PASSED (flat disc, sponge/orange/chocolate). s1–s5 passed.
