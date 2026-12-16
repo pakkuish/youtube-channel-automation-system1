@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[determined] Custard cream. Ten-second dunk.",
+    "file": "/home/user/yt-studio/voices/EP057/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 2.41
+  },
+  {
+    "n": 2,
+    "start": 4.1,
+    "speaker": "ZIGGY",
+    "text": "[excited] Bruv, nobody survives ten!",
+    "file": "/home/user/yt-studio/voices/EP057/lines/02-ziggy.mp3",
+    "placed": 4.1,
+    "dur": 1.98
+  },
+  {
+    "n": 3,
+    "start": 7.5,
+    "speaker": "PENNY",
+    "text": "[worried] It'll break. They always break.",
+    "file": "/home/user/yt-studio/voices/EP057/lines/03-penny.mp3",
+    "placed": 7.5,
+    "dur": 2.0
+  },
+  {
+    "n": 4,
+    "start": 10.7,
+    "speaker": "MR. SHELLBY",
+    "text": "[slowly, calm] Patience... young man.",
+    "file": "/home/user/yt-studio/voices/EP057/lines/04-shellby.mp3",
+    "placed": 10.7,
+    "dur": 2.39
+  },
+  {
+    "n": 5,
+    "start": 13.9,
+    "speaker": "PANKO",
+    "text": "[tense, whispering] Steady... nine...",
+    "file": "/home/user/yt-studio/voices/EP057/lines/05-panko.mp3",
+    "placed": 13.9,
+    "dur": 2.37
+  },
+  {
+    "n": 6,
+    "start": 17.9,
+    "speaker": "PANKO",
+    "text": "[horrified] No. NO!",
+    "file": "/home/user/yt-studio/voices/EP057/lines/06-panko.mp3",
+    "placed": 17.9,
+    "dur": 2.12
+  },
+  {
+    "n": 7,
+    "start": 21.5,
+    "speaker": "PENNY",
+    "text": "[off-screen, flat] Told you.",
+    "file": "/home/user/yt-studio/voices/EP057/lines/07-penny.mp3",
+    "placed": 21.5,
+    "dur": 0.58
+  },
+  {
+    "n": 8,
+    "start": 24.7,
+    "speaker": "ZIGGY",
+    "text": "[cheeky] Good news. Now it's custard tea.",
+    "file": "/home/user/yt-studio/voices/EP057/lines/08-ziggy.mp3",
+    "placed": 24.7,
+    "dur": 2.44
+  }
+]
