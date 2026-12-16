@@ -62,3 +62,4 @@ Hashtags: #PankoToons #shorts #jaffacake #cakeorbiscuit #officehumor
 
 > QC 2026-12-16 (2): s1 seed 2501 showed an orange top with no chocolate → prompt now puts the chocolate top facing the camera; redraw with seed 2601 (last try, then accept the best).
 > QC 2026-12-16 (3): s1 seed 2601 PASSED (flat disc, sponge/orange/chocolate). s1–s5 passed.
+> QC 2026-12-16: s1–s8 passed. Edit: music sleepy-cat; flat s1/s5/s6/s7, cam25 s2/s3/s4/s8; NEXT MORNING badge + CLONK! on s7. Final 29.6 s, −14.3 LUFS. Thumbnail Ziggy s3 "BISCUIT, BRUV!". Upload trig_01Pq2RYsz3Xdj79HbJ6k1AgY on 29 Jan; live 3 Feb 14:30Z.
