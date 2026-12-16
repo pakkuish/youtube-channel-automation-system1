@@ -106,3 +106,22 @@ Channel: @pankotoons confirmed, 0 subscribers. Read: the test audience YouTube g
 
 ## Owner decision (2026-12-15): organic growth only
 The owner does not want the channel shared from personal accounts or groups. Growth must come from YouTube's own recommendations (Shorts feed, search, suggested). Do not suggest manual sharing again. Levers to use instead: hook strength in the first 1–2 s, completion/loop rate, title and thumbnail CTR, search-friendly titles and tags, posting consistency, and topic choice driven by Analytics.
+
+## Week-1 analytics (pulled 2026-12-16 15:05 UTC) — DONE; next pull Wed 2026-12-23
+Channel: 15 views total, 0 subscribers, 7 Shorts live (10–16 Dec, 14:30 UTC).
+| Live | Video | Views (public) | Analytics views | Avg viewed | Engaged | Likes |
+|---|---|---|---|---|---|---|
+| 10 Dec | Lasagna | 7 | 5 | 85.9% | 3 | 2 (+1 comment) |
+| 11 Dec | Fridge diet | 3 | 1 | 15.1% | 1 | 0 |
+| 12 Dec | Printer | 6 | 4 | (not yet reported) | 0 | 0 |
+| 13 Dec | Biscuit | 0 | 0 | – | – | 1 |
+| 14 Dec | Yoghurt | 0 | 0 | – | – | 0 |
+| 15 Dec | Secret Santa | 0 | 0 | – | – | 0 |
+| 16 Dec | Noodles | 0 | 0 | – | – | 0 |
+Findings:
+- Far too little data to compare episode types (largest sample: 5 views). No content changes are justified by these numbers yet.
+- The one usable signal is good: viewers of the lasagna episode watched 86% of it on average.
+- The real problem is reach: the four newest Shorts have had zero views, so YouTube is not yet showing them in the Shorts feed. That is a distribution problem, not (yet) a content one.
+Decision rule for the 23 Dec pull:
+- If the 13–19 Dec Shorts still average under 10 views each, test two changes one at a time (each for one week): (1) upload as public at the slot time instead of private-then-scheduled (unproven hypothesis — test, don't assume); (2) move the slot to 23:00 UTC as planned in the time-slot test.
+- Keep the content formula unchanged until a video has 100+ views to judge it on.
