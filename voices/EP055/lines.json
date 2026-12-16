@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[grumpy] Hot cross bun. Shame about the raisins.",
+    "file": "/home/user/yt-studio/voices/EP055/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 3.15
+  },
+  {
+    "n": 2,
+    "start": 4.1,
+    "speaker": "ZIGGY",
+    "text": "[baffled] Bruv. Are you excavating it?",
+    "file": "/home/user/yt-studio/voices/EP055/lines/02-ziggy.mp3",
+    "placed": 4.1,
+    "dur": 1.66
+  },
+  {
+    "n": 3,
+    "start": 7.7,
+    "speaker": "MR. SHELLBY",
+    "text": "[slowly, disapproving] In my day... we ate the raisins.",
+    "file": "/home/user/yt-studio/voices/EP055/lines/03-shellby.mp3",
+    "placed": 7.7,
+    "dur": 2.76
+  },
+  {
+    "n": 4,
+    "start": 10.9,
+    "speaker": "PANKO",
+    "text": "[proud] Raisin-free. Perfection.",
+    "file": "/home/user/yt-studio/voices/EP055/lines/04-panko.mp3",
+    "placed": 10.9,
+    "dur": 2.16
+  },
+  {
+    "n": 5,
+    "start": 14.1,
+    "speaker": "PENNY",
+    "text": "[amazed] Panko. Is that a plate of raisins?",
+    "file": "/home/user/yt-studio/voices/EP055/lines/05-penny.mp3",
+    "placed": 14.1,
+    "dur": 2.64
+  },
+  {
+    "n": 6,
+    "start": 17.1,
+    "speaker": "PANKO",
+    "text": "[casual] Yeah. Going in the bin.",
+    "file": "/home/user/yt-studio/voices/EP055/lines/06-panko.mp3",
+    "placed": 17.1,
+    "dur": 1.38
+  },
+  {
+    "n": 7,
+    "start": 21.3,
+    "speaker": "PENNY",
+    "text": "[horrified, then delighted] Bin?! I only eat the raisins!",
+    "file": "/home/user/yt-studio/voices/EP055/lines/07-penny.mp3",
+    "placed": 21.3,
+    "dur": 2.66
+  },
+  {
+    "n": 8,
+    "start": 24.8,
+    "speaker": "PENNY",
+    "text": "[happy] Same time tomorrow, partner?",
+    "file": "/home/user/yt-studio/voices/EP055/lines/08-penny.mp3",
+    "placed": 24.8,
+    "dur": 1.29
+  }
+]
