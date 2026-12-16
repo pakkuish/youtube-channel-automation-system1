@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[delighted] Extra-chewy toffee. Worth it.",
+    "file": "/home/user/yt-studio/voices/EP052/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 2.68
+  },
+  {
+    "n": 2,
+    "start": 4.1,
+    "speaker": "PENNY",
+    "text": "[businesslike] Quick vote. Cancel Friday cake?",
+    "file": "/home/user/yt-studio/voices/EP052/lines/02-penny.mp3",
+    "placed": 4.1,
+    "dur": 1.87
+  },
+  {
+    "n": 3,
+    "start": 7.7,
+    "speaker": "ZIGGY",
+    "text": "[puzzled] Panko's waving. Is that a yes?",
+    "file": "/home/user/yt-studio/voices/EP052/lines/03-ziggy.mp3",
+    "placed": 7.7,
+    "dur": 2.62
+  },
+  {
+    "n": 4,
+    "start": 10.9,
+    "speaker": "ZIGGY",
+    "text": "[careless] I'm easy. Cake's overrated.",
+    "file": "/home/user/yt-studio/voices/EP052/lines/04-ziggy.mp3",
+    "placed": 10.9,
+    "dur": 2.43
+  },
+  {
+    "n": 5,
+    "start": 14.1,
+    "speaker": "PENNY",
+    "text": "[flat] Panko? Any objections?",
+    "file": "/home/user/yt-studio/voices/EP052/lines/05-penny.mp3",
+    "placed": 14.1,
+    "dur": 2.21
+  },
+  {
+    "n": 6,
+    "start": 17.1,
+    "speaker": "MR. SHELLBY",
+    "text": "[slowly, wisely] Silence... means yes.",
+    "file": "/home/user/yt-studio/voices/EP052/lines/06-shellby.mp3",
+    "placed": 17.1,
+    "dur": 2.38
+  },
+  {
+    "n": 7,
+    "start": 21.3,
+    "speaker": "PENNY",
+    "text": "[satisfied] Unanimous. Cake's cancelled.",
+    "file": "/home/user/yt-studio/voices/EP052/lines/07-penny.mp3",
+    "placed": 21.3,
+    "dur": 1.97
+  },
+  {
+    "n": 8,
+    "start": 24.8,
+    "speaker": "PANKO",
+    "text": "[furious] I OBJECT!",
+    "file": "/home/user/yt-studio/voices/EP052/lines/08-panko.mp3",
+    "placed": 24.8,
+    "dur": 1.39
+  }
+]
