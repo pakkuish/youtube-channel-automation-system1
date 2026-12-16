@@ -21,7 +21,7 @@
 
 ## 4. Image Prompts
 `[LOCK]` = the CHARACTER LOCK. `[STYLE]` = the style string. Negative on every prompt: no text, no logos, no humans, no clocks, no packaging.
-1. `[LOCK], big happy grin, holding up one small round very flat jaffa cake (a single thin flat disc, much wider than it is tall, not stacked, not a tower: a thin pale golden sponge base, a thin disc of orange jelly in the middle, covered on top with a thin layer of shiny dark chocolate) between two fingers, empty office with nobody else in the room, medium shot, [STYLE]`
+1. `[LOCK], big happy grin, holding up one small round very flat jaffa cake with its shiny dark chocolate top facing the camera (a single thin flat disc, much wider than it is tall, not stacked, not a tower: a thin pale golden sponge base, a thin disc of orange jelly in the middle, covered on top with a thin layer of shiny dark chocolate) between two fingers, empty office with nobody else in the room, medium shot, [STYLE]`
 2. `Penny, a red panda office worker with russet fur and a striped tail, wearing a mustard-yellow blazer, a navy skirt and a lanyard with a plain blank ID badge, alone in the shot, paws on hips, paws empty, outraged offended face, eyebrows raised, empty office with nobody else in the room, medium shot, [STYLE]`
 3. `Ziggy, a small hyperactive orange squirrel with a huge fluffy tail and spiky tufted hair, wearing a purple zip-up hoodie over a white T-shirt, black headphones around his neck, olive cargo shorts and plain purple-and-white high-top sneakers with no logos, alone in the shot, paws empty, one finger raised as if making a point, arguing face, empty office with nobody else in the room, medium shot, [STYLE]`
 4. `Mr. Shellby, an elderly completely bald tortoise with a smooth green scaly head and no hair at all, round wire spectacles, a brown tweed jacket over a brown waistcoat, white shirt and dark-red tie, alone in the shot, paws empty, eyes half closed, calm wise face, empty office with nobody else in the room, medium shot, [STYLE]`
@@ -59,3 +59,5 @@ Tags: pankotoons, panko, panko panda, jaffa cake, jaffa cakes, cake or biscuit, 
 Hashtags: #PankoToons #shorts #jaffacake #cakeorbiscuit #officehumor
 
 > QC 2026-12-16: s1 (seed 1001) drew the jaffa cake as a tall stacked tower → prompts now stress a single very flat disc; s1 redrawn with seed 2501.
+
+> QC 2026-12-16 (2): s1 seed 2501 showed an orange top with no chocolate → prompt now puts the chocolate top facing the camera; redraw with seed 2601 (last try, then accept the best).
