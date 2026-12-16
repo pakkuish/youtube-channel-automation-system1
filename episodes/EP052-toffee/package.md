@@ -57,3 +57,5 @@ Would YOU have objected in time? 👇
 ## 9. Hashtags & Keywords
 Tags: pankotoons, panko, panko panda, toffee, chewy toffee, sticky toffee, office vote, friday cake, office snacks, relatable work comedy, office humor animation, funny panda, animated comedy short, british office humour
 Hashtags: #PankoToons #shorts #toffee #officevote #officehumor
+
+<!-- QC 2026-12-16 11:05Z: s3/s5 second tries (seeds 2403/2405) accepted — cheeks only mildly puffed, lips pressed; ADD a big "MMPH!" word over s3 and s5 in the edit. s7 clipboard blank: pass. -->
