@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[happy] Bakewell tart. Cherry goes last.",
+    "file": "/home/user/yt-studio/voices/EP058/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 2.51
+  },
+  {
+    "n": 2,
+    "start": 4.1,
+    "speaker": "ZIGGY",
+    "text": "[shocked] Bruv! That's the best bit!",
+    "file": "/home/user/yt-studio/voices/EP058/lines/02-ziggy.mp3",
+    "placed": 4.1,
+    "dur": 1.76
+  },
+  {
+    "n": 3,
+    "start": 7.5,
+    "speaker": "PANKO",
+    "text": "[smug, quiet] Exactly. You save the best.",
+    "file": "/home/user/yt-studio/voices/EP058/lines/03-panko.mp3",
+    "placed": 7.5,
+    "dur": 2.25
+  },
+  {
+    "n": 4,
+    "start": 10.9,
+    "speaker": "PENNY",
+    "text": "[impressed] Delayed gratification. Respect.",
+    "file": "/home/user/yt-studio/voices/EP058/lines/04-penny.mp3",
+    "placed": 10.9,
+    "dur": 2.51
+  },
+  {
+    "n": 5,
+    "start": 14.1,
+    "speaker": "PANKO",
+    "text": "[off-screen, dreamy] And now... the moment.",
+    "file": "/home/user/yt-studio/voices/EP058/lines/05-panko.mp3",
+    "placed": 14.1,
+    "dur": 1.99
+  },
+  {
+    "n": 6,
+    "start": 17.5,
+    "speaker": "PANKO",
+    "text": "[cheerful] Brb. Kettle.",
+    "file": "/home/user/yt-studio/voices/EP058/lines/06-panko.mp3",
+    "placed": 17.5,
+    "dur": 1.07
+  },
+  {
+    "n": 7,
+    "start": 20.9,
+    "speaker": "PANKO",
+    "text": "[horrified] Where's my cherry?!",
+    "file": "/home/user/yt-studio/voices/EP058/lines/07-panko.mp3",
+    "placed": 20.9,
+    "dur": 1.63
+  },
+  {
+    "n": 8,
+    "start": 24.3,
+    "speaker": "MR. SHELLBY",
+    "text": "[slowly, content] Mm. Someone left a cherry out. Lovely.",
+    "file": "/home/user/yt-studio/voices/EP058/lines/08-shellby.mp3",
+    "placed": 24.3,
+    "dur": 2.71
+  }
+]
