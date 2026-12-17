@@ -21,7 +21,7 @@
 
 ## 4. Image Prompts
 `[LOCK]` = the CHARACTER LOCK. `[STYLE]` = the style string. Negative on every prompt: no text, no logos, no humans, no clocks, no packaging, no labels.
-1. `[LOCK], proud beaming smile, holding up one whole round Victoria sponge cake (two thick golden sponge layers with a thin layer of red raspberry jam and white cream in between, top dusted with white icing sugar) on a small plain white plate, empty office with nobody else in the room, medium shot, [STYLE]`
+1. `[LOCK], proud beaming smile, holding up one WHOLE uncut ROUND circular Victoria sponge cake, seen slightly from above so its circular top is visible, not a slice, not square (two thick golden sponge layers with a thin layer of red raspberry jam and white cream in between, top dusted with white icing sugar) on a small plain white plate, empty office with nobody else in the room, medium shot, [STYLE]`
 2. `close-up of one round Victoria sponge cake on a small plain white plate on a wooden office desk, the top of the golden sponge has sunk into a deep bowl-shaped crater in the middle while the edges stay high, dusted with white icing sugar, no characters, no people, empty office, [STYLE]`
 3. `Penny, a red panda office worker with russet fur and a striped tail, wearing a mustard-yellow blazer, a navy skirt and a lanyard with a plain blank ID badge, alone in the shot, arms crossed, one eyebrow raised, unimpressed face, paws empty, empty office with nobody else in the room, medium shot, [STYLE]`
 4. `[LOCK], sad disappointed face, ears drooping, shoulders slumped, paws empty, empty office with nobody else in the room, close-up, [STYLE]`
