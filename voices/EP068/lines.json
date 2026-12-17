@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[confident] Custard slice. Zero mess. Watch.",
+    "file": "/home/user/yt-studio/voices/EP068/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 2.66
+  },
+  {
+    "n": 2,
+    "start": 3.7,
+    "speaker": "ZIGGY",
+    "text": "[smirking] No chance, bruv.",
+    "file": "/home/user/yt-studio/voices/EP068/lines/02-ziggy.mp3",
+    "placed": 3.7,
+    "dur": 1.52
+  },
+  {
+    "n": 3,
+    "start": 7.1,
+    "speaker": "PENNY",
+    "text": "[strict] Clean desk, or it doesn't count.",
+    "file": "/home/user/yt-studio/voices/EP068/lines/03-penny.mp3",
+    "placed": 7.1,
+    "dur": 1.86
+  },
+  {
+    "n": 4,
+    "start": 10.7,
+    "speaker": "PANKO",
+    "text": "[off-screen, proud] Not. One. Crumb.",
+    "file": "/home/user/yt-studio/voices/EP068/lines/04-panko.mp3",
+    "placed": 10.7,
+    "dur": 2.07
+  },
+  {
+    "n": 5,
+    "start": 14.1,
+    "speaker": "MR. SHELLBY",
+    "text": "[impressed] Remarkable, dear boy.",
+    "file": "/home/user/yt-studio/voices/EP068/lines/05-shellby.mp3",
+    "placed": 14.1,
+    "dur": 1.47
+  },
+  {
+    "n": 6,
+    "start": 17.7,
+    "speaker": "PENNY",
+    "text": "[squinting] Panko... your face.",
+    "file": "/home/user/yt-studio/voices/EP068/lines/06-penny.mp3",
+    "placed": 17.7,
+    "dur": 2.2
+  },
+  {
+    "n": 7,
+    "start": 21.3,
+    "speaker": "PANKO",
+    "text": "[oblivious] What about it?",
+    "file": "/home/user/yt-studio/voices/EP068/lines/07-panko.mp3",
+    "placed": 21.3,
+    "dur": 0.65
+  },
+  {
+    "n": 8,
+    "start": 25.1,
+    "speaker": "ZIGGY",
+    "text": "[crying with laughter] Bruv. You ARE the mess.",
+    "file": "/home/user/yt-studio/voices/EP068/lines/08-ziggy.mp3",
+    "placed": 25.1,
+    "dur": 3.24
+  }
+]
