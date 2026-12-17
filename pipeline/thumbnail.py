@@ -42,7 +42,7 @@ def ham(a, b):
 
 
 def cutout(src: pathlib.Path) -> Image.Image:
-    out = ROOT / "thumbnails" / "cache" / (src.stem + f"-{src.parent.parent.name}-cut.png")
+    out = ROOT / "thumbnails" / "cache" / (src.stem + f"-{src.parent.parent.name}-{src.parent.name}-cut.png")
     out.parent.mkdir(parents=True, exist_ok=True)
     if not out.exists():
         subprocess.run(HF + ["remove-background", str(src.resolve()), "-o", str(out)], check=True,
