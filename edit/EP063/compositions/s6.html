@@ -1,0 +1,23 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} .badge{font-family:'Archivo Black';font-size:62px;color:#fff;background:#D7263D;border:8px solid #1B1B1E;border-radius:24px;padding:10px 34px;white-space:nowrap;}
+  </style>
+  <div id="root" data-composition-id="s6" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s6-cam" class="cam"><img id="s6-img" class="bg" src="assets/img/scene-06.jpg" alt=""></div>
+    <div id="s6-w1" class="clip" data-start="2.5" data-duration="1.1" style="position:absolute;left:300px;top:1640px"><div id="s6-w1-in" class="sfx" style="font-size:140px;">CHOP!</div></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s6-cam",{scale:1.14,transformOrigin:"50% 35%"},{scale:1.0,duration:3.6,ease:"power2.out"},0);
+    tl.fromTo("#s6-cam",{x:0,y:0},{x:0,y:0,keyframes:[{x:-14,y:7,duration:0.035},{x:12,y:-5,duration:0.035},{x:-7,y:3,duration:0.035},{x:0,y:0,duration:0.035}]},2.5);
+    tl.fromTo("#s6-w1-in",{scale:2.2,opacity:0,rotation:0},{scale:1,opacity:1,rotation:6,duration:0.16,ease:"back.out(2.4)"},2.5);
+    tl.to("#s6-w1-in",{opacity:0,duration:0.12},3.48);
+    window.__timelines["s6"] = tl;
+  </script>
+</template>

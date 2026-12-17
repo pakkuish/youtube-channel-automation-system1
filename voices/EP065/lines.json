@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[proud] Healthy era starts now.",
+    "file": "/home/user/yt-studio/voices/EP065/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 1.86
+  },
+  {
+    "n": 2,
+    "start": 3.7,
+    "speaker": "ZIGGY",
+    "text": "[cheeky] Enjoy your bird food, bruv.",
+    "file": "/home/user/yt-studio/voices/EP065/lines/02-ziggy.mp3",
+    "placed": 3.7,
+    "dur": 1.77
+  },
+  {
+    "n": 3,
+    "start": 7.1,
+    "speaker": "PANKO",
+    "text": "[straining, chewing] It's... so... chewy.",
+    "file": "/home/user/yt-studio/voices/EP065/lines/03-panko.mp3",
+    "placed": 7.1,
+    "dur": 3.5
+  },
+  {
+    "n": 4,
+    "start": 10.7,
+    "speaker": "PENNY",
+    "text": "[off-screen, flat] That's got more sugar than his doughnut.",
+    "file": "/home/user/yt-studio/voices/EP065/lines/04-penny.mp3",
+    "placed": 10.75,
+    "dur": 1.81
+  },
+  {
+    "n": 5,
+    "start": 14.1,
+    "speaker": "PANKO",
+    "text": "[shocked] It's HEALTHY!",
+    "file": "/home/user/yt-studio/voices/EP065/lines/05-panko.mp3",
+    "placed": 14.1,
+    "dur": 1.03
+  },
+  {
+    "n": 6,
+    "start": 17.7,
+    "speaker": "PENNY",
+    "text": "[matter-of-fact] Honey, syrup, chocolate chips.",
+    "file": "/home/user/yt-studio/voices/EP065/lines/06-penny.mp3",
+    "placed": 17.7,
+    "dur": 1.96
+  },
+  {
+    "n": 7,
+    "start": 21.3,
+    "speaker": "PANKO",
+    "text": "[pleading] ...Half each?",
+    "file": "/home/user/yt-studio/voices/EP065/lines/07-panko.mp3",
+    "placed": 21.3,
+    "dur": 0.75
+  },
+  {
+    "n": 8,
+    "start": 25.1,
+    "speaker": "ZIGGY",
+    "text": "[smug] Nah.",
+    "file": "/home/user/yt-studio/voices/EP065/lines/08-ziggy.mp3",
+    "placed": 25.1,
+    "dur": 0.53
+  }
+]
