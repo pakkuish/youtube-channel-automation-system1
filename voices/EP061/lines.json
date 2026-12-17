@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[shocked] You've never had a pork pie?!",
+    "file": "/home/user/yt-studio/voices/EP061/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 1.89
+  },
+  {
+    "n": 2,
+    "start": 3.9,
+    "speaker": "ZIGGY",
+    "text": "[suspicious] Meat in pastry? Sus.",
+    "file": "/home/user/yt-studio/voices/EP061/lines/02-ziggy.mp3",
+    "placed": 3.9,
+    "dur": 2.79
+  },
+  {
+    "n": 3,
+    "start": 7.5,
+    "speaker": "PANKO",
+    "text": "[off-screen, dreamy] Golden crust. Proper meat. And the jelly!",
+    "file": "/home/user/yt-studio/voices/EP061/lines/03-panko.mp3",
+    "placed": 7.5,
+    "dur": 3.86
+  },
+  {
+    "n": 4,
+    "start": 11.7,
+    "speaker": "ZIGGY",
+    "text": "[grossed out] Jelly?! Nah, bruv.",
+    "file": "/home/user/yt-studio/voices/EP061/lines/04-ziggy.mp3",
+    "placed": 11.7,
+    "dur": 2.42
+  },
+  {
+    "n": 5,
+    "start": 14.9,
+    "speaker": "PANKO",
+    "text": "[pleading] One bite. Trust me.",
+    "file": "/home/user/yt-studio/voices/EP061/lines/05-panko.mp3",
+    "placed": 14.9,
+    "dur": 1.7
+  },
+  {
+    "n": 6,
+    "start": 18.3,
+    "speaker": "ZIGGY",
+    "text": "[mouth full, amazed] ...Oh my days.",
+    "file": "/home/user/yt-studio/voices/EP061/lines/06-ziggy.mp3",
+    "placed": 18.3,
+    "dur": 2.67
+  },
+  {
+    "n": 7,
+    "start": 21.9,
+    "speaker": "PANKO",
+    "text": "[polite] Right. My lunch back, please.",
+    "file": "/home/user/yt-studio/voices/EP061/lines/07-panko.mp3",
+    "placed": 21.9,
+    "dur": 1.7
+  },
+  {
+    "n": 8,
+    "start": 25.3,
+    "speaker": "ZIGGY",
+    "text": "[smug] Nah, bruv. It's mine now.",
+    "file": "/home/user/yt-studio/voices/EP061/lines/08-ziggy.mp3",
+    "placed": 25.3,
+    "dur": 1.79
+  }
+]
