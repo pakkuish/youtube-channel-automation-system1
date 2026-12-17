@@ -60,3 +60,4 @@ Hashtags: #PankoToons #shorts #custardcream #teatime #officehumor
 
 > QC 2026-12-16: s5 seed 1005 showed Panko licking the biscuit above the mug ("tongue poking out" was read as licking) → prompt now has the biscuit dipped inside the mug, mouth closed; redraw with seed 2505.
 > QC 2026-12-16 (2): s5 seed 2505 still showed eating, not dunking → shot simplified to a paw-only close-up of the dunk; redraw with seed 2605. s6–s8 passed.
+> QC 2026-12-17: s5 seed 2605 (paw close-up) PASSED; all 8 passed. Edit: music brainiac; flat s1/s5/s6/s7, cam25 s2/s3/s4/s8; 3…/6…/9… count on s5, SPLOSH! on s7. Final 29.6 s, −14.2 LUFS. Thumbnail Panko s1 (cropped above desk) "DON'T BREAK!". Upload trig_01AF6qpu6Jp71Y6W7XZ9SLYr on 30 Jan; live 4 Feb 14:30Z.

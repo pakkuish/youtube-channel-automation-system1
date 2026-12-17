@@ -1,0 +1,26 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} 
+  </style>
+  <div id="root" data-composition-id="s5" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s5-cam" class="cam"><img id="s5-img" class="bg" src="assets/img/scene-05.jpg" alt=""></div>
+    <div id="s5-w1" class="clip" data-start="0.4" data-duration="1.0" style="position:absolute;left:770px;top:560px"><div id="s5-w1-in" class="sfx" style="font-size:140px;">3…</div></div>
+    <div id="s5-w2" class="clip" data-start="1.4" data-duration="1.0" style="position:absolute;left:770px;top:560px"><div id="s5-w2-in" class="sfx" style="font-size:140px;">6…</div></div>
+    <div id="s5-w3" class="clip" data-start="2.4" data-duration="1.6" style="position:absolute;left:750px;top:560px"><div id="s5-w3-in" class="sfx" style="font-size:150px;">9…</div></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s5-cam",{scale:1.0,transformOrigin:"50% 70%"},{scale:1.18,duration:4.0,ease:"none"},0);
+    tl.fromTo("#s5-w1-in",{scale:2.2,opacity:0,rotation:-2},{scale:1,opacity:1,rotation:4,duration:0.16,ease:"back.out(2.4)"},0.4);
+    tl.to("#s5-w1-in",{opacity:0,duration:0.12},1.28);    tl.fromTo("#s5-w2-in",{scale:2.2,opacity:0,rotation:-10},{scale:1,opacity:1,rotation:-4,duration:0.16,ease:"back.out(2.4)"},1.4);
+    tl.to("#s5-w2-in",{opacity:0,duration:0.12},2.28);    tl.fromTo("#s5-w3-in",{scale:2.2,opacity:0,rotation:-1},{scale:1,opacity:1,rotation:5,duration:0.16,ease:"back.out(2.4)"},2.4);
+    tl.to("#s5-w3-in",{opacity:0,duration:0.12},3.88);
+    window.__timelines["s5"] = tl;
+  </script>
+</template>
