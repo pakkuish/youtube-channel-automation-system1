@@ -58,3 +58,4 @@ Do you save the best bite for last, or eat it first? 👇
 Tags: pankotoons, panko, panko panda, bakewell tart, cherry bakewell, save the best for last, best bite last, british baking, office snacks, relatable work comedy, office humor animation, funny panda, animated comedy short, british office humour
 Hashtags: #PankoToons #shorts #bakewelltart #cherry #officehumor
 > QC 2026-12-17: s1–s3 passed.
+> QC 2026-12-17: s4–s8 passed (Shellby has a walking stick, harmless). Edit: music vocal-percussions; flat s1/s3/s5/s7, cam25 s2/s4/s6/s8; THE BEST BIT badge s5, GONE. s7. Final 29.6 s, −14.2 LUFS. Thumbnail Ziggy s2 "BEST BIT, BRUV!". Upload trig_019Kh4eGf2h1nSGAzwJoD8uE on 31 Jan; live 5 Feb 14:30Z.
