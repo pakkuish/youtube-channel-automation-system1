@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[smug] Battenberg. Pink squares are mine.",
+    "file": "/home/user/yt-studio/voices/EP062/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 2.42
+  },
+  {
+    "n": 2,
+    "start": 3.9,
+    "speaker": "ZIGGY",
+    "text": "[outraged] Nah, bruv. Pink's mine.",
+    "file": "/home/user/yt-studio/voices/EP062/lines/02-ziggy.mp3",
+    "placed": 3.9,
+    "dur": 1.9
+  },
+  {
+    "n": 3,
+    "start": 7.3,
+    "speaker": "PANKO",
+    "text": "[determined] Fine. We split it. Square by square.",
+    "file": "/home/user/yt-studio/voices/EP062/lines/03-panko.mp3",
+    "placed": 7.3,
+    "dur": 3.3
+  },
+  {
+    "n": 4,
+    "start": 10.9,
+    "speaker": "PANKO",
+    "text": "[off-screen, concentrating] Pink... yellow... pink...",
+    "file": "/home/user/yt-studio/voices/EP062/lines/04-panko.mp3",
+    "placed": 10.9,
+    "dur": 3.1
+  },
+  {
+    "n": 5,
+    "start": 14.7,
+    "speaker": "ZIGGY",
+    "text": "[pleased] Perfectly fair.",
+    "file": "/home/user/yt-studio/voices/EP062/lines/05-ziggy.mp3",
+    "placed": 14.7,
+    "dur": 1.09
+  },
+  {
+    "n": 6,
+    "start": 18.1,
+    "speaker": "PANKO",
+    "text": "[puzzled] What about the marzipan?",
+    "file": "/home/user/yt-studio/voices/EP062/lines/06-panko.mp3",
+    "placed": 18.1,
+    "dur": 2.0
+  },
+  {
+    "n": 7,
+    "start": 21.7,
+    "speaker": "MR. SHELLBY",
+    "text": "[delighted] Oh, I'll have that.",
+    "file": "/home/user/yt-studio/voices/EP062/lines/07-shellby.mp3",
+    "placed": 21.7,
+    "dur": 0.97
+  },
+  {
+    "n": 8,
+    "start": 25.3,
+    "speaker": "MR. SHELLBY",
+    "text": "[mouth full, blissful] Best bit. Always has been.",
+    "file": "/home/user/yt-studio/voices/EP062/lines/08-shellby.mp3",
+    "placed": 25.3,
+    "dur": 1.65
+  }
+]
