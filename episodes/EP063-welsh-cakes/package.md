@@ -1,4 +1,4 @@
-# EP063 — Nobody Will Take the Last Welsh Cake 🏴󠁧󠁢󠁷󠁬󠁳󠁿
+# EP063 — Nobody Will Take the Last Welsh Cake 🍪
 > Niche: Panko's office food wars (docs/growth-strategy.md §0). Written by Claude under the owner's full delegation (2026-12-17). Slot: 2027-02-10 14:30 UTC (upload 2027-02-05).
 > **Trend/competitor note:** "nobody takes the last one" is one of the most shared British-politeness jokes, and it lands on any office audience. Twist type: "the politeness standoff" (everyone is too polite to take it, and splitting it only makes it worse), not used in EP001–EP062. Closing character: Penny (EP060 Panko, EP061 Ziggy, EP062 Mr. Shellby).
 
@@ -46,12 +46,12 @@
 Music: a light playful Mixkit bed, ducked under voices. SFX: pop (s1), ding (s2), ding (s3), ding (s4), crickets + "3 DAYS LATER" whoosh (s5), knife swish (s6), crickets (s7), rimshot (s8). "3 DAYS LATER" badge on s5; big "CHOP!" word on s6. Light leaks on s1, s6, s8.
 
 ## 8. Packaging
-1. **Nobody Will Take the Last Welsh Cake 🏴󠁧󠁢󠁷󠁬󠁳󠁿** (37)
+1. **Nobody Will Take the Last Welsh Cake 🍪** (37)
 2. The Last Welsh Cake Standoff (28)
 3. Too Polite to Take It (21)
 Thumbnail: Panko tempted (s1) or Ziggy polite (s2), "THE LAST ONE..." — never show the four quarters.
 **Description:**
-One Welsh cake left. Everyone's too polite to take it. Penny has a plan. 🏴󠁧󠁢󠁷󠁬󠁳󠁿🐼
+One Welsh cake left. Everyone's too polite to take it. Penny has a plan. 🍪🐼
 Would you take the last one? 👇
 
 ## 9. Hashtags & Keywords
