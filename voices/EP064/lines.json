@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[sly] Operation Friday Off.",
+    "file": "/home/user/yt-studio/voices/EP064/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 1.85
+  },
+  {
+    "n": 2,
+    "start": 3.7,
+    "speaker": "ZIGGY",
+    "text": "[suspicious] That's a bribe, bruv.",
+    "file": "/home/user/yt-studio/voices/EP064/lines/02-ziggy.mp3",
+    "placed": 3.7,
+    "dur": 1.39
+  },
+  {
+    "n": 3,
+    "start": 7.1,
+    "speaker": "PENNY",
+    "text": "[apologetic] Aw, sorry. I'm off sugar.",
+    "file": "/home/user/yt-studio/voices/EP064/lines/03-penny.mp3",
+    "placed": 7.1,
+    "dur": 1.88
+  },
+  {
+    "n": 4,
+    "start": 10.7,
+    "speaker": "PENNY",
+    "text": "[off-screen, cheerful] Mr. Shellby, want this?",
+    "file": "/home/user/yt-studio/voices/EP064/lines/04-penny.mp3",
+    "placed": 10.7,
+    "dur": 1.68
+  },
+  {
+    "n": 5,
+    "start": 14.1,
+    "speaker": "PANKO",
+    "text": "[panicked] No! That was my bribe!",
+    "file": "/home/user/yt-studio/voices/EP064/lines/05-panko.mp3",
+    "placed": 14.1,
+    "dur": 1.96
+  },
+  {
+    "n": 6,
+    "start": 17.7,
+    "speaker": "MR. SHELLBY",
+    "text": "[delighted] Ooh, millionaire's!",
+    "file": "/home/user/yt-studio/voices/EP064/lines/06-shellby.mp3",
+    "placed": 17.7,
+    "dur": 1.78
+  },
+  {
+    "n": 7,
+    "start": 21.3,
+    "speaker": "MR. SHELLBY",
+    "text": "[warm] I sign the holidays. Friday approved.",
+    "file": "/home/user/yt-studio/voices/EP064/lines/07-shellby.mp3",
+    "placed": 21.3,
+    "dur": 2.3
+  },
+  {
+    "n": 8,
+    "start": 25.1,
+    "speaker": "PANKO",
+    "text": "[smug] ...Totally meant that.",
+    "file": "/home/user/yt-studio/voices/EP064/lines/08-panko.mp3",
+    "placed": 25.1,
+    "dur": 1.08
+  }
+]
