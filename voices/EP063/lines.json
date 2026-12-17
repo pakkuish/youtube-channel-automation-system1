@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[tempted] One Welsh cake left...",
+    "file": "/home/user/yt-studio/voices/EP063/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 2.19
+  },
+  {
+    "n": 2,
+    "start": 3.7,
+    "speaker": "ZIGGY",
+    "text": "[fake casual] Nah, you have it, bruv.",
+    "file": "/home/user/yt-studio/voices/EP063/lines/02-ziggy.mp3",
+    "placed": 3.7,
+    "dur": 1.37
+  },
+  {
+    "n": 3,
+    "start": 7.1,
+    "speaker": "PANKO",
+    "text": "[too polite] No, no. I couldn't.",
+    "file": "/home/user/yt-studio/voices/EP063/lines/03-panko.mp3",
+    "placed": 7.1,
+    "dur": 1.53
+  },
+  {
+    "n": 4,
+    "start": 10.5,
+    "speaker": "MR. SHELLBY",
+    "text": "[polite] After you, dear boy.",
+    "file": "/home/user/yt-studio/voices/EP063/lines/04-shellby.mp3",
+    "placed": 10.5,
+    "dur": 1.18
+  },
+  {
+    "n": 5,
+    "start": 13.9,
+    "speaker": "PENNY",
+    "text": "[off-screen, flat] It's been there three days.",
+    "file": "/home/user/yt-studio/voices/EP063/lines/05-penny.mp3",
+    "placed": 13.9,
+    "dur": 1.38
+  },
+  {
+    "n": 6,
+    "start": 17.5,
+    "speaker": "PENNY",
+    "text": "[determined] Fine. I'll cut it in four.",
+    "file": "/home/user/yt-studio/voices/EP063/lines/06-penny.mp3",
+    "placed": 17.5,
+    "dur": 1.97
+  },
+  {
+    "n": 7,
+    "start": 21.1,
+    "speaker": "PANKO",
+    "text": "[off-screen, whisper] ...Nobody's taking a piece.",
+    "file": "/home/user/yt-studio/voices/EP063/lines/07-panko.mp3",
+    "placed": 21.1,
+    "dur": 1.63
+  },
+  {
+    "n": 8,
+    "start": 24.9,
+    "speaker": "PENNY",
+    "text": "[deadpan] Very British.",
+    "file": "/home/user/yt-studio/voices/EP063/lines/08-penny.mp3",
+    "placed": 24.9,
+    "dur": 0.84
+  }
+]
