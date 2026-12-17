@@ -1,0 +1,65 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[happy] Eccles cake. Flaky. Perfect.",
+    "file": "/home/user/yt-studio/voices/EP059/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 2.22
+  },
+  {
+    "n": 2,
+    "start": 4.1,
+    "speaker": "PENNY",
+    "text": "[sly whisper] You know they call those squashed-fly cakes?",
+    "file": "/home/user/yt-studio/voices/EP059/lines/02-penny.mp3",
+    "placed": 4.1,
+    "dur": 2.53
+  },
+  {
+    "n": 3,
+    "start": 8.3,
+    "speaker": "PANKO",
+    "text": "[disgusted] Flies?! I'm out. Done.",
+    "file": "/home/user/yt-studio/voices/EP059/lines/03-panko.mp3",
+    "placed": 8.3,
+    "dur": 2.64
+  },
+  {
+    "n": 4,
+    "start": 11.9,
+    "speaker": "ZIGGY",
+    "text": "[unimpressed] Bruv. They're currants.",
+    "file": "/home/user/yt-studio/voices/EP059/lines/04-ziggy.mp3",
+    "placed": 11.9,
+    "dur": 1.94
+  },
+  {
+    "n": 5,
+    "start": 15.3,
+    "speaker": "PANKO",
+    "text": "[relieved] Oh. Right. Currants.",
+    "file": "/home/user/yt-studio/voices/EP059/lines/05-panko.mp3",
+    "placed": 15.3,
+    "dur": 2.55
+  },
+  {
+    "n": 6,
+    "start": 18.7,
+    "speaker": "PANKO",
+    "text": "[off-screen, confused] Wait... where's my cake?",
+    "file": "/home/user/yt-studio/voices/EP059/lines/06-panko.mp3",
+    "placed": 18.7,
+    "dur": 1.94
+  },
+  {
+    "n": 7,
+    "start": 22.2,
+    "speaker": "PENNY",
+    "text": "[mouth full, smug] Mm. Works every time.",
+    "file": "/home/user/yt-studio/voices/EP059/lines/07-penny.mp3",
+    "placed": 22.2,
+    "dur": 2.02
+  }
+]

@@ -57,3 +57,4 @@ Do you save the best bite for last, or eat it first? 👇
 ## 9. Hashtags & Keywords
 Tags: pankotoons, panko, panko panda, bakewell tart, cherry bakewell, save the best for last, best bite last, british baking, office snacks, relatable work comedy, office humor animation, funny panda, animated comedy short, british office humour
 Hashtags: #PankoToons #shorts #bakewelltart #cherry #officehumor
+> QC 2026-12-17: s1–s3 passed.
