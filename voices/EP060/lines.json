@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[proud] My first Victoria sponge. Behold.",
+    "file": "/home/user/yt-studio/voices/EP060/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 3.98
+  },
+  {
+    "n": 2,
+    "start": 3.9,
+    "speaker": "ZIGGY",
+    "text": "[off-screen, laughing] Bruv... why's it got a crater?",
+    "file": "/home/user/yt-studio/voices/EP060/lines/02-ziggy.mp3",
+    "placed": 4.43,
+    "dur": 2.26
+  },
+  {
+    "n": 3,
+    "start": 7.7,
+    "speaker": "PENNY",
+    "text": "[flat] It sank, Panko. That's a fail.",
+    "file": "/home/user/yt-studio/voices/EP060/lines/03-penny.mp3",
+    "placed": 7.7,
+    "dur": 2.4
+  },
+  {
+    "n": 4,
+    "start": 11.3,
+    "speaker": "PANKO",
+    "text": "[sad] It... sank.",
+    "file": "/home/user/yt-studio/voices/EP060/lines/04-panko.mp3",
+    "placed": 11.3,
+    "dur": 1.29
+  },
+  {
+    "n": 5,
+    "start": 14.5,
+    "speaker": "PANKO",
+    "text": "[sudden idea] Unless... it's a bowl.",
+    "file": "/home/user/yt-studio/voices/EP060/lines/05-panko.mp3",
+    "placed": 14.5,
+    "dur": 2.15
+  },
+  {
+    "n": 6,
+    "start": 18.1,
+    "speaker": "PANKO",
+    "text": "[off-screen, grand] Introducing: the Victoria bowl.",
+    "file": "/home/user/yt-studio/voices/EP060/lines/06-panko.mp3",
+    "placed": 18.1,
+    "dur": 2.73
+  },
+  {
+    "n": 7,
+    "start": 22.1,
+    "speaker": "ZIGGY",
+    "text": "[mouth full] Bruv. This actually slaps.",
+    "file": "/home/user/yt-studio/voices/EP060/lines/07-ziggy.mp3",
+    "placed": 22.1,
+    "dur": 2.18
+  },
+  {
+    "n": 8,
+    "start": 25.7,
+    "speaker": "PANKO",
+    "text": "[smug] Not sunk. Designed.",
+    "file": "/home/user/yt-studio/voices/EP060/lines/08-panko.mp3",
+    "placed": 25.7,
+    "dur": 1.9
+  }
+]
