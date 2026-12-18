@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[happy] One gingerbread man. Lunch is sorted.",
+    "file": "/home/user/yt-studio/voices/EP072/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 2.65
+  },
+  {
+    "n": 2,
+    "start": 3.7,
+    "speaker": "PANKO",
+    "text": "[uneasy] Why is he smiling at me?",
+    "file": "/home/user/yt-studio/voices/EP072/lines/02-panko.mp3",
+    "placed": 3.7,
+    "dur": 1.38
+  },
+  {
+    "n": 3,
+    "start": 7.1,
+    "speaker": "PENNY",
+    "text": "[matter-of-fact] Legs first. Then he can't run.",
+    "file": "/home/user/yt-studio/voices/EP072/lines/03-penny.mp3",
+    "placed": 7.1,
+    "dur": 1.67
+  },
+  {
+    "n": 4,
+    "start": 10.7,
+    "speaker": "MR. SHELLBY",
+    "text": "[appalled] Eating a gentleman? Shocking.",
+    "file": "/home/user/yt-studio/voices/EP072/lines/04-shellby.mp3",
+    "placed": 10.7,
+    "dur": 1.92
+  },
+  {
+    "n": 5,
+    "start": 14.1,
+    "speaker": "PANKO",
+    "text": "[off-screen, soft] I'll call him Gerald.",
+    "file": "/home/user/yt-studio/voices/EP072/lines/05-panko.mp3",
+    "placed": 14.1,
+    "dur": 1.24
+  },
+  {
+    "n": 6,
+    "start": 17.7,
+    "speaker": "PANKO",
+    "text": "[tender] Gerald stays. Gerald is family.",
+    "file": "/home/user/yt-studio/voices/EP072/lines/06-panko.mp3",
+    "placed": 17.7,
+    "dur": 2.25
+  },
+  {
+    "n": 7,
+    "start": 21.3,
+    "speaker": "ZIGGY",
+    "text": "[smirking] Bruv. It's a biscuit.",
+    "file": "/home/user/yt-studio/voices/EP072/lines/07-ziggy.mp3",
+    "placed": 21.3,
+    "dur": 2.0
+  },
+  {
+    "n": 8,
+    "start": 25.1,
+    "speaker": "ZIGGY",
+    "text": "[mouth full] Gerald was delicious.",
+    "file": "/home/user/yt-studio/voices/EP072/lines/08-ziggy.mp3",
+    "placed": 25.1,
+    "dur": 2.36
+  }
+]
