@@ -10,8 +10,9 @@ M = "/home/user/tools/imggen/models"; REF = pathlib.Path(__file__).resolve().par
 LOCK = ("Panko, an original young adult cartoon panda character: round pear-shaped body about 3.5 heads tall with a soft cream belly, a mop of curly dark-brown hair on top of his head, a small peach-coloured sticking plaster on his right ear, thick black eyebrows, oval black eye patches, big glossy brown eyes, small black nose, wearing an oversized bamboo-green zip-up hoodie with white drawstrings and a front pocket, and plain green-and-white high-top sneakers")
 STYLE = "stylized 3D animated feature-film look, soft rounded shapes, subsurface-scattered fur, warm cinematic lighting, shallow depth of field, vibrant saturated palette, expressive cartoon proportions, clean comic-book framing"
 import json as _j, sys as _s, pathlib as _p
-_sf = _p.Path(_s.argv[2]) / "seeds.json"
-SEEDS = _j.loads(_sf.read_text()) if _sf.exists() else {}
+SEEDS = {}
+for _sf in (_p.Path(_s.argv[2]).parent / "seeds.json", _p.Path(_s.argv[2]) / "seeds.json"):  # art/<EP>/seeds.json, then art/<EP>/scenes/seeds.json
+    if _sf.exists(): SEEDS.update(_j.loads(_sf.read_text()))
 NEG = "No text, no letters, no speech bubbles, no logos, no watermark, no extra limbs, no realistic animals, no human characters."
 pkg = (EP/"package.md").read_text()
 sec = pkg.split("## 4. Image Prompts",1)[1].split("## 5.",1)[0]
