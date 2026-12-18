@@ -52,6 +52,7 @@ def cutout(src: pathlib.Path) -> Image.Image:
 
 def sticker(cut: Image.Image, stroke=14) -> Image.Image:
     """White sticker outline + soft shadow around the cut-out (classic high-CTR look)."""
+    cut = cut.copy(); cut.putalpha(cut.split()[3].point(lambda v: v if v > 24 else 0))  # drop faint background residue
     a = cut.split()[3].point(lambda v: 255 if v > 90 else 0)
     big = a.filter(ImageFilter.MaxFilter(stroke * 2 + 1))
     pad = stroke * 3
@@ -73,7 +74,7 @@ def background(style, W, H, accent, scene: Image.Image, rnd):
         cx, cy = rnd.uniform(0.3, 0.7) * W, rnd.uniform(0.35, 0.6) * H
         for i in range(24):
             if i % 2: continue
-            a0, a1 = i * 15, (i + 1) * 15
+            a0, a1 = i * 15 + 7, (i + 1) * 15 + 7  # offset so no ray edge forms a flat horizontal seam
             pts = [(cx, cy)] + [(cx + 3000 * math.cos(math.radians(a)), cy + 3000 * math.sin(math.radians(a))) for a in (a0, a1)]
             d.polygon(pts, fill=tuple(int(c * 0.7) for c in accent))
         glow = Image.new("L", (W, H), 0); ImageDraw.Draw(glow).ellipse((cx - W * .35, cy - W * .35, cx + W * .35, cy + W * .35), fill=200)
