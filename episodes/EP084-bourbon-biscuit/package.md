@@ -4,7 +4,7 @@
 
 ## 0. Summary
 - **Logline:** Panko grandly offers Ziggy half of his bourbon biscuit, "fifty-fifty". Penny is suspicious, Mr. Shellby calls it character growth. Panko twists it open: all the cream stays on his half, and Ziggy gets the bare one, "fifty-fifty by biscuit". Then Ziggy produces a slice of chocolate cake: "Shame. I was splitting this. You get the plate."
-- **Runtime:** ~30 s · **Cast:** Panko, Ziggy, Penny, Mr. Shellby · **Hook (0–2 s):** Panko: "Ziggy. I'm sharing my bourbon. Fifty-fifty."
+- **Runtime:** ~30 s · **Cast:** Panko, Ziggy, Penny, Mr. Shellby · **Hook (0–2 s):** Panko: "Ziggy! Fifty-fifty bourbon."
 - **Payoff:** Ziggy: "Shame. I was splitting this cake. You get the plate."
 
 ## 2. Scene Breakdown
@@ -32,7 +32,7 @@
 
 ## 6. Voice-over Script
 ```
-[00:00.3–00:03.0] PANKO [generous]: "Ziggy. I'm sharing my bourbon. Fifty-fifty."
+[00:00.3–00:02.8] PANKO [generous]: "Ziggy! Fifty-fifty bourbon."
 [00:03.7–00:05.4] ZIGGY [touched]: "Bro... that's beautiful."
 [00:07.1–00:08.6] PENNY [suspicious]: "Panko never shares."
 [00:10.7–00:12.2] MR. SHELLBY [proud]: "Character growth."

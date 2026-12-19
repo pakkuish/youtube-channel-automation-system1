@@ -3,10 +3,10 @@
     "n": 1,
     "start": 0.3,
     "speaker": "PANKO",
-    "text": "[generous] Ziggy. I'm sharing my bourbon. Fifty-fifty.",
+    "text": "[generous] Ziggy! Fifty-fifty bourbon.",
     "file": "/home/user/yt-studio/voices/EP084/lines/01-panko.mp3",
     "placed": 0.3,
-    "dur": 3.3
+    "dur": 1.93
   },
   {
     "n": 2,
@@ -14,8 +14,8 @@
     "speaker": "ZIGGY",
     "text": "[touched] Bro... that's beautiful.",
     "file": "/home/user/yt-studio/voices/EP084/lines/02-ziggy.mp3",
-    "placed": 3.75,
-    "dur": 2.16
+    "placed": 3.7,
+    "dur": 2.56
   },
   {
     "n": 3,
