@@ -138,7 +138,7 @@ def draw_text(canvas, text, hot, box, accent, rot):
     for li, line in enumerate(lines):
         lx = x + (w - f.getlength(line)) / 2
         for word in line.split(" "):
-            fill = accent if hot and word.strip("!?.,'").upper() == hot.upper() else (255, 255, 255)
+            fill = accent if hot and word.strip("!?.,'").upper() == hot.strip("!?.,'").upper() else (255, 255, 255)
             d.text((lx + stroke * 0.6, ty + stroke * 0.9), word, font=f, fill=INK, stroke_width=stroke, stroke_fill=INK)  # drop
             d.text((lx, ty), word, font=f, fill=fill, stroke_width=stroke, stroke_fill=INK)
             lx += f.getlength(word + " ")
