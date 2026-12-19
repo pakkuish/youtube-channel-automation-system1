@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "ZIGGY",
+    "text": "[whispering] Shellby's hiding something in that tin.",
+    "file": "/home/user/yt-studio/voices/EP089/lines/01-ziggy.mp3",
+    "placed": 0.3,
+    "dur": 2.64
+  },
+  {
+    "n": 2,
+    "start": 3.7,
+    "speaker": "PENNY",
+    "text": "[intrigued] Seven days. He never opens it.",
+    "file": "/home/user/yt-studio/voices/EP089/lines/02-penny.mp3",
+    "placed": 3.7,
+    "dur": 2.51
+  },
+  {
+    "n": 3,
+    "start": 7.1,
+    "speaker": "PANKO",
+    "text": "[dramatic] Treasure. Or a secret pudding.",
+    "file": "/home/user/yt-studio/voices/EP089/lines/03-panko.mp3",
+    "placed": 7.1,
+    "dur": 2.41
+  },
+  {
+    "n": 4,
+    "start": 10.7,
+    "speaker": "MR. SHELLBY",
+    "text": "[shifty] Nothing to see here.",
+    "file": "/home/user/yt-studio/voices/EP089/lines/04-shellby.mp3",
+    "placed": 10.7,
+    "dur": 1.06
+  },
+  {
+    "n": 5,
+    "start": 14.1,
+    "speaker": "ZIGGY",
+    "text": "[off-screen, whispering] Day seven. He's opening it.",
+    "file": "/home/user/yt-studio/voices/EP089/lines/05-ziggy.mp3",
+    "placed": 14.1,
+    "dur": 2.23
+  },
+  {
+    "n": 6,
+    "start": 17.7,
+    "speaker": "ZIGGY",
+    "text": "[awed] This is it...",
+    "file": "/home/user/yt-studio/voices/EP089/lines/06-ziggy.mp3",
+    "placed": 17.7,
+    "dur": 1.86
+  },
+  {
+    "n": 7,
+    "start": 21.3,
+    "speaker": "PENNY",
+    "text": "[tense] Moment of truth.",
+    "file": "/home/user/yt-studio/voices/EP089/lines/07-penny.mp3",
+    "placed": 21.3,
+    "dur": 0.94
+  },
+  {
+    "n": 8,
+    "start": 25.1,
+    "speaker": "MR. SHELLBY",
+    "text": "[proud] Parkin. Needs a week. And no, you can't have any.",
+    "file": "/home/user/yt-studio/voices/EP089/lines/08-shellby.mp3",
+    "placed": 25.1,
+    "dur": 2.84
+  }
+]
