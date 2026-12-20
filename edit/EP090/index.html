@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+    <style>
+      * { margin:0; padding:0; box-sizing:border-box; }
+      html, body { width:1080px; height:1920px; overflow:hidden; background:#1B1B1E; }
+      #root { position:relative; width:100%; height:100%; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="29.5" data-width="1080" data-height="1920">
+      <div id="s1" data-composition-id="s1" data-composition-src="compositions/s1.html" data-start="0" data-duration="3.4" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s2" data-composition-id="s2" data-composition-src="compositions/s2.html" data-start="3.4" data-duration="3.4" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s3" data-composition-id="s3" data-composition-src="compositions/s3.html" data-start="6.8" data-duration="3.6" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s4" data-composition-id="s4" data-composition-src="compositions/s4.html" data-start="10.4" data-duration="3.4" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s5" data-composition-id="s5" data-composition-src="compositions/s5.html" data-start="13.8" data-duration="3.6" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s6" data-composition-id="s6" data-composition-src="compositions/s6.html" data-start="17.4" data-duration="3.6" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s7" data-composition-id="s7" data-composition-src="compositions/s7.html" data-start="21.0" data-duration="3.8" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="s8" data-composition-id="s8" data-composition-src="compositions/s8.html" data-start="24.8" data-duration="5.8" data-track-index="0" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="grade" data-composition-id="grade" data-composition-src="compositions/grade.html" data-start="0" data-duration="29.5" data-track-index="1" data-track-kind="graphics" data-width="1080" data-height="1920"></div>
+      <div id="bubbles" data-composition-id="bubbles" data-composition-src="compositions/bubbles.html" data-start="0" data-duration="29.5" data-track-index="3" data-track-kind="captions" data-width="1080" data-height="1920"></div>
+      <audio id="vo" class="clip" src="assets/audio/vo.wav" data-start="0" data-duration="29.5" data-track-index="10" data-volume="1"></audio>
+      <audio id="music" class="clip" src="assets/audio/music.mp3" data-start="0" data-duration="29.5" data-track-index="11" data-volume="0.3" data-fade-out="1.2" data-automation="{&quot;version&quot;: 1, &quot;lanes&quot;: [{&quot;target&quot;: &quot;volume&quot;, &quot;points&quot;: [{&quot;t&quot;: 0, &quot;v&quot;: 1}, {&quot;t&quot;: 0.03, &quot;v&quot;: 1}, {&quot;t&quot;: 0.18, &quot;v&quot;: 0.4}, {&quot;t&quot;: 5.24, &quot;v&quot;: 0.4}, {&quot;t&quot;: 5.54, &quot;v&quot;: 1}, {&quot;t&quot;: 6.83, &quot;v&quot;: 1}, {&quot;t&quot;: 6.98, &quot;v&quot;: 0.4}, {&quot;t&quot;: 8.79, &quot;v&quot;: 0.4}, {&quot;t&quot;: 9.09, &quot;v&quot;: 1}, {&quot;t&quot;: 10.43, &quot;v&quot;: 1}, {&quot;t&quot;: 10.58, &quot;v&quot;: 0.4}, {&quot;t&quot;: 12.18, &quot;v&quot;: 0.4}, {&quot;t&quot;: 12.48, &quot;v&quot;: 1}, {&quot;t&quot;: 13.83, &quot;v&quot;: 1}, {&quot;t&quot;: 13.98, &quot;v&quot;: 0.4}, {&quot;t&quot;: 14.73, &quot;v&quot;: 0.4}, {&quot;t&quot;: 15.03, &quot;v&quot;: 1}, {&quot;t&quot;: 17.43, &quot;v&quot;: 1}, {&quot;t&quot;: 17.58, &quot;v&quot;: 0.4}, {&quot;t&quot;: 19.68, &quot;v&quot;: 0.4}, {&quot;t&quot;: 19.98, &quot;v&quot;: 1}, {&quot;t&quot;: 21.03, &quot;v&quot;: 1}, {&quot;t&quot;: 21.18, &quot;v&quot;: 0.4}, {&quot;t&quot;: 22.67, &quot;v&quot;: 0.4}, {&quot;t&quot;: 22.97, &quot;v&quot;: 1}, {&quot;t&quot;: 24.83, &quot;v&quot;: 1}, {&quot;t&quot;: 24.98, &quot;v&quot;: 0.4}, {&quot;t&quot;: 27.27, &quot;v&quot;: 0.4}, {&quot;t&quot;: 27.57, &quot;v&quot;: 1}]}]}"></audio>
+      <audio id="fx00" class="clip" src="assets/audio/tick-1.wav" data-start="0.3" data-duration="0.2" data-track-index="12" data-volume="0.3"></audio>
+      <audio id="fx01" class="clip" src="assets/audio/ding-1.wav" data-start="3.5" data-duration="0.885" data-track-index="13" data-volume="0.3"></audio>
+      <audio id="fx02" class="clip" src="assets/audio/pop-1.wav" data-start="7.0" data-duration="0.219" data-track-index="12" data-volume="0.3"></audio>
+      <audio id="fx03" class="clip" src="assets/audio/pop-1.wav" data-start="10.5" data-duration="0.219" data-track-index="13" data-volume="0.3"></audio>
+      <audio id="fx04" class="clip" src="assets/audio/reaction-ding-ding.wav" data-start="13.9" data-duration="0.875" data-track-index="12" data-volume="0.22"></audio>
+      <audio id="fx05" class="clip" src="assets/audio/whoosh-1.wav" data-start="17.5" data-duration="0.9" data-track-index="13" data-volume="0.3"></audio>
+      <audio id="fx06" class="clip" src="assets/audio/reaction-boing.wav" data-start="21.1" data-duration="0.487" data-track-index="12" data-volume="0.22"></audio>
+      <audio id="fx07" class="clip" src="assets/audio/reaction-fail-trombone.wav" data-start="27.4" data-duration="1.6" data-track-index="13" data-volume="0.25"></audio>
+    </div>
+    <script>
+      window.__timelines["main"] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>
