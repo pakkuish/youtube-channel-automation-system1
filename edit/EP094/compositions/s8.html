@@ -1,0 +1,23 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} 
+  </style>
+  <div id="root" data-composition-id="s8" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s8-cam" class="cam">
+      <img id="s8-bg" class="bg" style="filter:blur(3px) brightness(0.94)" src="assets/img/bg-08.jpg" alt="">
+      <img id="s8-fg" class="bg" src="assets/img/fg-08.png" alt="">
+    </div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s8-bg",{scale:1.040,x:3.0,transformOrigin:"35% 35%"},{scale:1.067,x:-3.0,duration:5.8,ease:"sine.inOut"},0);
+    tl.fromTo("#s8-fg",{scale:1.0,x:-3.0,transformOrigin:"35% 35%"},{scale:1.08,x:3.0,duration:5.8,ease:"sine.inOut"},0);
+    window.__timelines["s8"] = tl;
+  </script>
+</template>
