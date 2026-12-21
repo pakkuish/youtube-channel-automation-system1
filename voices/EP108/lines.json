@@ -48,10 +48,10 @@
     "n": 6,
     "start": 17.7,
     "speaker": "ZIGGY",
-    "text": "[off-screen, alarmed] Mate, there's three left!",
+    "text": "[off-screen, alarmed] Mate, the chips are gone!",
     "file": "/home/user/yt-studio/voices/EP108/lines/06-ziggy.mp3",
     "placed": 17.7,
-    "dur": 1.64
+    "dur": 1.32
   },
   {
     "n": 7,
@@ -60,7 +60,7 @@
     "text": "[dry] He's going to notice.",
     "file": "/home/user/yt-studio/voices/EP108/lines/07-penny.mp3",
     "placed": 21.3,
-    "dur": 1.48
+    "dur": 1.3
   },
   {
     "n": 8,
