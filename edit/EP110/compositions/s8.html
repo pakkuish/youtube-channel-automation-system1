@@ -1,0 +1,22 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#1B1B1E; }
+    #root > .clip { z-index:5; }
+    .bg { position:absolute; left:0; top:0; width:1080px; height:1920px; object-fit:cover; }
+    .sfx { position:absolute; font-family:'Archivo Black'; color:#FF9F1C; -webkit-text-stroke:6px #1B1B1E; paint-order:stroke fill;
+           text-shadow:0 8px 0 #1B1B1E; letter-spacing:0.02em; white-space:nowrap; }
+    .cam{position:absolute;inset:0;} .badge{font-family:'Archivo Black';font-size:62px;color:#fff;background:#D7263D;border:8px solid #1B1B1E;border-radius:24px;padding:10px 34px;white-space:nowrap;}
+  </style>
+  <div id="root" data-composition-id="s8" data-width="1080" data-height="1920" data-layout-allow-overflow>
+    <div id="s8-cam" class="cam"><img id="s8-img" class="bg" src="assets/img/scene-08.jpg" alt=""></div>
+    <div id="s8-w1" class="clip" data-start="2.6" data-duration="3.0" style="position:absolute;left:640px;top:60px"><div id="s8-w1-in" class="sfx" style="font-size:110px;color:#FFFFFF;">AGAIN.</div></div>
+
+  </div>
+  <script>
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#s8-cam",{scale:1.0,transformOrigin:"100% 40%"},{scale:1.04,duration:5.8,ease:"sine.inOut"},0);
+    tl.fromTo("#s8-w1-in",{scale:2.2,opacity:0,rotation:-12},{scale:1,opacity:1,rotation:-6,duration:0.16,ease:"back.out(2.4)"},2.6);
+    tl.to("#s8-w1-in",{opacity:0,duration:0.12},5.48);
+    window.__timelines["s8"] = tl;
+  </script>
+</template>
