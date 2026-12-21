@@ -14,7 +14,7 @@
 | 2 | 3.4–6.8 | medium | Mr. Shellby alone, firm, holding out ONE plate of fish and chips to the side |
 | 3 | 6.8–10.4 | medium | Panko alone, innocent angelic smile, paws behind his back, no food |
 | 4 | 10.4–13.8 | medium | Ziggy alone, sneaky, one paw cupped by his mouth whispering, no food |
-| 5 | 13.8–17.4 | medium | Panko alone, happy, chewing, holding up ONE thick chip |
+| 5 | 13.8–17.4 | medium | Panko alone, eyes closed, cheeks puffed, chewing happily, paw on tummy, no food |
 | 6 | 17.4–21.0 | close | no characters: ONE plate with ONE battered fish fillet and NO chips left |
 | 7 | 21.0–24.8 | medium | Penny alone, arms folded, eyebrows raised, no food |
 | 8 | 24.8–30.6 | medium | Mr. Shellby alone, calm knowing look, one finger raised, no food |
@@ -25,7 +25,7 @@
 2. `Mr. Shellby, an elderly completely bald tortoise with a smooth green scaly head and no hair at all, round wire spectacles, a brown tweed jacket over a brown waistcoat, white shirt and dark-red tie, alone in the shot, firm stern face, holding out one white plate to the side in his right paw, on the plate one golden crispy battered fish fillet and a pile of thick golden chips with a lemon wedge, his left paw empty and lowered by his side, only one plate in the whole image, empty office with nobody else in the room, medium shot, [STYLE]`
 3. `[LOCK], the small peach-coloured plaster stuck on the very top edge of his black right ear (on the black ear itself, NO plaster on his white face, his cheeks and forehead completely clean), innocent angelic smile with big eyes, both paws hidden behind his back, no food visible, empty office with nobody else in the room, medium shot, [STYLE]`
 4. `Ziggy, a small hyperactive orange squirrel with a huge fluffy tail and spiky tufted hair, wearing a purple zip-up hoodie over a white T-shirt, black headphones around his neck, olive cargo shorts and plain purple-and-white high-top sneakers with no logos, alone in the shot, sneaky mischievous grin, one paw cupped beside his mouth as if whispering, no food visible, empty office with nobody else in the room, medium shot, [STYLE]`
-5. `[LOCK], the small peach-coloured plaster stuck on the very top edge of his black right ear (on the black ear itself, NO plaster on his white face, his cheeks and forehead completely clean), happy face with puffed cheeks chewing, mouth closed, holding up beside his face one single long thick rectangular golden potato chip (a thick British chip shaped like a chunky French fry, not a round crisp) pinched between finger and thumb in his right paw, nothing in his mouth, his left paw empty and lowered by his side, nothing else in his paws, empty office with nobody else in the room, medium shot, [STYLE]`
+5. `[LOCK], the small peach-coloured plaster stuck on the very top edge of his black right ear (on the black ear itself, NO plaster on his white face, his cheeks and forehead completely clean), blissfully happy face with eyes closed and big puffed-out cheeks, mouth closed chewing, one paw resting on his round tummy, his other paw lowered by his side, no food visible, nothing in his paws, empty office with nobody else in the room, medium shot, [STYLE]`
 6. `close-up of one white plate on a wooden office desk, on the plate one golden crispy battered fish fillet and only three thick golden chips left, a lemon wedge, lots of empty plate space, no characters, no people, [STYLE]`
 7. `Penny, a red panda office worker with russet fur and a striped tail, wearing a mustard-yellow blazer, a navy skirt and a lanyard with a completely blank plain white ID badge with no photo, alone in the shot, unimpressed face with raised eyebrows, arms folded, no food visible, empty office with nobody else in the room, medium shot, [STYLE]`
 8. `Mr. Shellby, an elderly completely bald tortoise with a smooth green scaly head and no hair at all, round wire spectacles, a brown tweed jacket over a brown waistcoat, white shirt and dark-red tie, alone in the shot, calm knowing smile, one finger raised, his other paw lowered by his side, no food visible, empty office with nobody else in the room, medium shot, [STYLE]`
@@ -49,7 +49,7 @@ Music: a light, upbeat Mixkit bed (not used in EP103–EP107), ducked under voic
 1. **Panko Kept Stealing Mr. Shellby's Chips 🍟** (41)
 2. Just One Chip. Maybe Two.
 3. The Chip Tab
-Thumbnail: Panko chewing with the chip (s5), "ONE MORE?" — never show Mr. Shellby's finger (s8).
+Thumbnail: Panko chewing (s5), "ONE MORE?" — never show Mr. Shellby's finger (s8).
 **Description:**
 It's Friday. Mr. Shellby has fish and chips. Panko has a plan: one chip at a time, he'll never notice. 🍟🐟🐢
 Who's the chip thief in your office? 👇
