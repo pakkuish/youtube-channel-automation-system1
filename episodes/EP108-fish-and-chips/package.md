@@ -49,7 +49,7 @@ Music: a light, upbeat Mixkit bed (not used in EP103–EP107), ducked under voic
 1. **Panko Kept Stealing Mr. Shellby's Chips 🍟** (41)
 2. Just One Chip. Maybe Two.
 3. The Chip Tab
-Thumbnail: Panko chewing (s5), "ONE MORE?" — never show Mr. Shellby's finger (s8).
+Thumbnail: Panko chewing (s5), "11 CHIPS?!" — never show Mr. Shellby's finger (s8).
 **Description:**
 It's Friday. Mr. Shellby has fish and chips. Panko has a plan: one chip at a time, he'll never notice. 🍟🐟🐢
 Who's the chip thief in your office? 👇
