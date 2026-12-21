@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PANKO",
+    "text": "[proud] Egg and cress. The perfect sandwich.",
+    "file": "/home/user/yt-studio/voices/EP106/lines/01-panko.mp3",
+    "placed": 0.3,
+    "dur": 2.59
+  },
+  {
+    "n": 2,
+    "start": 3.7,
+    "speaker": "ZIGGY",
+    "text": "[helpful] Want me to cut the crusts off?",
+    "file": "/home/user/yt-studio/voices/EP106/lines/02-ziggy.mp3",
+    "placed": 3.7,
+    "dur": 1.36
+  },
+  {
+    "n": 3,
+    "start": 7.1,
+    "speaker": "PANKO",
+    "text": "[grateful] Aw, cheers, mate.",
+    "file": "/home/user/yt-studio/voices/EP106/lines/03-panko.mp3",
+    "placed": 7.1,
+    "dur": 1.12
+  },
+  {
+    "n": 4,
+    "start": 10.7,
+    "speaker": "PENNY",
+    "text": "[suspicious] That's\u2026 a lot of crust.",
+    "file": "/home/user/yt-studio/voices/EP106/lines/04-penny.mp3",
+    "placed": 10.7,
+    "dur": 2.05
+  },
+  {
+    "n": 5,
+    "start": 14.1,
+    "speaker": "MR. SHELLBY",
+    "text": "[puzzled] Is it getting smaller?",
+    "file": "/home/user/yt-studio/voices/EP106/lines/05-shellby.mp3",
+    "placed": 14.1,
+    "dur": 1.19
+  },
+  {
+    "n": 6,
+    "start": 17.7,
+    "speaker": "PENNY",
+    "text": "[off-screen] Panko. Look at your plate.",
+    "file": "/home/user/yt-studio/voices/EP106/lines/06-penny.mp3",
+    "placed": 17.7,
+    "dur": 1.75
+  },
+  {
+    "n": 7,
+    "start": 21.3,
+    "speaker": "PANKO",
+    "text": "[deadpan] This is a crouton.",
+    "file": "/home/user/yt-studio/voices/EP106/lines/07-panko.mp3",
+    "placed": 21.3,
+    "dur": 1.57
+  },
+  {
+    "n": 8,
+    "start": 25.1,
+    "speaker": "ZIGGY",
+    "text": "[happy, mouth full] Trimmings are the best bit, mate.",
+    "file": "/home/user/yt-studio/voices/EP106/lines/08-ziggy.mp3",
+    "placed": 25.1,
+    "dur": 1.53
+  }
+]
