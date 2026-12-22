@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PENNY",
+    "text": "[cheerful] Kedgeree's joining us at nine.",
+    "file": "/home/user/yt-studio/voices/EP122/lines/01-penny.mp3",
+    "placed": 0.3,
+    "dur": 1.78
+  },
+  {
+    "n": 2,
+    "start": 3.7,
+    "speaker": "ZIGGY",
+    "text": "[hyped] New starter? Say less!",
+    "file": "/home/user/yt-studio/voices/EP122/lines/02-ziggy.mp3",
+    "placed": 3.7,
+    "dur": 2.18
+  },
+  {
+    "n": 3,
+    "start": 7.1,
+    "speaker": "PANKO",
+    "text": "[dreamy] Ooh, I love Kedgeree.",
+    "file": "/home/user/yt-studio/voices/EP122/lines/03-panko.mp3",
+    "placed": 7.1,
+    "dur": 2.52
+  },
+  {
+    "n": 4,
+    "start": 10.7,
+    "speaker": "ZIGGY",
+    "text": "[suspicious] You've met them?",
+    "file": "/home/user/yt-studio/voices/EP122/lines/04-ziggy.mp3",
+    "placed": 10.7,
+    "dur": 1.56
+  },
+  {
+    "n": 5,
+    "start": 14.1,
+    "speaker": "MR. SHELLBY",
+    "text": "[fond] Lovely and warm. Bit fishy.",
+    "file": "/home/user/yt-studio/voices/EP122/lines/05-shellby.mp3",
+    "placed": 14.1,
+    "dur": 1.76
+  },
+  {
+    "n": 6,
+    "start": 17.7,
+    "speaker": "ZIGGY",
+    "text": "[scandalised] Bruv, that's rude!",
+    "file": "/home/user/yt-studio/voices/EP122/lines/06-ziggy.mp3",
+    "placed": 17.7,
+    "dur": 1.43
+  },
+  {
+    "n": 7,
+    "start": 21.3,
+    "speaker": "PANKO",
+    "text": "[delighted] Kedgeree's here!",
+    "file": "/home/user/yt-studio/voices/EP122/lines/07-panko.mp3",
+    "placed": 21.3,
+    "dur": 1.05
+  },
+  {
+    "n": 8,
+    "start": 25.1,
+    "speaker": "ZIGGY",
+    "text": "[awkward, polite] Welcome to the team\u2026 Kedgeree.",
+    "file": "/home/user/yt-studio/voices/EP122/lines/08-ziggy.mp3",
+    "placed": 25.1,
+    "dur": 3.03
+  }
+]
