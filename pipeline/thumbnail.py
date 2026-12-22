@@ -191,6 +191,7 @@ def build(a):
     rnd.shuffle(combos)
     def fresh(c):  # no field repeats the immediately previous upload; no exact combo in the last 6
         if prev and (c[0] == prev["layout"] or c[1] == prev["bg"] or c[2] == prev["accent"] or c[3] == prev["extra"]): return False
+        if len(same) > 1 and sum(c[i] == same[-2][f] for i, f in enumerate(("layout", "bg", "accent"))) >= 2: return False  # not too close to 2 back either
         return all(tuple(r[f] for f in ("layout", "bg", "accent", "extra")) != c for r in recent)
     for attempt, (layout, bgs, acc_name, ex) in enumerate([c for c in combos if fresh(c)]):
         accent = ACCENTS[acc_name]
