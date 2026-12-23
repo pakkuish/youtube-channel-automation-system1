@@ -1,0 +1,74 @@
+[
+  {
+    "n": 1,
+    "start": 0.3,
+    "speaker": "PENNY",
+    "text": "[stern] New rule: zero crumbs at desks.",
+    "file": "/home/user/yt-studio/voices/EP124/lines/01-penny.mp3",
+    "placed": 0.3,
+    "dur": 2.6
+  },
+  {
+    "n": 2,
+    "start": 3.7,
+    "speaker": "PANKO",
+    "text": "[innocent] Crumbs? Never heard of them.",
+    "file": "/home/user/yt-studio/voices/EP124/lines/02-panko.mp3",
+    "placed": 3.7,
+    "dur": 1.72
+  },
+  {
+    "n": 3,
+    "start": 7.1,
+    "speaker": "ZIGGY",
+    "text": "[suspicious] You eat cheese on toast daily!",
+    "file": "/home/user/yt-studio/voices/EP124/lines/03-ziggy.mp3",
+    "placed": 7.1,
+    "dur": 2.47
+  },
+  {
+    "n": 4,
+    "start": 10.7,
+    "speaker": "PENNY",
+    "text": "[surprised] Your desk is\u2026 spotless?",
+    "file": "/home/user/yt-studio/voices/EP124/lines/04-penny.mp3",
+    "placed": 10.7,
+    "dur": 2.88
+  },
+  {
+    "n": 5,
+    "start": 14.1,
+    "speaker": "MR. SHELLBY",
+    "text": "[puzzled] Not one crumb. How?",
+    "file": "/home/user/yt-studio/voices/EP124/lines/05-shellby.mp3",
+    "placed": 14.1,
+    "dur": 1.82
+  },
+  {
+    "n": 6,
+    "start": 17.7,
+    "speaker": "PANKO",
+    "text": "[smug] Trade secret.",
+    "file": "/home/user/yt-studio/voices/EP124/lines/06-panko.mp3",
+    "placed": 17.7,
+    "dur": 0.81
+  },
+  {
+    "n": 7,
+    "start": 21.3,
+    "speaker": "ZIGGY",
+    "text": "[shocked] What's under your desk?!",
+    "file": "/home/user/yt-studio/voices/EP124/lines/07-ziggy.mp3",
+    "placed": 21.3,
+    "dur": 1.92
+  },
+  {
+    "n": 8,
+    "start": 25.1,
+    "speaker": "PANKO",
+    "text": "[off-screen, proud] Meet Gary. Head of Cleaning.",
+    "file": "/home/user/yt-studio/voices/EP124/lines/08-panko.mp3",
+    "placed": 25.1,
+    "dur": 1.81
+  }
+]
