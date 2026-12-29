@@ -14,7 +14,7 @@
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#s8-cam",{scale:1.0,transformOrigin:"30% 70%"},{scale:1.1,duration:4.8,ease:"sine.inOut"},0);
+    tl.fromTo("#s8-cam",{scale:1.0,transformOrigin:"40% 60%"},{scale:1.1,duration:4.8,ease:"sine.inOut"},0);
     tl.fromTo("#s8-w1-in",{scale:2.2,opacity:0,rotation:-12},{scale:1,opacity:1,rotation:-6,duration:0.16,ease:"back.out(2.4)"},1.2);
     tl.to("#s8-w1-in",{opacity:0,duration:0.12},5.58);
     window.__timelines["s8"] = tl;

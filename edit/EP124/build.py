@@ -65,7 +65,7 @@ hosts.append(cam("s6",17.4,3.6,"scene-06.jpg",1.0,1.08,"50% 30%",extra_body=w6[0
 hosts.append(cam25(scene,"s7",21.0,3.8,7,1.0,1.1,"50% 30%",6))
 # s8 the Pigeon, head of cleaning (flat: cut-out drops the crumbs)
 w8=word("s8","w1","HEAD OF CLEANING.",1.2,4.5,60,60,78,rot=-6,color="#FFFFFF")
-hosts.append(cam("s8",24.8,4.8,"scene-08.jpg",1.0,1.1,"30% 70%",extra_body=w8[0],extra_js=w8[1]))
+hosts.append(cam("s8",24.8,4.8,"scene-08.jpg",1.0,1.1,"40% 60%",extra_body=w8[0],extra_js=w8[1]))
 
 hosts.append(grade(scene, DUR, leaks=(0.3, 17.5, 24.9)))
 
@@ -74,7 +74,7 @@ L = {x["n"]: x for x in json.load(open(R/"../../voices/EP124/lines.json"))}
 T = {x["n"]: x for x in json.load(open(R/"../../voices/EP124/timing.json"))}
 #   n : (left, width, bottom_y, tail_base_x, tip_x, tip_y, font)
 B = {i:(110,860,1560,540,540,1340,56) for i in range(1,9)}
-B[8] = (110,860,720,300,40,860,58)
+B[8] = (110,860,1800,300,40,1880,58)
 grp, gjs = [], []
 for n,(lx,bw,by,bx,tx,ty,fs) in B.items():
     a = round(T[n]["placed"]-0.08,2); b = round(T[n]["placed"]+T[n]["dur"]+0.25,2)
