@@ -47,7 +47,8 @@ def badge(cid,text,t,d):
             f'    tl.fromTo("#{cid}-bd-in",{{scale:2.2,opacity:0,rotation:-6}},{{scale:1,opacity:1,rotation:-3,duration:0.22,ease:"back.out(2.2)"}},{t});\n    tl.to("#{cid}-bd-in",{{opacity:0,duration:0.15}},{round(t+d-0.15,2)});')
 GLOW=".glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 78%, rgba(255,214,90,0.6), rgba(255,170,40,0) 40%);mix-blend-mode:screen;opacity:0;}"
 # s1 hook: Panko's famous porridge (flat: floor)
-hosts.append(cam("s1",0,3.8,"scene-01.jpg",1.14,1.0,"50% 40%",ease="power2.out"))
+j1 = '    tl.fromTo("#s1-fg",{transformPerspective:1200,z:-420},{z:0,duration:0.36,ease:"back.out(2.2)"},0);\n    tl.fromTo("#s1-fg",{filter:"blur(6px)"},{filter:"blur(0px)",duration:0.22,ease:"power2.out"},0);'  # experiment A: pop-in
+hosts.append(cam25(scene,"s1",0,3.8,1,1.0,1.0,"50% 40%",10,"","",j1))
 # s2 Penny smells it
 hosts.append(cam25(scene,"s2",3.8,3.6,2,1.0,1.1,"50% 30%",10))
 # s3 Ziggy guesses
@@ -107,7 +108,7 @@ for n,(lx,bw,by,bx,tx,ty,fs) in B.items():
 """)
 hosts.append(f'      <div id="bubbles" data-composition-id="bubbles" data-composition-src="compositions/bubbles.html" data-start="0" data-duration="{DUR}" data-track-index="3" data-track-kind="captions" data-width="{W}" data-height="{H}"></div>')
 
-sfx = [("whoosh-2",0.05,0.25),("ding-1",0.4,0.35),("pop-2",4.1,0.3),("tick-1",7.9,0.3),("tick-1",8.9,0.3),("reaction-slide-whistle",11.0,0.25),
+sfx = [("pop-2",0.0,0.45),("whoosh-2",0.05,0.2),("ding-1",0.4,0.3),("pop-2",4.1,0.3),("tick-1",7.9,0.3),("tick-1",8.9,0.3),("reaction-slide-whistle",11.0,0.25),
        ("reaction-drum-roll",14.1,0.25),("cc0-vinyl-scratch",17.5,0.35),("reaction-boing",18.2,0.3),("reaction-gasp",21.5,0.3),("cc0-tada",25.2,0.3),("reaction-rimshot",28.4,0.35)]
 LANE2=set((f,t) for i,(f,t,v) in enumerate(sfx) if i%2)
 win=[]

@@ -8,12 +8,18 @@
     .cam{position:absolute;inset:0;} 
   </style>
   <div id="root" data-composition-id="s1" data-width="1080" data-height="1920" data-layout-allow-overflow>
-    <div id="s1-cam" class="cam"><img id="s1-img" class="bg" src="assets/img/scene-01.jpg" alt=""></div>
+    <div id="s1-cam" class="cam">
+      <img id="s1-bg" class="bg" style="filter:blur(3px) brightness(0.94)" src="assets/img/bg-01.jpg" alt="">
+      <img id="s1-fg" class="bg" src="assets/img/fg-01.png" alt="">
+    </div>
 
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#s1-cam",{scale:1.14,transformOrigin:"50% 40%"},{scale:1.0,duration:3.8,ease:"power2.out"},0);
+    tl.fromTo("#s1-bg",{scale:1.040,x:5.0,transformOrigin:"50% 40%"},{scale:1.040,x:-5.0,duration:3.8,ease:"sine.inOut"},0);
+    tl.fromTo("#s1-fg",{scale:1.0,x:-5.0,transformOrigin:"50% 40%"},{scale:1.0,x:5.0,duration:3.8,ease:"sine.inOut"},0);
+    tl.fromTo("#s1-fg",{transformPerspective:1200,z:-420},{z:0,duration:0.36,ease:"back.out(2.2)"},0);
+    tl.fromTo("#s1-fg",{filter:"blur(6px)"},{filter:"blur(0px)",duration:0.22,ease:"power2.out"},0);
     window.__timelines["s1"] = tl;
   </script>
 </template>
