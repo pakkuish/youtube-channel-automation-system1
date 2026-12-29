@@ -12,15 +12,16 @@
       <img id="s1-bg" class="bg" style="filter:blur(3px) brightness(0.94)" src="assets/img/bg-01.jpg" alt="">
       <img id="s1-fg" class="bg" src="assets/img/fg-01.png" alt="">
     </div>
-    <div id="s1-bd" class="clip" data-start="0.4" data-duration="3.5" style="position:absolute;left:0;width:100%;top:1720px;display:flex;justify-content:center"><div id="s1-bd-in" class="badge">VOTE PANKO</div></div>
+    <div id="s1-bd" class="clip" data-start="0.0" data-duration="3.9" style="position:absolute;left:0;width:100%;top:1420px;display:flex;justify-content:center"><div id="s1-bd-in" class="badge">VOTE PANKO</div></div>
 
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
     tl.fromTo("#s1-bg",{scale:1.080,x:5.0,transformOrigin:"50% 35%"},{scale:1.040,x:-5.0,duration:4.1,ease:"power2.out"},0);
     tl.fromTo("#s1-fg",{scale:1.12,x:-5.0,transformOrigin:"50% 35%"},{scale:1.0,x:5.0,duration:4.1,ease:"power2.out"},0);
-    tl.fromTo("#s1-bd-in",{scale:2.2,opacity:0,rotation:-6},{scale:1,opacity:1,rotation:-3,duration:0.22,ease:"back.out(2.2)"},0.4);
+    tl.fromTo("#s1-bd-in",{scale:2.2,opacity:0,rotation:-6},{scale:1,opacity:1,rotation:-3,duration:0.22,ease:"back.out(2.2)"},0.0);
     tl.to("#s1-bd-in",{opacity:0,duration:0.15},3.75);
+    tl.fromTo("#s1-bd",{x:1150,rotation:28},{x:0,rotation:-4,duration:0.3,ease:"back.out(1.8)"},0);
     window.__timelines["s1"] = tl;
   </script>
 </template>

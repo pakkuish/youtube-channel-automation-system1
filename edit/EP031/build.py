@@ -47,7 +47,8 @@ def badge(cid,text,t,d):
             f'    tl.fromTo("#{cid}-bd-in",{{scale:2.2,opacity:0,rotation:-6}},{{scale:1,opacity:1,rotation:-3,duration:0.22,ease:"back.out(2.2)"}},{t});\n    tl.to("#{cid}-bd-in",{{opacity:0,duration:0.15}},{round(t+d-0.15,2)});')
 GLOW=".glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 78%, rgba(255,214,90,0.6), rgba(255,170,40,0) 40%);mix-blend-mode:screen;opacity:0;}"
 # s1 hook: Panko's pineapple campaign
-b,j=badge("s1","VOTE PANKO",0.4,3.5); b=b.replace("top:270px","top:1720px")
+b,j=badge("s1","VOTE PANKO",0.0,3.9); b=b.replace("top:270px","top:1420px")
+j += '\n    tl.fromTo("#s1-bd",{x:1150,rotation:28},{x:0,rotation:-4,duration:0.3,ease:"back.out(1.8)"},0);'  # experiment A: object flies in
 hosts.append(cam25(scene,"s1",0,4.1,1,1.12,1.0,"50% 35%",10,b,TCSS,j,ease="power2.out"))
 # s2 Ziggy disgusted (flat: slice lost in cut-out)
 hosts.append(cam("s2",4.1,3.6,"scene-02.jpg",1.0,1.12,"50% 35%",shake=0.1))
@@ -108,7 +109,7 @@ for n,(lx,bw,by,bx,tx,ty,fs) in B.items():
 """)
 hosts.append(f'      <div id="bubbles" data-composition-id="bubbles" data-composition-src="compositions/bubbles.html" data-start="0" data-duration="{DUR}" data-track-index="3" data-track-kind="captions" data-width="{W}" data-height="{H}"></div>')
 
-sfx = [("whoosh-2",0.05,0.25),("cc0-tada",0.4,0.3),("buzzer-1",4.3,0.25),("tick-1",8.1,0.3),("tick-1",9.3,0.3),("cc0-gong-hit",11.25,0.3),
+sfx = [("whoosh-2",0.0,0.3),("impact-1",0.26,0.4),("cc0-tada",0.5,0.25),("buzzer-1",4.3,0.25),("tick-1",8.1,0.3),("tick-1",9.3,0.3),("cc0-gong-hit",11.25,0.3),
        ("reaction-drum-roll",14.3,0.25),("cc0-violin-sad",18.3,0.25),("whoosh-2",21.45,0.25),("wood-hit",25.1,0.4),("reaction-crowd-boo",27.4,0.3)]
 LANE2=set((f,t) for i,(f,t,v) in enumerate(sfx) if i%2)
 win=[]
