@@ -47,7 +47,7 @@ def badge(cid,text,t,d):
             f'    tl.fromTo("#{cid}-bd-in",{{scale:2.2,opacity:0,rotation:-6}},{{scale:1,opacity:1,rotation:-3,duration:0.22,ease:"back.out(2.2)"}},{t});\n    tl.to("#{cid}-bd-in",{{opacity:0,duration:0.15}},{round(t+d-0.15,2)});')
 GLOW=".glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 78%, rgba(255,214,90,0.6), rgba(255,170,40,0) 40%);mix-blend-mode:screen;opacity:0;}"
 # s1 hook: Panko guards the cake box (flat: desk)
-hosts.append(cam("s1",0,4.0,"scene-01.jpg",1.14,1.0,"50% 45%",ease="power2.out"))
+hosts.append(cam("s1",0,4.0,"scene-01.jpg",1.0,1.22,"48% 30%",shake=0.14,ease="expo.out"))  # experiment A: snap push-in
 # s2 Penny: three o'clock
 b,j=badge("s2","3 PM SHARP",0.3,3.1); b=b.replace("top:270px","top:1720px")
 hosts.append(cam25(scene,"s2",4.0,3.6,2,1.0,1.1,"50% 30%",10,b,TCSS,j))
@@ -108,7 +108,7 @@ for n,(lx,bw,by,bx,tx,ty,fs) in B.items():
 """)
 hosts.append(f'      <div id="bubbles" data-composition-id="bubbles" data-composition-src="compositions/bubbles.html" data-start="0" data-duration="{DUR}" data-track-index="3" data-track-kind="captions" data-width="{W}" data-height="{H}"></div>')
 
-sfx = [("whoosh-2",0.05,0.25),("pop-2",0.4,0.35),("ding-1",4.3,0.35),("tick-1",8.0,0.3),("tick-1",9.2,0.3),("cc0-tada",11.0,0.35),
+sfx = [("whoosh-2",0.0,0.3),("impact-1",0.14,0.4),("pop-2",0.4,0.35),("ding-1",4.3,0.35),("tick-1",8.0,0.3),("tick-1",9.2,0.3),("cc0-tada",11.0,0.35),
        ("cc0-vinyl-scratch",13.9,0.35),("reaction-gasp",17.5,0.3),("reaction-drum-roll",21.5,0.25),("reaction-rimshot",29.3,0.35)]
 LANE2=set((f,t) for i,(f,t,v) in enumerate(sfx) if i%2)
 win=[]
