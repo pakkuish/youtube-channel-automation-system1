@@ -125,3 +125,16 @@ Findings:
 Decision rule for the 23 Dec pull:
 - If the 13–19 Dec Shorts still average under 10 views each, test two changes one at a time (each for one week): (1) upload as public at the slot time instead of private-then-scheduled (unproven hypothesis — test, don't assume); (2) move the slot to 23:00 UTC as planned in the time-slot test.
 - Keep the content formula unchanged until a video has 100+ views to judge it on.
+
+## Reach diagnosis (2026-12-29)
+Traffic sources 10–28 Dec (≈18 live Shorts): YouTube search 7, Shorts feed 6, external links 4, channel page 2, sound page 1. Countries: not reported (too few views).
+Retention of the few viewers is fine (lasagna 86% avg viewed, printer 52%), so the problem is that the Shorts feed is not testing the videos at all — a new Shorts channel normally gets a few dozen to a few hundred test views per upload.
+Likely causes, most to least likely:
+1. The feed reads our Shorts as low-effort / repetitive: still images with camera moves, the same TTS voices and the same layout every day. YouTube's 2025 "inauthentic content" rule (mass-produced, repetitive) also threatens monetisation, so this matters twice.
+2. Brand-new Shorts identity on an old personal channel with no history in this niche.
+3. Weak first-second hook in the feed (the feed decides on swipe-away in the first 1–2 s).
+Experiments, in order (one change at a time, 7 uploads each, judged on Shorts-feed views and "viewed vs swiped away"):
+A. More real motion in the first 2 s of every episode (character entrance, big action, not a slow push-in) and a different opening shot type each day.
+B. Vary the voice cast delivery and the music style more between days.
+C. Test the 23:00 UTC slot against 14:30 UTC.
+If after A–C the feed is still near zero, propose a format change to the owner (e.g. fully animated clips from the GPU computer) before making more of the same.
