@@ -8,13 +8,18 @@
     .cam{position:absolute;inset:0;} 
   </style>
   <div id="root" data-composition-id="s1" data-width="1080" data-height="1920" data-layout-allow-overflow>
-    <div id="s1-cam" class="cam"><img id="s1-img" class="bg" src="assets/img/scene-01.jpg" alt=""></div>
+    <div id="s1-cam" class="cam">
+      <img id="s1-bg" class="bg" style="filter:blur(3px) brightness(0.94)" src="assets/img/bg-01.jpg" alt="">
+      <img id="s1-fg" class="bg" src="assets/img/fg-01.png" alt="">
+    </div>
 
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#s1-cam",{scale:1.14,transformOrigin:"50% 30%"},{scale:1.0,duration:4.5,ease:"power2.out"},0);
-    tl.fromTo("#s1-cam",{x:0,y:0},{x:0,y:0,keyframes:[{x:-14,y:7,duration:0.035},{x:12,y:-5,duration:0.035},{x:-7,y:3,duration:0.035},{x:0,y:0,duration:0.035}]},0.12);
+    tl.fromTo("#s1-bg",{scale:1.040,x:5.0,transformOrigin:"50% 35%"},{scale:1.067,x:-5.0,duration:4.5,ease:"sine.inOut"},0);
+    tl.fromTo("#s1-fg",{scale:1.0,x:-5.0,transformOrigin:"50% 35%"},{scale:1.08,x:5.0,duration:4.5,ease:"sine.inOut"},0);
+    tl.fromTo("#s1-cam",{x:0,y:0},{x:0,y:0,keyframes:[{x:-14,y:7,duration:0.035},{x:12,y:-5,duration:0.035},{x:-7,y:3,duration:0.035},{x:0,y:0,duration:0.035}]},0.2);
+    tl.fromTo("#s1-fg",{y:-520},{y:0,duration:0.34,ease:"bounce.out"},0);
     window.__timelines["s1"] = tl;
   </script>
 </template>
