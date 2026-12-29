@@ -14,9 +14,10 @@
   </div>
   <script>
     const tl = gsap.timeline({ paused: true });
-    tl.fromTo("#s1-cam",{scale:1.14,transformOrigin:"45% 45%"},{scale:1.0,duration:4.2,ease:"power2.out"},0);
+    tl.fromTo("#s1-cam",{scale:1.6,transformOrigin:"45% 45%"},{scale:1.0,duration:4.2,ease:"power2.out"},0);
     tl.fromTo("#s1-bd-in",{scale:2.2,opacity:0,rotation:-6},{scale:1,opacity:1,rotation:-3,duration:0.22,ease:"back.out(2.2)"},0.4);
     tl.to("#s1-bd-in",{opacity:0,duration:0.15},3.85);
+    tl.fromTo("#s1-cam",{x:300,filter:"blur(22px)"},{x:0,filter:"blur(0px)",duration:0.34,ease:"expo.out"},0);
     window.__timelines["s1"] = tl;
   </script>
 </template>

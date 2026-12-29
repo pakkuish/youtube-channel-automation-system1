@@ -48,7 +48,8 @@ def badge(cid,text,t,d):
 GLOW=".glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 78%, rgba(255,214,90,0.6), rgba(255,170,40,0) 40%);mix-blend-mode:screen;opacity:0;}"
 # s1 hook: Ziggy's dare (flat: cut-out lost the bowl)
 b,j=badge("s1","HOTTEST?",0.4,3.6); b=b.replace("top:270px","top:1720px")
-hosts.append(cam("s1",0,4.2,"scene-01.jpg",1.14,1.0,"45% 45%",b,TCSS,j,ease="power2.out"))
+j += '\n    tl.fromTo("#s1-cam",{x:300,filter:"blur(22px)"},{x:0,filter:"blur(0px)",duration:0.34,ease:"expo.out"},0);'  # experiment A: whip-pan entrance
+hosts.append(cam("s1",0,4.2,"scene-01.jpg",1.6,1.0,"45% 45%",b,TCSS,j,ease="power2.out"))
 # s2 Panko unimpressed (flat: floor)
 hosts.append(cam("s2",4.2,2.8,"scene-02.jpg",1.0,1.1,"50% 30%"))
 # s3 the spoon (flat: no characters)
@@ -109,7 +110,7 @@ for n,(lx,bw,by,bx,tx,ty,fs) in B.items():
 """)
 hosts.append(f'      <div id="bubbles" data-composition-id="bubbles" data-composition-src="compositions/bubbles.html" data-start="0" data-duration="{DUR}" data-track-index="3" data-track-kind="captions" data-width="{W}" data-height="{H}"></div>')
 
-sfx = [("cc0-air-horn",0.4,0.22),("pop-2",4.5,0.35),("reaction-drum-roll",7.3,0.25),("cc0-cricket-chirp",11.9,0.3),("cc0-vinyl-scratch",13.7,0.35),
+sfx = [("whoosh-2",0.0,0.4),("cc0-air-horn",0.4,0.22),("pop-2",4.5,0.35),("reaction-drum-roll",7.3,0.25),("cc0-cricket-chirp",11.9,0.3),("cc0-vinyl-scratch",13.7,0.35),
        ("ding-1",17.7,0.35),("whoosh-2",21.1,0.3),("cinematic-deep-boom",24.7,0.3),("alarm-bell",25.1,0.18)]
 LANE2=set((f,t) for i,(f,t,v) in enumerate(sfx) if i%2)
 win=[]
